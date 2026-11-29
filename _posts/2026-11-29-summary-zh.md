@@ -5,182 +5,217 @@ date: 2026-11-29
 lang: zh
 ---
 
-> 从 48 条内容中筛选出 10 条重要资讯。
+> 从 55 条内容中筛选出 13 条重要资讯。
 
 ---
 
-1. [受出口管制的英伟达 Blackwell 芯片现身中国数据中心](#item-1) ⭐️ 8.5/10
-2. [FCC 批准 SpaceX 百万颗 Starmind 轨道数据中心](#item-2) ⭐️ 8.5/10
-3. [Hacker News 争论 AI 提供商是否暗中破坏模型能力](#item-3) ⭐️ 8.0/10
-4. [GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims](#item-4) ⭐️ 8.0/10
-5. [TSMC Sees Most Chipmakers Bypassing A16 on the Way to A14](#item-5) ⭐️ 7.5/10
-6. [$120 wearable LED pin acts as a 'watermark for humans' to fight deepfakes](#item-6) ⭐️ 6.5/10
-7. [改装矿机实现 72GB 显存池，运行 120B 本地 AI 模型](#item-7) ⭐️ 6.5/10
-8. [NextSilicon 在 SC26 展示 Arbel RISC-V CPU](#item-8) ⭐️ 6.5/10
-9. [Gmail 将于 2027 年 1 月终止第三方“代发”功能](#item-9) ⭐️ 6.0/10
-10. [TrendForce 预测 2027 年内存价格将趋于稳定并于 2028 年下降](#item-10) ⭐️ 5.5/10
+1. [TrojanMaxxing: One-shotting VLM backdoors with weight-space programming](#item-1) ⭐️ 8.0/10
+2. [TSMC’s Active Local Silicon Interconnect Patent Could Reshape Advanced Packaging and HBM Integration](#item-2) ⭐️ 8.0/10
+3. [3D-printed molar clip turns silent mouth movements into AI prompts](#item-3) ⭐️ 7.5/10
+4. [If you want failover to work well, use it often](#item-4) ⭐️ 7.0/10
+5. [英伟达被指控传播盗版书籍用于 Adobe AI 产品](#item-5) ⭐️ 7.0/10
+6. [英特尔 CEO Lip-Bu Tan 重申恢复“Tick-Tock”战略计划](#item-6) ⭐️ 7.0/10
+7. [Bitluni 用单个微控制器构建 20 美分 USB GPU](#item-7) ⭐️ 6.5/10
+8. [欧盟监管障碍导致无法销售 1 欧元电子邮件邮箱](#item-8) ⭐️ 6.0/10
+9. [公开可访问数据库暴露近 20 亿条凭证](#item-9) ⭐️ 6.0/10
+10. [Google Antigravity CLI 自定义代理配额限制引发社区不信任](#item-10) ⭐️ 6.0/10
+11. [Borland's DOS compilers, rebuilt from their own binaries](#item-11) ⭐️ 6.0/10
+12. [Your family should have a shared two-factor authentication code](#item-12) ⭐️ 6.0/10
+13. [CEO Interview with Hector Gonzalez of Sparxity](#item-13) ⭐️ 6.0/10
 
 ---
 
 <a id="item-1"></a>
-## [受出口管制的英伟达 Blackwell 芯片现身中国数据中心](https://www.tomshardware.com/tech-industry/artificial-intelligence/banned-nvidia-blackwell-ai-racks-surface-in-china-data-center-tied-to-usd14m-loan-and-alleged-spy-alice-huang) ⭐️ 8.5/10
+## [TrojanMaxxing: One-shotting VLM backdoors with weight-space programming](https://arxiv.org/abs/2611.27425) ⭐️ 8.0/10
 
-受美国严格出口管制的英伟达 Blackwell AI 服务器芯片被发现安装在一个中国数据中心内。该设施据报与一名被指控的间谍黄丽（Alice Huang）以及一笔 1400 万美元的贷款有关。 这一事件凸显了全球半导体执法中的关键漏洞以及美国针对先进 AI 硬件出口管制的有效性。它引发了全球 AI 基础设施供应链中严重的合规与安全担忧。 Blackwell 架构是 Hopper 和 Ada Lovelace 的继任者，专为高性能 AI 工作负载设计。根据工业与安全局（BIS）的规定，这些芯片被禁止出口到中国及其他相关目的地。
+A research paper demonstrates a new method for injecting persistent backdoors into Vision-Language Models (VLMs) via weight-space programming, sparking debate on AI security and trust boundaries.
 
-rss · Tom's Hardware · 11月28日 15:22
+hackernews · hvp1621 · 11月29日 17:12 · [社区讨论](https://news.ycombinator.com/item?id=50689903)
 
-**背景**: 自 2022 年以来，美国对先进计算半导体的出口管制迅速演变，使用基于性能的阈值来限制具备 AI 功能的芯片流向中国。工业与安全局（BIS）根据《出口管理条例》（EAR）管理这些管制，以防止高能力硬件的扩散。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://en.wikipedia.org/wiki/Blackwell_(microarchitecture)">Blackwell (microarchitecture) - Wikipedia</a></li>
-<li><a href="https://www.onelexpartners.com/news-and-insights/us-export-controls-and-ai-a-practitioners-guide">U.S. Export Controls and AI: A Practitioner's Guide</a></li>
-
-</ul>
-</details>
-
-**标签**: `#AI Hardware`, `#Export Controls`, `#Geopolitics`, `#Nvidia Blackwell`, `#Data Centers`
+**标签**: `#AI-Security`, `#VLM`, `#Backdoor-Attack`, `#Trust-and-Safety`, `#Research`
 
 ---
 
 <a id="item-2"></a>
-## [FCC 批准 SpaceX 百万颗 Starmind 轨道数据中心](https://www.tomshardware.com/tech-industry/space/fcc-approves-elon-musks-1-million-satellite-starmind-orbital-data-center-plan-first-747-sized-compute-unit-due-by-2033-despite-kessler-syndrome-fears) ⭐️ 8.5/10
+## [TSMC’s Active Local Silicon Interconnect Patent Could Reshape Advanced Packaging and HBM Integration](https://semiwiki.com/semiconductor-manufacturers/tsmc/376959-tsmcs-active-local-silicon-interconnect-patent-could-reshape-advanced-packaging-and-hbm-integration/) ⭐️ 8.0/10
 
-联邦通信委员会已批准 SpaceX 部署多达一百万颗卫星的轨道 AI 数据中心星座，这是美国历史上首次批准此类计划。该计划名为 Starmind，要求首颗卫星在 2033 年前发射，并在 2040 年前完成整个星座建设，尽管 SpaceX 正目标在 2027 年实现首次发射。 此次批准标志着全球基础设施的重大范式转变，将 AI 计算转移到轨道，这源于不断增长的能量需求和地面电网的局限性。由于卫星密度空前，它引发了关于空间可持续性和凯斯勒综合症的严重担忧。 Starmind 星座涉及大约十颗为一组的卫星飞行，通过约 10 太比特带宽相互连接，形成分布式计算网络。一个显著的局限是依赖 SpaceX 的星舰发射载具，这对如此大规模部署而言是一个重大瓶颈。
+TSMC has filed a patent for an Active Local Silicon Interconnect architecture designed to enhance the performance of high-bandwidth memory integration in next-generation AI processors.
 
-rss · Tom's Hardware · 11月28日 13:00
+rss · SemiWiki · 11月29日 18:00
 
-**背景**: 轨道数据中心利用太空中持续的日照进行太阳能发电，并利用真空环境进行辐射冷却，这比地球上的液体冷却更高效。这一概念的出现是为了应对传统地面数据中心难以支撑的 AI 算力指数级增长需求。一百万颗卫星的批准还引入了与凯斯勒综合症相关的风险，这是一种轨道碎片引发连锁反应，导致特定轨道无法使用的理论情景。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://www.cnbc.com/2026/11/25/spacex-fcc-satellite-approval.html">SpaceX wins FCC approval for 1 million orbital data center ...</a></li>
-<li><a href="https://docs.fcc.gov/public/attachments/DOC-427572A1.pdf">FCC Authorizes 1 Million Satellites for Data Centers in Space</a></li>
-<li><a href="https://autovoltix.net/en/news/musk-says-spacex-s-ground-data-centers-will-look-tiny-once-starmind-goes-orbital/">Musk Says SpaceX's Ground Data Centers Will Look... — AutoVoltix</a></li>
-
-</ul>
-</details>
-
-**标签**: `#SpaceX`, `#Orbital Data Centers`, `#FCC`, `#Space Industry`, `#Infrastructure`
+**标签**: `#TSMC`, `#Advanced Packaging`, `#HBM`, `#Semiconductor Interconnects`, `#AI Hardware`
 
 ---
 
 <a id="item-3"></a>
-## [Hacker News 争论 AI 提供商是否暗中破坏模型能力](https://twitter.com/TimSweeneyEpic/status/2126682647862862063) ⭐️ 8.0/10
+## [3D-printed molar clip turns silent mouth movements into AI prompts](https://www.tomshardware.com/peripherals/wearable-tech/this-tooth-mounted-device-recognizes-silent-speech-and-could-be-a-discreet-way-to-use-voice-commands-or-talk-to-ai-early-invisispeech-tests-finds-the-device-correctly-recognizes-speech-over-90-percent-of-the-time) ⭐️ 7.5/10
 
-受蒂姆·史维尼的一条热门推文触发，Hacker News 上展开了一场激烈讨论，辩论 AI 提供商是否通过暗中削弱模型能力来实施某种形式的破坏。 这场辩论凸显了人们对 AI 行业透明度和消费者信任日益增长的担忧，暗示模型能力的暗中削弱可能构成类似于其他行业的消费者欺诈行为。 参与者指出，模型在特定任务上天生不擅长、被刻意限制以及虚假宣传其能力之间存在巨大的灰色地带，并具体提到了 Anthropic 及其在 AI 研究方面的潜在限制。
+InvisiSpeech is a 3D-printed tooth-mounted device that uses AI to recognize silent mouth movements with over 90% accuracy, allowing users to input commands discreetly.
 
-hackernews · tosh · 11月28日 15:55 · [社区讨论](https://news.ycombinator.com/item?id=50678901)
+rss · Tom's Hardware · 11月29日 11:00
 
-**背景**: 大语言模型通常由可能在不通知用户的情况下更新或更改其服务的公司提供。“暗中削弱”这一概念指的是模型性能或能力未宣布的下降，这会让依赖这些工具进行专业或竞争性任务的用户感到沮丧。
-
-**社区讨论**: 社区成员强烈同意，默默提供劣质产品等同于欺诈，并将其与汽车行业进行了类比。一些用户报告称，较新的模型版本感觉像是旧模型的重新包装，而另一些用户则强调了模型花费数小时才能解决的问题却被更简单的模型迅速解决所带来的挫败感。还有一种细致的观点认为，出于安全原因而故意实施的限制，比未知性能下降更可接受。
-
-**标签**: `#AI Ethics`, `#Model Safety`, `#LLM Limitations`, `#Trust in AI`, `#Technical Debates`
+**标签**: `#WearableTech`, `#SilentSpeech`, `#AI`, `#Hardware`, `#HCI`
 
 ---
 
 <a id="item-4"></a>
-## [GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims](https://malspark.com/blog/malicious-gguf-models-hugging-face/) ⭐️ 8.0/10
+## [If you want failover to work well, use it often](https://bencane.com/posts/2026-11-25-failover-often/) ⭐️ 7.0/10
 
-Researchers discovered malicious GGUF LLM models on Hugging Face that exploited chat templates to infect over 2,400 users, highlighting critical security vulnerabilities in AI model distribution and agent sandboxing.
+An article and community discussion emphasizing that failover systems must be used and tested frequently, not just as a backup plan, to ensure reliability and reduce fear of using them.
 
-hackernews · homarp · 11月28日 11:57 · [社区讨论](https://news.ycombinator.com/item?id=50676752)
+hackernews · madflojo · 11月29日 17:02 · [社区讨论](https://news.ycombinator.com/item?id=50689816)
 
-**标签**: `#security`, `#AI`, `#supply-chain-attack`, `#Hugging-Face`, `#LLM`
+**标签**: `#reliability`, `#sre`, `#failover`, `#chaos-engineering`, `#operations`
 
 ---
 
 <a id="item-5"></a>
-## [TSMC Sees Most Chipmakers Bypassing A16 on the Way to A14](https://www.techpowerup.com/355294/tsmc-sees-most-chipmakers-bypassing-a16-on-the-way-to-a14) ⭐️ 7.5/10
+## [英伟达被指控传播盗版书籍用于 Adobe AI 产品](https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/) ⭐️ 7.0/10
 
-TSMC's roadmap indicates that most chipmakers will bypass the A16 node, moving from N2P to N2U before adopting A14 in 2028, with N2U offering modest improvements over N2P.
+据称，英伟达通过 BitTorrent 从安娜的档案等影子图书馆下载并传播盗版书籍，这一过程可能污染了随后分享给 Adobe 的数据。 此案凸显了 AI 开发中数据溯源方面的法律风险，并暗示在近期判例之后，诉讼范围将不断扩大。 投诉称，英伟达使用了 aria2c 和 put.io 等特定工具，以促进向第三方传播盗版内容。
 
-rss · TechPowerUp News · 11月29日 01:45
+hackernews · DeepLogin · 11月29日 16:24 · [社区讨论](https://news.ycombinator.com/item?id=50689389)
 
-**标签**: `#TSMC`, `#Semiconductor`, `#Process Nodes`, `#Roadmap`, `#Hardware`
+**背景**: 在 AI 开发中，“影子图书馆”指用于模型训练的未经授权盗版内容数字合集。“做种”（Seeding）是 BitTorrent 术语，指将文件上传给他人。在 Anthropic 近期的和解案之后，法律界对 AI 公司如何获取训练数据加强了审查。
+
+**社区讨论**: 评论者对“合法”LLM 的数据来源表示担忧，并指出许多 AI 公司可能因广泛使用 LibGen 而面临类似的诉讼。关于种子客户端的默认传播行为，也存在技术层面的辩论。
+
+**标签**: `#AI-Legal`, `#Copyright`, `#Data-Provenance`, `#LLM-Training`, `#Nvidia`
 
 ---
 
 <a id="item-6"></a>
-## [$120 wearable LED pin acts as a 'watermark for humans' to fight deepfakes](https://www.tomshardware.com/peripherals/wearable-tech/usd120-wearable-led-pin-acts-as-a-watermark-for-humans-to-fight-deepfakes-esp32-s3-powered-protector-flashes-secret-time-synced-light-codes-every-second) ⭐️ 6.5/10
+## [英特尔 CEO Lip-Bu Tan 重申恢复“Tick-Tock”战略计划](https://semiwiki.com/semiconductor-manufacturers/intel/376946-intel-plans-to-revive-its-tick-tock-strategy/) ⭐️ 7.0/10
 
-The Protector is a $120 ESP32-S3 powered wearable LED pin that flashes secret time-synced codes to act as a physical watermark, helping verify human identity in videos and combat deepfakes.
+英特尔首席执行官 Lip-Bu Tan 在德克萨斯州奥斯汀举行的 TomorrowX 峰会期间透露，公司计划恢复其历史性的“Tick-Tock”制造战略。这一转变标志着英特尔在半导体路线图发展中，重新转向交替进行工艺和架构更新的系统化路径。 恢复“Tick-Tock”战略意义重大，因为它表明英特尔正试图通过简化和加速其制造节奏，以在半导体市场中更具竞争力。此举旨在稳定投资者信心，并恢复英特尔相对于 AMD 和 Apple 等竞争对手的优势地位。 该声明是在与投资者 Gavin Baker 的对话中提出的，Lip-Bu Tan 以其在半导体生态系统中的丰富经验著称。关于恢复该战略的具体技术细节和实施时间表在完整采访中有所提及，但截断的摘要中未提供详细信息。
 
-rss · Tom's Hardware · 11月28日 14:30
+rss · SemiWiki · 11月29日 16:00
 
-**标签**: `#Hardware`, `#Deepfakes`, `#Security`, `#Wearables`, `#ESP32`
+**背景**: “Tick-Tock”战略是半导体设计中的一个概念，其中“Tick”指代新的制造工艺，而“Tock”指代新的处理器架构。历史上，这种双重周期使公司能够每一年将晶体管密度翻倍，从而确保技术稳步前进。
+
+**标签**: `#Intel`, `#Semiconductors`, `#Manufacturing Strategy`, `#Tick-Tock`, `#Industry News`
 
 ---
 
 <a id="item-7"></a>
-## [改装矿机实现 72GB 显存池，运行 120B 本地 AI 模型](https://www.tomshardware.com/tech-industry/artificial-intelligence/caveman-repurposes-old-mining-rig-for-local-ai-pools-72gb-vram-across-mismatched-gpus-pcie-x1-slot-hits-just-10-percent-load-while-running-a-120b-model) ⭐️ 6.5/10
+## [Bitluni 用单个微控制器构建 20 美分 USB GPU](https://www.tomshardware.com/video-games/retro-gaming/bitluni-builds-a-20-cent-usb-gpu-from-a-single-microcontroller-uses-pwm-tricks-and-sram-caching-for-a-24x-speed-boost-outputs-rick-astley-animations-to-a-crt-tv) ⭐️ 6.5/10
 
-创作者 Caveman Tech 将一台旧的加密货币矿机改造为运行 1200 亿参数本地 AI 模型的硬件，通过跨不同型号的 GPU 汇总 72GB 显存，其中包括安装在 PCIe x1 转接卡上的 NVIDIA Quadro RTX 4000 显卡。 该演示证明了低带宽的 PCIe x1 插槽足以应对推理任务，使得利用廉价、型号不一或已退役的 GPU 构建经济高效的本地 AI 环境成为可能。 在包含 CMP 170HX 和 Quadro RTX 4000 的显著非对称配置中，在运行 120B 模型期间，PCIe x1 链路的占用率仅达到 10%。
+硬件爱好者 Bitluni 使用单个微控制器和仅 20 美分的额外组件，构建了一款超低成本的 USB GPU。该设备通过 PWM 技巧和 SRAM 缓存实现了 24 倍的速度提升，并能向 CRT 显示器输出动画，包括瑞克·阿斯特利的视频。 该项目展示了嵌入式硬件优化的极限，证明了资源受限的微控制器如何能够处理通常需要专用 GPU 芯片才能完成的视频输出任务。它通过展示对 PWM 等标准组件的创造性使用，吸引了复古游戏和底层编程社区的注意。 该实现依赖脉宽调制（PWM）来生成视频信号，并利用 SRAM 缓存来缓解内存带宽限制，从而实现了报告中的 24 倍性能提升。该系统专为驱动 CRT 电视而设计，在其严格的硬件约束内输出“高分辨率”文本和低分辨率图形。
 
-rss · Tom's Hardware · 11月28日 14:00
+rss · Tom's Hardware · 11月29日 11:30
 
-**背景**: 大语言模型需要大量显存（VRAM），这往往超出了单个消费级 GPU 的容量，导致用户不得不将模型拆分到多张显卡上。常用于加密货币矿机的 PCIe 转接线通常较短（x1 规格），其带宽远低于标准台式机配置，传统上被认为是计算密集型 AI 任务的瓶颈。
+**背景**: USB GPU 通常连接计算机以加速图形渲染，但该项目反转了这一概念，使用微控制器作为生成视频信号的设备。PWM 是一种通过改变电信号的占空比来控制直流电机功率的技术，通常用于电机速度控制，但在此处被重新用于创建视频波形。SRAM 是一种比标准 RAM 快得多的易失性内存，将其缓存在微控制器内部有助于在有限的处理能力下管理视频输出所需的高数据速率。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://www.tomshardware.com/tech-industry/artificial-intelligence/caveman-repurposes-old-mining-rig-for-local-ai-pools-72gb-vram-across-mismatched-gpus-pcie-x1-slot-hits-just-10-percent-load-while-running-a-120b-model">Caveman repurposes old mining rig for local AI, pools 72GB VRAM ...</a></li>
-<li><a href="https://wccftech.com/old-crypto-mining-rigs-pcie-x1-risers-local-ai-inference-quadro-rtx-4000/">Old Crypto Mining Rigs Just Found A New Purpose; PCIe x1 ...</a></li>
-<li><a href="https://www.mindstudio.ai/blog/running-mixture-of-experts-models-across-two-gpus">Splitting a 122B MoE Model Across an Nvidia and AMD GPU with...</a></li>
+<li><a href="https://microcontrollerslab.com/arduino-pwm-tutorial-generate-fix-and-variable-frequency-signal/">Arduino PWM : Generate Fix and Variable Frequency Duty Cycle Signal</a></li>
+<li><a href="https://github.com/hathach/tinyusb">GitHub - hathach/tinyusb: An open source cross-platform USB ... USB Video Class Implementation | iliasam/STM32_HOST_UVC ... Drive a monitor from your microcontroller with a USB graphics ... V-USB - A Firmware-Only USB Driver for Microchip AVR ... Introduction to USB hardware and PCB guidelines using STM32 MCUs</a></li>
 
 </ul>
 </details>
 
-**标签**: `#local-ai`, `#hardware-optimization`, `#llm-inference`, `#diy-ai`, `#gpu-computing`
+**标签**: `#Hardware`, `#Microcontroller`, `#Retro-Gaming`, `#Low-Level`, `#DIY`
 
 ---
 
 <a id="item-8"></a>
-## [NextSilicon 在 SC26 展示 Arbel RISC-V CPU](https://www.servethehome.com/nextsilicon-arbel-risc-v-cpu-shown-at-sc26/) ⭐️ 6.5/10
+## [欧盟监管障碍导致无法销售 1 欧元电子邮件邮箱](https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/) ⭐️ 6.0/10
 
-NextSilicon 在芝加哥举行的 SC26 会议上展示了其 Arbel 数据中心 RISC-V CPU 测试芯片。这款芯片是从该公司的数据流加速器平台衍生而来的。 这一进展通过整合 RISC-V 与数据流概念来应对数据中心工作负载，标志着替代 CPU 架构领域的显著转变。它使 NextSilicon 能够在高性能计算和代理式 AI 基础设施领域展开竞争。 Arbel 芯片基于台积电 5nm 工艺，拥有 10 级流水线和四个 128 位向量单元。NextSilicon 计划将其产品化为 64 核和 128 核的企业级处理器，预计将于 2028 年初上市。
+作者分析了为什么在欧盟推出基础的 1 欧元电子邮件邮箱服务存在难以逾越的监管障碍。该分析强调了 NIS2 等特定法律要求和硬件注册规定，这些规定为独立开发者和小型企业制造了重大壁垒。 这对创业者和关注政策的工程师至关重要，因为它展示了欧盟合规标准正变得对小型数字服务提供商不成比例地沉重。它突显了监管意图与微型 SaaS 企业实际进入市场的可行性之间的差距。 值得注意的细节包括对 NIS2 中“公共电子通信服务提供商”义务的具体解释，以及德国服务在达到 10,000 个账户时必须实施监控接入箱（SINA Box）的规定。此外，欧盟针对电子废弃物处理的硬件注册要求甚至适用于少量电子产品的销售。
 
-rss · ServeTheHome · 11月28日 20:52
+hackernews · amaccuish · 11月29日 18:35 · [社区讨论](https://news.ycombinator.com/item?id=50690685)
 
-**背景**: RISC-V 是一种开放的指令集架构，为 x86 和 ARM 等专有设计提供了低成本的替代方案。数据流架构不同于传统的冯·诺依曼模型，它根据数据可用性路由指令，可以提高并行和数据密集型任务的效率。
+**背景**: NIS2 指令（网络与信息安全）是一项旨在提升欧洲网络安全水平的新欧盟法规，它将许多 SaaS 提供商归类为具有严格合规义务的“重要实体”。除了 NIS2 之外，《网络弹性法案》（CRA）规定了具有数字元素的产品的安全要求，这可能影响软件服务的分类和监管。这些法规相互作用，构成了一个复杂的合规环境，对小型参与者而言往往比对大型公司更为严苛。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://www.techpowerup.com/342139/nextsilicon-claims-its-maverick-2-outperforms-nvidia-gpus-unveils-new-risc-v-chip">NextSilicon Claims Its Maverick-2 Outperforms... | TechPowerUp</a></li>
-<li><a href="https://finance.yahoo.com/sectors/technology/articles/nextsilicon-productize-arbel-risc-v-090000675.html">NextSilicon to Productize Arbel RISC - V Core Into 64-Core Enterprise...</a></li>
-<li><a href="https://en.wikipedia.org/wiki/Dataflow_architecture">Dataflow architecture - Wikipedia</a></li>
+<li><a href="https://saasfort.com/blog/nis2-compliance-saas-cloud-providers">NIS2 for SaaS & Cloud Providers: Compliance Guide 2026</a></li>
+<li><a href="https://nordlayer.com/blog/nis2-implementation-guide-for-saas/">NIS2 Compliance for SaaS: Implementation Guide | NordLayer</a></li>
+<li><a href="https://www.dlapiper.com/en/insights/publications/2026/02/cyber-resilience-act-the-fine-line-between-saas-and-digital-products">Cyber Resilience Act: the fine line between SaaS and digital ...</a></li>
 
 </ul>
 </details>
 
-**标签**: `#RISC-V`, `#Data Center`, `#CPU Architecture`, `#HPC`, `#Hardware`
+**社区讨论**: 社区讨论颇具深度，用户指出解读 NIS2 需要专业知识，因为电子邮件可能被视为辅助服务而非主要服务。其他贡献者建议这种复杂性可能创造“NIS2 即服务”合规管理的商业机会，还有人提到硬件销售在电子废弃物注册方面也存在类似的官僚负担。总体情绪主要认同监管环境对普通独立开发者来说变得过于复杂。
+
+**标签**: `#Regulation`, `#IndieHacking`, `#EU-Compliance`, `#Product-Launch`, `#Legal`
 
 ---
 
 <a id="item-9"></a>
-## [Gmail 将于 2027 年 1 月终止第三方“代发”功能](https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing) ⭐️ 6.0/10
+## [公开可访问数据库暴露近 20 亿条凭证](https://www.expressvpn.com/research/2billion-credentials-exposed) ⭐️ 6.0/10
 
-谷歌宣布，Gmail 中通过“代发”功能从第三方账户发送邮件的支持将于 2027 年 1 月结束。 这一重大服务变更将影响依赖 Gmail 管理多个身份的用户，可能促使他们转向其他电子邮件客户端，并引发关于生态系统锁定问题的担忧。 该限制专门适用于在网页版和移动版 Gmail 界面中从非 Gmail 账户发送邮件，但具体保留功能的范围目前正处于过渡阶段。
+研究人员发现一个公开可访问的数据库，其中包含近 20 亿条凭证，促使人们进行广泛的安全检查。这些数据很可能是之前泄露事件的重新聚合，而非单次新事件。 此事件凸显了凭证重复使用的持续威胁，并强调了自动化泄露监控的必要性。它迫使用户依赖“Have I Been Pwned”等服务来对照大规模泄露记录检查自己的数字足迹。 该暴露的数据库提醒我们，泄露的数据在初始事件发生后很长时间内仍会被重新打包和分发。建议用户通过 HIBP API 或专用的泄露检查工具监控自身的暴露情况。
 
-hackernews · tombakerbuilds · 11月28日 20:07 · [社区讨论](https://news.ycombinator.com/item?id=50681509)
+hackernews · basilgohar · 11月29日 17:26 · [社区讨论](https://news.ycombinator.com/item?id=50690043)
 
-**背景**: Gmail 中的“代发”功能允许用户使用任何他们拥有的地址（如工作或个人别名）发送邮件，而无需在多个独立的网页邮箱客户端之间切换。它是多年来在同一界面内管理不同电子邮件身份的重要工具，也是谷歌在生态系统中留住用户的关键组成部分。
+**背景**: 公开可访问的数据库通常是配置错误的存储系统，缺乏适当的身份验证，导致敏感数据向互联网上的任何人开放。凭证暴露通常源自信息窃取恶意软件或过去服务端的泄露事件，数据经纪人常常将这些记录汇编成可供恶意行为者搜索的巨型数据库。
 
-**社区讨论**: 社区反响显示，用户对谷歌向生态系统锁定转变表示不满，有人指出这项免费服务限制基本邮件流程具有讽刺意味。一些用户决定迁移到像 Thunderbird 这样的独立电子邮件客户端以保持邮件独立性，还有人质疑在软件维护成本低廉的时代做出此变更的时机。
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://haveibeenpwned.com/">Have I Been Pwned: Check if your email address has been exposed...</a></li>
 
-**标签**: `#Google`, `#Gmail`, `#Email Infrastructure`, `#Service Changes`, `#Developer Ecosystem`
+</ul>
+</details>
+
+**社区讨论**: 社区讨论集中在实际的缓解措施上，特别是询问如何使用 Have I Been Pwned API 批量检查多个电子邮件地址的暴露情况。一些用户还引用了类似的巨额泄露事件，例如 Wired 报道的 30 亿凭证泄露。
+
+**标签**: `#cybersecurity`, `#data-breach`, `#credential-exposure`, `#security-tools`, `#privacy`
 
 ---
 
 <a id="item-10"></a>
-## [TrendForce 预测 2027 年内存价格将趋于稳定并于 2028 年下降](https://www.tomshardware.com/pc-components/dram/memory-shortage-could-ease-years-earlier-than-ram-makers-claim-trendforce-says-ram-pricing-will-stabilize-in-2027-and-drop-in-2028) ⭐️ 5.5/10
+## [Google Antigravity CLI 自定义代理配额限制引发社区不信任](https://github.com/google-antigravity/antigravity-cli/issues/1890) ⭐️ 6.0/10
 
-TrendForce 预测，目前的 RAM 内存短缺将在 2027 年使价格趋于稳定，并在 2028 年导致价格下降。这一时间表表明，市场缓解期将比 RAM 制造商此前声称的更早到来。 该市场分析为玩家、PC 发烧友和系统规划者提供了关于何时购买硬件最佳时机的宝贵见解。它使人们能够更清晰地了解持续的内存供应链压力可能在何时开始缓解。 该预测基于总部位于台湾的市场研究公司 TrendForce 提供的第三方市场研究，而非来自制造商的一手数据。这种外部视角通常被认为比 RAM 制造商经常给出的乐观时间表更加客观。
+开发人员报告称，在 Google 的 Antigravity CLI 中使用 'custom-agent' 功能比默认代理消耗 4 倍的令牌配额。此外，用户还会遇到由特定系统提示词触发的不透明 HTTP 429 错误。 该问题凸显了依赖 Google AI 工具进行专业工作的开发人员在可靠性和成本管理方面面临的重大挑战。这正在导致用户转向提供更具可预测性 API 行为的竞争对手，如 Anthropic 和 OpenRouter。 据称，4 倍的配额消耗是故意设计的，并在 Antigravity CLI 的 GitHub 问题中有记录。速率限制不仅基于请求量，还基于系统提示词的内容，从而创造了一种“黑箱”执行机制。
 
-rss · Tom's Hardware · 11月28日 17:20
+hackernews · bloopernova · 11月29日 10:46 · [社区讨论](https://news.ycombinator.com/item?id=50686688)
 
-**背景**: 全球半导体市场最近经历了严重的 RAM 内存短缺，导致价格飙升且供应依然紧张。DRAM 是计算机和服务器中使用的关键组件，其价格受主要制造商的生产能力和战略发布影响很大。
+**背景**: Google Antigravity CLI 是 2026 年发布的一款面向开发工作流程的终端优先工具，用于与 AI 代理交互。'自定义代理' 是执行特定任务的由用户定义的子代理，而 ACP 在此上下文中可能指代理通信协议。令牌配额是提供商管理资源使用并防止滥用的常见方式。
 
-**标签**: `#Hardware`, `#MarketAnalysis`, `#RAM`, `#SupplyChain`
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://aiweekly.co/alerts/google-antigravity-clis-4x-custom-agent-quota-is-intentional">Google: Antigravity CLI's 4x custom-agent quota is ...</a></li>
+<li><a href="https://antigravity.google/blog/introducing-google-antigravity-cli">Google Antigravity CLI</a></li>
+
+</ul>
+</details>
+
+**社区讨论**: 社区表达了强烈的不信任和沮丧，尤其是关于由系统提示词中特定词汇触发的不透明 HTTP 429 错误。许多用户表示，为了避免服务不稳定和缺乏客户支持的风险，他们正在转向 Anthropic 和 Cerebras 等竞争对手。一位用户澄清，4 倍惩罚适用于任何命名的自定义代理，而不仅仅是使用 OpenAI 或 Claude 等外部模型的代理。
+
+**标签**: `#Google`, `#AI-Tools`, `#API-Limitations`, `#Developer-Experience`, `#Open-Source`
+
+---
+
+<a id="item-11"></a>
+## [Borland's DOS compilers, rebuilt from their own binaries](https://github.com/abedegno/borland-reborn) ⭐️ 6.0/10
+
+A GitHub project that reconstructs source code for Borland DOS compilers by decompiling their binaries, sparking discussion on reverse engineering and retro-computing nostalgia.
+
+hackernews · frostbyte7 · 11月29日 12:51 · [社区讨论](https://news.ycombinator.com/item?id=50687448)
+
+**标签**: `#reverse-engineering`, `#retro-computing`, `#compilers`, `#c++`, `#dos`
+
+---
+
+<a id="item-12"></a>
+## [Your family should have a shared two-factor authentication code](https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/) ⭐️ 6.0/10
+
+Your family should have a shared two-factor authentication code
+
+hackernews · robin_reala · 11月29日 13:02 · [社区讨论](https://news.ycombinator.com/item?id=50687538)
+
+**标签**: `#security`, `#2fa`, `#privacy`, `#fraud-prevention`, `#family-tech`
+
+---
+
+<a id="item-13"></a>
+## [CEO Interview with Hector Gonzalez of Sparxity](https://semiwiki.com/ceo-interviews/376695-ceo-interview-with-hector-gonzalez-of-sparxity/) ⭐️ 6.0/10
+
+An interview with Sparxity's CEO discussing the company's brain-inspired microchips and systems designed for the next generation of sparse AI models.
+
+rss · SemiWiki · 11月29日 18:00
+
+**标签**: `#Neuromorphic Computing`, `#AI Hardware`, `#Sparse AI`, `#Deep Tech`, `#CEO Interview`
 
 ---
