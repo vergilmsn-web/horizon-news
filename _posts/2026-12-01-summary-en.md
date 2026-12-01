@@ -5,313 +5,335 @@ date: 2026-12-01
 lang: en
 ---
 
-> From 108 items, 20 important content pieces were selected
+> From 107 items, 18 important content pieces were selected
 
 ---
 
-1. [Galactic quasi-polynomial quantum algorithms threaten lattice cryptography](#item-1) ⭐️ 9.0/10
-2. [Leaked Anthropic paper suggests breakthrough in breaking post-quantum lattice cryptography](#item-2) ⭐️ 9.0/10
-3. [JESD264 sets formal silicon photonics qualification standards for AI](#item-3) ⭐️ 9.0/10
-4. [AI-assisted open-source Rust driver boosts NVIDIA Linux GPU performance](#item-4) ⭐️ 8.5/10
-5. [Samsung to present 500-layer 1.5Tb NAND at ISSCC 2027](#item-5) ⭐️ 8.5/10
-6. [Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)](#item-6) ⭐️ 8.0/10
-7. [Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs](#item-7) ⭐️ 8.0/10
-8. [We Must Pace the Frontier, Part 2](#item-8) ⭐️ 8.0/10
-9. [I built an LLM where Gemini 4 wrote the initial weights as code](#item-9) ⭐️ 8.0/10
-10. [Scaling Physical AI Requires More Memory Bandwidth](#item-10) ⭐️ 8.0/10
-11. [CIM Chips Hit Millions Shipped: Actions Technology Overtakes Rivals in Edge AI](#item-11) ⭐️ 8.0/10
-12. [Samsung to launch humanoid robot at CES](#item-12) ⭐️ 8.0/10
-13. [Usb2shell: Root on Linux from a USB Plug-In](#item-13) ⭐️ 7.0/10
-14. [People must remain in control of the future](#item-14) ⭐️ 7.0/10
-15. [Agile Analog Powers ASPEED’s PQC-Ready Security Platform with IP](#item-15) ⭐️ 7.0/10
-16. [Inference-Aware Fine Tuning for LLMs. Innovation in Verification](#item-16) ⭐️ 7.0/10
-17. [Heronic leverages AI to make custom AI hardware accessible for low-volume production](#item-17) ⭐️ 7.0/10
-18. [LoRaWAN reaches 150 million connected devices for low-power IoT](#item-18) ⭐️ 7.0/10
-19. [Russian Firm Deploys Brain-Implanted Pigeons as Remote-Controlled Biodrones](#item-19) ⭐️ 6.5/10
-20. [CrowdGPT launches distributed AI training on consumer GPUs](#item-20) ⭐️ 6.0/10
+1. [Initial Assessment of Anthropic's Findings on Lattice Cryptography](#item-1) ⭐️ 9.0/10
+2. [Galactic quasi-polynomial quantum algorithms for integral and module lattices (pdf)](#item-2) ⭐️ 9.0/10
+3. [NVIDIA Mandates GPU Location Verification for Non-US AI Cloud Providers](#item-3) ⭐️ 8.5/10
+4. [SquashFS Maintainer Addresses Endless Loop of AI-Driven Code Review Reverts](#item-4) ⭐️ 8.0/10
+5. [Cloudflare releases Clairic extraction models as open-weight](#item-5) ⭐️ 8.0/10
+6. [Usb2shell: Linux Root Access via Malicious USB Plug-In](#item-6) ⭐️ 8.0/10
+7. [Physical AI Demands 1-2 TB/s Bandwidth, Driving LPDDR6 Adoption](#item-7) ⭐️ 8.0/10
+8. [CXMT Starts 32 Gb DDR5 Memory Volume Production](#item-8) ⭐️ 7.5/10
+9. [ZenSMU Launches for AMD Ryzen Overclocking on Linux](#item-9) ⭐️ 7.5/10
+10. [Bob's Company](#item-10) ⭐️ 7.0/10
+11. [Global DRAM Revenue Jumps 24.5% QoQ in 3Q26](#item-11) ⭐️ 6.5/10
+12. [CrowdGPT Launches Distributed AI Training on Consumer Hardware](#item-12) ⭐️ 6.0/10
+13. [Hetzner Launches Inference API for EU AI Model Access](#item-13) ⭐️ 6.0/10
+14. [Analog Devices UL-217 Photoelectric Smoke Detector Reference Design](#item-14) ⭐️ 6.0/10
+15. [Arm-Backed Nuvacore Finalizes $200m Series A Round](#item-15) ⭐️ 6.0/10
+16. [GTA VI launch triggers PS5 hardware repair surge](#item-16) ⭐️ 5.5/10
+17. [AMD Radeon 960M Leaked Benchmarks Show Modest RDNA 4 Performance Gains](#item-17) ⭐️ 5.5/10
+18. [GMKtec EVO-X5 Pro Review: AMD Gorgon Halo Mini-PC with 10GbE](#item-18) ⭐️ 5.5/10
 
 ---
 
 <a id="item-1"></a>
-## [Galactic quasi-polynomial quantum algorithms threaten lattice cryptography](https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf) ⭐️ 9.0/10
+## [Initial Assessment of Anthropic's Findings on Lattice Cryptography](https://cirg.org/statements/1/) ⭐️ 9.0/10
 
-A formal Lean 4 mathematical proof demonstrates the existence of galactic quasi-polynomial quantum algorithms for integral and module lattices. This work suggests that current post-quantum cryptographic standards like ML-KEM and ML-DSA could be theoretically vulnerable to these new algorithms. If proven correct, this result fundamentally challenges the assumption that lattice-based cryptography is secure against quantum attacks with quasi-polynomial running times. It forces the cryptographic community to reconsider the foundational assumptions for next-generation security standards. The term 'galactic' indicates the algorithms have asymptotic running times that are not practically feasible for current parameter sets of ML-KEM and ML-DSA. The proof is a significant 283-page document, reflecting a novel leap in automated formal mathematical reasoning.
+An assessment of Anthropic's findings indicating that while hypothetical quantum attacks could break certain lattice PQC algorithms, no practical threats exist today, and unstructured lattice systems remain robust.
 
-hackernews · Skrillor · Nov 30, 23:00 · [Discussion](https://news.ycombinator.com/item?id=50707904)
+hackernews · nwcs · Nov 30, 22:55 · [Discussion](https://news.ycombinator.com/item?id=50707834)
 
-**Background**: Lattice-based cryptographic schemes, such as ML-KEM and ML-DSA, are widely adopted post-quantum standards designed to withstand future quantum computer attacks. Quasi-polynomial algorithms represent a class of computational complexity that, while slower than polynomial time, could theoretically break certain cryptographic primitives over time, making their practicality a critical factor in long-term security.
-
-**Discussion**: The community is deeply divided, with some marveling at the capabilities of modern LLMs to produce massive, complex mathematical proofs by comparing them to early neural network limitations. Others point out the 'galactic' nature of the algorithms, emphasizing that the result is highly theoretical and does not pose an immediate practical threat to deployed cryptographic systems.
-
-**Tags**: `#Quantum Computing`, `#Cryptography`, `#Post-Quantum Security`, `#Lattices`, `#Formal Verification`
+**Tags**: `#post-quantum-cryptography`, `#lattice-cryptography`, `#anthropic`, `#cybersecurity`, `#quantum-computing`
 
 ---
 
 <a id="item-2"></a>
-## [Leaked Anthropic paper suggests breakthrough in breaking post-quantum lattice cryptography](https://twitter.com/justalexoki/status/2127397764250456277) ⭐️ 9.0/10
+## [Galactic quasi-polynomial quantum algorithms for integral and module lattices (pdf)](https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf) ⭐️ 9.0/10
 
-A Hacker News discussion is centered on a leaked paper title indicating that Anthropic has developed a method to crack lattice-based post-quantum cryptography, which is currently a core NIST standard. The title was reportedly reconstructed by guessing various plausible strings. If accurate, this development would render current NIST post-quantum cryptographic standards obsolete, fundamentally altering the global landscape of information security and data protection. It highlights the unpredictable and potentially disruptive capabilities of AI systems in breaking established cryptographic primitives. The paper title was not fully known but was guessed by researchers using LLMs like Gemini and Fable, which drew skepticism about the reliability of such an approach for a 16-word string. A separate 2025 paper already claimed a polynomial-time quantum algorithm costing 1.4 million physical qubits for attacking ML-KEM-1024.
+Anthropic releases a 283-page LLM-generated formal proof demonstrating quasi-polynomial quantum algorithms for integral and module lattices, sparking debate on the future of human expertise in technical fields.
 
-hackernews · aklein · Nov 30, 15:41 · [Discussion](https://news.ycombinator.com/item?id=50701252)
+hackernews · Skrillor · Nov 30, 23:00 · [Discussion](https://news.ycombinator.com/item?id=50707904)
 
-**Background**: Quantum computers are expected to eventually break RSA and Elliptic Curve Cryptography, which is why NIST has standardized lattice-based cryptography like ML-KEM to replace them. This new paradigm shift relies on the 'hardness' of specific mathematical problems, which AI or new algorithms could theoretically solve.
-
-**Discussion**: Community members are highly skeptical about the methodology used to guess the exact title, while some are pointing out that polynomial-time quantum attacks on lattice schemes have already been claimed in recent years. The discussion also notes the ongoing debate in cryptanalysis circles over the practicality of future quantum threats.
-
-**Tags**: `#cryptography`, `#post-quantum security`, `#anthropic`, `#AI`, `#breakthrough`
+**Tags**: `#AI`, `#Quantum Computing`, `#Formal Verification`, `#Mathematics`, `#LLM`
 
 ---
 
 <a id="item-3"></a>
-## [JESD264 sets formal silicon photonics qualification standards for AI](https://semiwiki.com/photonics/376767-jesd264-and-silicon-photonics-when-does-reliability-evidence-become-product-qualification/) ⭐️ 9.0/10
+## [NVIDIA Mandates GPU Location Verification for Non-US AI Cloud Providers](https://www.techpowerup.com/355350/nvidia-makes-gpu-location-checks-mandatory-for-non-us-ai-cloud-providers) ⭐️ 8.5/10
 
-JEDEC has published the JESD264 standard, which establishes the first industry-wide qualification and reliability requirements for silicon photonics components. This shifts optical devices from being evaluated as individual parts to meeting formal standards for integration in advanced semiconductor packages. As AI infrastructure scales, reliable optical interconnects are critical for high-bandwidth data transfer; JESD264 provides the necessary baseline for manufacturing controls, reducing the barrier for silicon photonics in commercial AI hardware. The standard specifically addresses silicon photonics die, chipsets, and multi-chip-modules within heterogeneous optical engines. It defines when reliability evidence transitions into formal product qualification, ensuring consistency in testing and manufacturing across the ecosystem.
+NVIDIA announced that it will now mandate non-US 'neocloud' providers to use its Fleet Intelligence tool to verify the location of data center GPUs, enforcing new US export control rules. This update directly impacts the global AI hardware supply chain, requiring AI developers worldwide to face new logistical and compliance hurdles when accessing compute resources in countries subject to US export restrictions. The new rules require a license to ship advanced AI accelerators to data centers that supply large compute amounts to restricted nations, and NVIDIA is adding a chief compliance officer and a national security team to oversee the rollout.
 
-rss · SemiWiki · Nov 30, 18:00
+rss · TechPowerUp News · Dec 1, 01:31
 
-**Background**: Silicon photonics integrates optical components with silicon chips to handle high-speed data, which is increasingly vital for AI data centers where bandwidth demand is exploding. Before this standard, there was no unified industry-wide way to verify the long-term reliability of these optical modules in complex, high-heat AI environments.
+**Background**: A 'neocloud' is a type of AI cloud provider that primarily rents out raw GPU capacity to developers, acting as a middleman between hardware and software. The US Commerce Department recently introduced remote access rules aimed at closing loopholes where companies in restricted countries could rent GPUs housed in overseas data centers.
 
-<details><summary>References</summary>
-<ul>
-<li><a href="https://www.jedec.org/standards-documents/docs/jesd264">Silicon Photonics Qualification and Reliability Requirements | JEDEC</a></li>
-<li><a href="https://www.sdxcentral.com/news/jedec-unveils-industry-first-silicon-photonics-standard-to-drive-reliability/">JEDEC unveils 'industry first’ silicon photonics standard to drive...</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#Silicon Photonics`, `#JEDEC Standards`, `#AI Infrastructure`, `#Semiconductor Packaging`, `#Reliability Engineering`
+**Tags**: `#NVIDIA`, `#Export Controls`, `#AI Infrastructure`, `#Regulation`, `#Hardware Security`
 
 ---
 
 <a id="item-4"></a>
-## [AI-assisted open-source Rust driver boosts NVIDIA Linux GPU performance](https://www.techpowerup.com/355342/ai-assisted-open-source-nvidia-driver-boosts-linux-gpu-performance-by-up-to-23) ⭐️ 8.5/10
+## [SquashFS Maintainer Addresses Endless Loop of AI-Driven Code Review Reverts](https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html) ⭐️ 8.0/10
 
-A developer released Nvdriver, a clean-room open-source NVIDIA Linux kernel driver written in Rust that assists in reverse engineering using Claude. It claims performance improvements of up to 23% over the proprietary driver and supports a broader range of GPU architectures including GTX 1080 and Tesla V100. This project offers a viable open-source alternative for Linux users, reducing dependency on NVIDIA's proprietary kernel modules while potentially extending driver support to older and server-grade hardware. The driver is a drop-in replacement based on standard NVIDIA headers, but its 23% performance advantage requires independent scrutiny. It supports a wide range of Maxwell through RTX 50-series GPUs.
+The SquashFS maintainer has published a patch set addressing a cascade of code changes caused by AI-driven reviews that lacked context about the filesystem's specific historical design decisions. This submission aims to stabilize the codebase by undoing automated 'fixes' that were incorrect and reintroducing the original, intended logic. This situation exemplifies the significant friction that can occur when large language models are applied to specialized kernel components without deep domain knowledge, as ungrounded automated reviews can lead to maintenance nightmares and erode community trust. The high engagement reflects the broader open-source industry's urgent need to develop more precise, context-aware workflows for integrating AI into code review pipelines. The core technical issue stems from an 'endless cycle' where an AI tool incorrectly modifies legacy code based on generic standards, prompting a subsequent AI review to 'fix' the modification back to the original state. The SquashFS maintainer's strong reaction highlights the challenge of maintaining 'tribal knowledge' that exists only in the minds of long-time developers.
 
-rss · TechPowerUp News · Nov 30, 23:06
+hackernews · gpi · Dec 1, 12:13 · [Discussion](https://news.ycombinator.com/item?id=50713966)
 
-**Background**: NVIDIA's open-source efforts for Linux have historically focused on userspace, with the kernel module remaining proprietary. Nvdriver uses a clean-room design approach to legally recreate the driver functionality, and utilizes the Rust programming language to ensure memory safety in the kernel.
+**Background**: SquashFS is a compressed, read-only filesystem used in the Linux kernel, widely employed in embedded systems and installation media. It is a highly specialized module where specific architectural choices have been made to optimize space and performance over time, creating a complex web of 'tribal knowledge' that is not explicitly documented. AI code review systems, such as Google's Sashiko, are increasingly being integrated into the kernel development process to help scale code inspection across the massive codebase, although they currently struggle with false positives in niche, heavily customized areas like SquashFS.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://github.com/QuixiAI/nvdriver">GitHub - QuixiAI/nvdriver</a></li>
-<li><a href="https://en.wikipedia.org/wiki/Clean-room_design">Clean-room design - Wikipedia</a></li>
+<li><a href="https://en.wikipedia.org/wiki/SquashFS">SquashFS - Wikipedia</a></li>
+<li><a href="https://cloud.google.com/blog/products/application-development/lessons-from-building-sashiko-an-agentic-code-review-system">Lessons from building Sashiko, an agentic code review system</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#NVIDIA`, `#Linux`, `#Open-Source`, `#GPU`, `#Rust`
+**Discussion**: Community members highlight the frustration of an unresolving loop where AI tools act as an adversarial force against experienced maintainers. Many debate whether the aggression in the maintainer's post is a reaction to the systemic failures of AI in this context, while others point out that integer overflow handling, which the AI tools likely attempted to correct, is notoriously complex in C programming. There is a strong sentiment that traditional human tribal knowledge is being overridden by automated, context-poor 'corrections.'
+
+**Tags**: `#linux-kernel`, `#ai-code-reviews`, `#software-maintenance`, `#open-source`, `#community-dynamics`
 
 ---
 
 <a id="item-5"></a>
-## [Samsung to present 500-layer 1.5Tb NAND at ISSCC 2027](https://www.tomshardware.com/pc-components/ssds/samsung-to-reveal-500-plus-layer-nand-with-1-5tb-per-die-in-february-50-percent-more-capacity-per-chip-and-21-percent-faster-i-o-than-its-400-plus-layer-design) ⭐️ 8.5/10
+## [Cloudflare releases Clairic extraction models as open-weight](https://blog.cloudflare.com/open-clairic/) ⭐️ 8.0/10
 
-Samsung announced it will present a 500-plus-layer 1.5Tb TLC 3D NAND die at ISSCC 2027 in February. The new design features 42 Gb/mm² density and 6.8 Gb/s per-pin I/O, which is a significant jump from their previous architecture. This announcement represents a major milestone in memory density, offering 50% more capacity per chip and 21% faster I/O compared to Samsung's 400+ layer design. This directly impacts the storage market by promising better performance and cost-efficiency for future systems. The specific metrics include a 42 Gb/mm² density and 6.8 Gb/s I/O speed. As a TLC design, it stores three bits per cell, balancing capacity and endurance for standard SSD applications.
+Cloudflare has released its Clairic System One extraction models as open-weight, allowing developers to run them locally. These models are designed to extract, compute, estimate, and forecast structured data from unstructured inputs. This release is significant because it provides the document AI ecosystem with a major infrastructure provider's model that can be deployed on-premises for data sovereignty. It enables local document understanding and forecasting without sending sensitive data to external cloud services. The models are strongly typed and output confidence scores alongside their extracted values. They feature special heads trained for handling estimates, forecasts, durations, calculated dates, and explicit arithmetic operations.
 
-rss · Tom's Hardware · Nov 30, 12:30
+hackernews · reddmachine · Dec 1, 03:08 · [Discussion](https://news.ycombinator.com/item?id=50710269)
 
-**Background**: 3D NAND technology increases storage capacity by stacking memory cells vertically rather than shrinking them horizontally. The 'layers' refer to these vertical stacks, and higher counts allow for greater data density on a single die.
+**Background**: System One models are a class of AI architectures specifically designed for structured data extraction and reasoning rather than general text generation. Open-weight models allow users to download and modify the model weights, distinct from fully open-source models which may also include training data and code.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.tomshardware.com/pc-components/ssds/samsung-to-reveal-500-plus-layer-nand-with-1-5tb-per-die-in-february-50-percent-more-capacity-per-chip-and-21-percent-faster-i-o-than-its-400-plus-layer-design">Samsung to reveal 500-plus-layer NAND with 1.5Tb per die in...</a></li>
+<li><a href="https://blog.cloudflare.com/clairic-extraction-model/">Introducing Clairic, a new System One class of extraction ...</a></li>
+<li><a href="https://developers.cloudflare.com/workers-ai/models/clairic/">clairic - Cloudflare AI docs</a></li>
+<li><a href="https://developers.cloudflare.com/changelog/post/2026-10-19-clairic-workers-ai/">Introducing Clairic: an extraction model for typed values ...</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Storage`, `#NAND Flash`, `#Semiconductors`, `#Hardware`, `#Memory Technology`
+**Discussion**: Community feedback highlights practical comparisons with competitors like Scaledown, with some users noting cost differences and minor performance gaps. There is interest in local OCR pipelines and a specific request for MoE or smaller Qwen backbones to improve local run efficiency.
+
+**Tags**: `#DocumentAI`, `#OpenSource`, `#OCR`, `#LLM`, `#DataExtraction`
 
 ---
 
 <a id="item-6"></a>
-## [Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)](https://cirg.org/statements/1/?dedupe) ⭐️ 8.0/10
+## [Usb2shell: Linux Root Access via Malicious USB Plug-In](https://usb2shell.com/) ⭐️ 8.0/10
 
-An analysis of the Cryptography Incident Review Group's statement regarding Anthropic's discovery of quantum algorithms that break larger versions of preferred post-quantum cryptography standards, noting that mainstream systems remain theoretically secure against current classical and quantum threats.
+A new physical attack named Usb2shell allows an attacker to gain root access on Linux systems by plugging in a malicious USB device. This exploit targets a vulnerability in the SCSI driver that was patched in kernel version 7.2.8. This vulnerability is significant because it allows for undetected root access even on locked or logged-out systems, posing a serious threat to physical security. It highlights the need for robust isolation of physical inputs in critical Linux environments. The exploit functions by crafting a malicious USB device that leverages a flaw in the kernel's SCSI subsystem, distinct from common HID rubber duck attacks. Mitigation strategies include applying the kernel patch 7.2.8 or utilizing security models like QubesOS to isolate USB devices.
 
-hackernews · nwcs · Nov 30, 22:55 · [Discussion](https://news.ycombinator.com/item?id=50707834)
+hackernews · matanyall · Nov 30, 21:26 · [Discussion](https://news.ycombinator.com/item?id=50706614)
 
-**Tags**: `#Post-Quantum Cryptography`, `#Lattice Cryptography`, `#Anthropic`, `#Security Research`, `#Quantum Computing`
+**Background**: The Linux kernel uses the SCSI subsystem to manage storage devices, including external USB drives. A USB rubber duck is a common attack technique where a device mimics a keyboard and mouse to type malicious commands. In contrast, a kernel-level exploit allows deeper access into the operating system's memory and processes.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://access.redhat.com/security/cve/cve-2026-98232">CVE-2026-98232 - Red Hat Customer Portal</a></li>
+
+</ul>
+</details>
+
+**Discussion**: Community members emphasize that Usb2shell is more severe than standard HID attacks because it exploits the SCSI driver directly to gain root access. Users confirm the fix is available in kernel 7.2.8 and recommend QubesOS for long-term security, while noting the risk of malformed filesystems in auto-mounted media.
+
+**Tags**: `#Linux Security`, `#Kernel Exploit`, `#USB Attack`, `#Physical Security`, `#Vulnerability`
 
 ---
 
 <a id="item-7"></a>
-## [Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs](https://github.com/QuixiAI/nvdriver) ⭐️ 8.0/10
+## [Physical AI Demands 1-2 TB/s Bandwidth, Driving LPDDR6 Adoption](https://www.eetimes.com/scaling-physical-ai-requires-more-memory-bandwidth/) ⭐️ 8.0/10
 
-A clean-room, open-source Rust Linux kernel driver for Nvidia GPUs has been released, sparking technical discussions on the feasibility of reverse-engineering undocumented hardware controls and the use of LLMs in driver development.
+An EE Times analysis highlights that Physical AI is memory-bound, requiring 1 to 2 TB/s bandwidth for AVs and robots. This makes next-generation standards like LPDDR6 the foundational requirement for new hardware designs. Identifying this bottleneck is critical for the hardware ecosystem, shifting design focus toward memory-first architectures. It dictates the adoption of high-throughput LPDDR6, impacting the development and cost of autonomous driving and robotics systems. Current LPDDR5X struggles to meet the 1-2 TB/s targets, which often require multi-channel configurations and wider buses. Industry players like Rambus are pursuing differential memory architectures to bridge this gap.
 
-hackernews · rreyes1979 · Nov 30, 12:24 · [Discussion](https://news.ycombinator.com/item?id=50698903)
+rss · EE Times · Nov 30, 19:44
 
-**Tags**: `#Linux Kernel`, `#GPU Drivers`, `#Rust`, `#Clean-room Design`, `#Hardware Abstraction`
+**Background**: Physical AI refers to intelligent agents, such as autonomous vehicles and humanoid robots, that interact with and manipulate the physical world in real-time. Unlike cloud-based large language models, these systems face strict latency and power constraints on their edge devices. Memory bandwidth limits how fast data can be moved to the processor, which becomes the primary bottleneck for running complex inference tasks on-chip.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://www.eetimes.com/scaling-physical-ai-requires-more-memory-bandwidth/">Scaling Physical AI Requires More Memory Bandwidth</a></li>
+<li><a href="https://beyondeastmedia.com/articles/musk-optimus-lpddr-dram-scaling-embodied-ai-memory-bottleneck">The Memory Wall in Metal: Why Musk and Humanoid Makers Are...</a></li>
+<li><a href="https://semiengineering.com/memory-in-physical-ai/">Memory In Physical AI - Semiconductor Engineering</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#Physical AI`, `#Memory Bandwidth`, `#LPDDR6`, `#Hardware Architecture`, `#Robotics`
 
 ---
 
 <a id="item-8"></a>
-## [We Must Pace the Frontier, Part 2](https://darioamodei.com/post/we-must-pace-the-frontier-part-2) ⭐️ 8.0/10
+## [CXMT Starts 32 Gb DDR5 Memory Volume Production](https://www.techpowerup.com/355352/cxmt-starts-32-gb-ddr5-memory-volume-production) ⭐️ 7.5/10
 
-Anthropic announces a pause in frontier AI model development for safety concerns, sparking debate on HN about the feasibility of pacing innovation against global competitive pressures.
+Chinese manufacturer CXMT has begun mass production of 32 Gb DDR5 chips, enabling high-capacity RDIMMs and MRDIMMs that can support up to 3 TB of memory per CPU socket.
 
-hackernews · denysvitali · Nov 30, 13:35 · [Discussion](https://news.ycombinator.com/item?id=50699609)
+rss · TechPowerUp News · Dec 1, 07:54
 
-**Tags**: `#AI-Safety`, `#Anthropic`, `#Industry-News`, `#Geopolitics`, `#Frontier-Models`
+**Tags**: `#hardware`, `#memory`, `#semiconductors`, `#DDR5`, `#CXMT`
 
 ---
 
 <a id="item-9"></a>
-## [I built an LLM where Gemini 4 wrote the initial weights as code](https://weights-as-code.pages.dev/) ⭐️ 8.0/10
+## [ZenSMU Launches for AMD Ryzen Overclocking on Linux](https://www.techpowerup.com/355327/zensmu-launches-for-amd-ryzen-overclocking-on-linux) ⭐️ 7.5/10
 
-A discussion on a project where an LLM generates initial weights as code for a smaller model, exploring connections to Gödel Machines and analyzing the trade-offs between code-generated and traditionally trained neural networks.
+ZenSMU is a new open-source utility that brings comprehensive AMD Ryzen overclocking capabilities to Linux with both TUI and GUI interfaces.
 
-hackernews · umjunsik132 · Nov 30, 13:00 · [Discussion](https://news.ycombinator.com/item?id=50699217)
+rss · TechPowerUp News · Nov 30, 18:19
 
-**Tags**: `#LLM`, `#Neural Networks`, `#Meta-Learning`, `#AI Architecture`, `#HackerNews`
+**Tags**: `#Linux`, `#AMD`, `#Overclocking`, `#Performance`, `#Hardware`
 
 ---
 
 <a id="item-10"></a>
-## [Scaling Physical AI Requires More Memory Bandwidth](https://www.eetimes.com/scaling-physical-ai-requires-more-memory-bandwidth/) ⭐️ 8.0/10
+## [Bob's Company](https://lucumr.pocoo.org/2026/11/28/bob/) ⭐️ 7.0/10
 
-Physical AI applications like autonomous vehicles and robotics are primarily constrained by memory bandwidth rather than compute, necessitating the adoption of high-capacity memory solutions like LPDDR6 with 1–2 TB/s throughput.
+A Hacker News discussion exploring how AI tools can exacerbate workplace dysfunction when senior leaders use them to bypass or displace expert engineers, with community debate on the resulting business and cultural consequences.
 
-rss · EE Times · Nov 30, 19:44
+hackernews · BerislavLopac · Dec 1, 08:46 · [Discussion](https://news.ycombinator.com/item?id=50712373)
 
-**Tags**: `#Physical AI`, `#Hardware Architecture`, `#Memory Bandwidth`, `#Embedded Systems`, `#Autonomous Vehicles`
+**Tags**: `#AI`, `#software-engineering`, `#engineering-management`, `#organizational-culture`, `#commentary`
 
 ---
 
 <a id="item-11"></a>
-## [CIM Chips Hit Millions Shipped: Actions Technology Overtakes Rivals in Edge AI](https://www.eetimes.com/cim-chips-hit-millions-shipped-actions-technology-overtakes-rivals-in-edge-ai/) ⭐️ 8.0/10
+## [Global DRAM Revenue Jumps 24.5% QoQ in 3Q26](https://www.techpowerup.com/355355/global-dram-industry-revenue-rises-24-5-qoq-in-3q26-driven-by-additional-orders-from-north-american-csps) ⭐️ 6.5/10
 
-Actions Technology has achieved mass production of Compute-In-Memory chips, positioning itself as a leader in edge AI hardware deployment.
+According to TrendForce, global DRAM industry revenue increased by 24.5% quarter-over-quarter to $192.6 billion in Q3 2026. This surge was driven by additional RDIMM orders from North American CSPs and rising conventional DRAM contract prices. This revenue spike highlights the intense memory demand from AI data centers, which is driving up prices for downstream hardware manufacturers. It also indicates that the memory supply chain is prioritizing large cloud service providers in its current strategic direction. North American cloud service providers successfully concluded negotiations for multi-year long-term agreements, subsequently placing additional RDIMM orders that acted as the primary driver for price increases. For Q4 2026, revenue growth is expected to continue, supported by bit shipment growth from suppliers expanding production capacity.
 
-rss · EE Times · Nov 30, 10:06
+rss · TechPowerUp News · Dec 1, 09:40
 
-**Tags**: `#Edge AI`, `#Compute-In-Memory`, `#Hardware`, `#Semiconductors`
+**Background**: DRAM (Dynamic Random Access Memory) is a critical component in computers, particularly in AI servers and data centers. Cloud Service Providers (CSPs) are companies that provide cloud computing services, and their massive demand for high-capacity memory is heavily influencing the hardware market. RDIMM (Registered DIMM) is a specific type of memory module designed for high-end servers and data centers to manage large amounts of data efficiently.
+
+**Tags**: `#DRAM`, `#Memory Industry`, `#AI Infrastructure`, `#Hardware Market`, `#Tech Industry`
 
 ---
 
 <a id="item-12"></a>
-## [Samsung to launch humanoid robot at CES](https://www.electronicsweekly.com/news/business/samsung-tolaunch-humanoid-robot-at-ces-2026-11/) ⭐️ 8.0/10
+## [CrowdGPT Launches Distributed AI Training on Consumer Hardware](https://www.crowdgpt.net/) ⭐️ 6.0/10
 
-Samsung has announced that it will unveil a new humanoid robot at CES in January following an internal board demonstration attended by co-CEO TM Roh.
+CrowdGPT has launched an open-source framework that enables the distributed training of large language models across volunteered consumer machines. This approach eliminates the need for centralized datacenters, API keys, or corporate GPU clusters. This project represents a significant shift toward decentralized and potentially more inclusive AI infrastructure. It offers a theoretical pathway to AI ownership by the public, reducing reliance on monopolistic corporate compute resources. The framework addresses the lack of centralized capital but faces technical hurdles regarding memory constraints and network stability. Practical scalability is currently limited because consumer GPUs lack the massive shared memory blocks required for large model parallelism.
 
-rss · Electronics Weekly · Nov 30, 06:15
+hackernews · Vxtzq · Nov 30, 19:48 · [Discussion](https://news.ycombinator.com/item?id=50705136)
 
-**Tags**: `#Robotics`, `#Humanoid`, `#Samsung`, `#CES`, `#Hardware`
+**Background**: Traditional AI training relies on massive datacenters equipped with thousands of specialized high-memory GPUs to process large datasets simultaneously. Distributed or 'crowdsourced' training attempts to replicate this by leveraging the aggregate compute power of individual consumers, a concept previously explored in projects like Learning@home.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://github.com/Vxtzq/CrowdGPT">GitHub - Vxtzq/ CrowdGPT : CrowdGPT is an opensource framework ...</a></li>
+<li><a href="https://arxiv.org/html/2002.04013v1">Learning@home: Crowdsourced Training of Large Neural ...</a></li>
+<li><a href="https://www.crowdgpt.net/">CrowdGPT</a></li>
+
+</ul>
+</details>
+
+**Discussion**: The community debate is critical, with users arguing that consumer hardware is significantly less energy-efficient and lacks the necessary memory capacity for large models. While some view it as a viable future path, others believe the technical limitations regarding network irregularity and model parallelism make it currently impractical for meaningful AI advancement.
+
+**Tags**: `#Distributed Computing`, `#Consumer Hardware`, `#AI Training`, `#Sustainability`, `#Peer-to-Peer`
 
 ---
 
 <a id="item-13"></a>
-## [Usb2shell: Root on Linux from a USB Plug-In](https://usb2shell.com/) ⭐️ 7.0/10
+## [Hetzner Launches Inference API for EU AI Model Access](https://www.hetzner.com/ai/inference-api/) ⭐️ 6.0/10
 
-A new technique called 'usb2shell' allows attackers to gain root access on Linux systems by plugging in a crafted USB device that exploits SCSI drivers, bypassing lock screens and standard permissions, though it has been patched in kernel 7.2.8.
+Hetzner has launched a new Inference API that provides access to AI models for developers and enterprises. The service offers a unified interface for model inference, embedding support, and token cost caps within their existing cloud ecosystem. This move is significant for European companies prioritizing data sovereignty, as it allows them to use reliable, EU-based infrastructure for AI workloads without relying on US-centric providers. It adds a reputable infrastructure player to the competitive inference API market, offering a compelling alternative for data residency compliance. The API supports features like hard cost caps for tokens and simple caching, with a simplified interface for embedding compatibility. However, current model availability is limited, with notable omissions like Deepseek-4.1 Flash 1017, and pricing may not be as competitive as other specialized EU providers like Entrim.
 
-hackernews · matanyall · Nov 30, 21:26 · [Discussion](https://news.ycombinator.com/item?id=50706614)
+hackernews · PaoloBarbolini · Dec 1, 08:51 · [Discussion](https://news.ycombinator.com/item?id=50712416)
 
-**Tags**: `#Linux Security`, `#USB Attack`, `#Root Privilege Escalation`, `#Kernel Vulnerability`, `#Physical Security`
+**Background**: Hetzner is a well-known European cloud infrastructure provider that has historically focused on hosting and dedicated servers. Inference APIs are services that allow developers to access and run AI models (like large language models) via network requests without managing the underlying hardware themselves. Data residency refers to the legal and operational requirement that data must be stored and processed within a specific geographic jurisdiction, such as the European Union, to comply with local privacy laws.
+
+**Discussion**: Community feedback is mixed, with users praising Hetzner's reputation for providing reliable, EU-only infrastructure and the simplicity of its cost capping features. However, critics point out that the pricing is not always cheaper than specialized rivals like Entrim and that the initial model selection is lacking key options. Some long-time users expressed frustration with past reliability issues, though others found the unified billing and interface convenient.
+
+**Tags**: `#AI`, `#Cloud Infrastructure`, `#LLM Inference`, `#EU Data Compliance`, `#Hetzner`
 
 ---
 
 <a id="item-14"></a>
-## [People must remain in control of the future](https://openai.com/index/people-must-remain-in-control-of-the-future/) ⭐️ 7.0/10
+## [Analog Devices UL-217 Photoelectric Smoke Detector Reference Design](https://www.eetimes.com/ul-217-smoke-detector-module-with-nuisance-detection/) ⭐️ 6.0/10
 
-OpenAI publishes a proposal for evolving limits on superintelligence and capability thresholds, sparking community debate on the practicality of regulatory moats and the balance between centralized control and decentralized risks.
+Analog Devices has released a reference design for UL-217 compliant photoelectric smoke detectors that utilizes dual-wavelength optical sensing. This module employs specific algorithms to effectively distinguish true fire events from nuisance triggers such as cooking. This design addresses the persistent industry challenge of reducing false alarms in consumer smoke detectors while maintaining rapid response to multiple fire types. It provides a practical, tested pathway for hardware developers to integrate nuisance detection into their IoT and embedded safety devices. The reference design relies on optical backscatter, obscuration measurements, and dual-wavelength sensing to differentiate smoke characteristics. The core objective is to filter out common nuisance aerosols like steam and smoke from cooking without delaying the detection of genuine fire plumes.
 
-hackernews · j4mie · Nov 30, 18:49 · [Discussion](https://news.ycombinator.com/item?id=50704063)
+rss · EE Times · Nov 30, 15:00
 
-**Tags**: `#AI Safety`, `#Governance`, `#OpenAI`, `#Ethics`, `#Policy`
+**Background**: Photoelectric smoke detectors work by detecting light scattered by smoke particles into a sensor, which is highly sensitive to large particles common in slow fires but prone to false alarms from everyday kitchen activities. The UL-217 standard specifies performance criteria for domestic smoke alarms to ensure they meet safety requirements. Dual-wavelength systems measure light at different frequencies to identify the specific scattering signature of fire smoke versus nuisance sources.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Smoke_detector">Smoke detector - Wikipedia</a></li>
+<li><a href="https://colab.ws/articles/10.3390/fire6040140">Dual - Wavelength Smoke Detector Measuring Both Light... | CoLab</a></li>
+<li><a href="https://www.vivint.com/resources/article/smoke-detector-sensitivity">The 7 Most Common Reasons for Smoke Detector False Alarms | Vivint</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#embedded-systems`, `#sensor-interface`, `#IoT`, `#hardware-design`, `#fire-safety`
 
 ---
 
 <a id="item-15"></a>
-## [Agile Analog Powers ASPEED’s PQC-Ready Security Platform with IP](https://semiwiki.com/ip/agile-analog/376814-agile-analog-powers-aspeeds-pqc-ready-security-platform-with-ip/) ⭐️ 7.0/10
+## [Arm-Backed Nuvacore Finalizes $200m Series A Round](https://www.electronicsweekly.com/news/business/arm-backed-nuvacore-raises-200m-at-2-2bn-valuation-2026-12/) ⭐️ 6.0/10
 
-ASPEED's new AST1080 Platform Root of Trust SoC integrates Agile Analog IP to provide post-quantum cryptography and tamper monitoring for servers in a compact package.
+Nuvacore, a CPU startup founded last April, is finalizing a Series A funding round of more than $200 million at a $2.2 billion valuation. The significant venture capital investment indicates strong investor confidence in Nuvacore's approach to redesigning CPU architectures for AI workloads, which could impact the future semiconductor market. Nuvacore employs a 'Core First' strategy, developing its WarpCore execution engine independently of specific instruction sets, and the team was led by former Apple M-series chip architects.
 
-rss · SemiWiki · Nov 30, 16:00
+rss · Electronics Weekly · Dec 1, 06:15
 
-**Tags**: `#Data Center Security`, `#Post-Quantum Cryptography`, `#Hardware Root of Trust`, `#Analog IP`, `#Semiconductor`
+**Background**: Traditionally, CPU developers choose an instruction set architecture (ISA) and then design the execution engine to match it. Nuvacore is reversing this by building the execution engine first to optimize for specific modern demands. Arm Holdings provides the foundational IP and license for the underlying architecture that the new core can be attached to.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://www.techtimes.com/articles/328326/20260930/nuvacore-reveals-warpcore-built-without-instruction-set-decoders-are-cpus-only-isa-specific-block.htm">Nuvacore Reveals WarpCore Built Without Instruction Set ...</a></li>
+<li><a href="https://nuvacore.ai/news/nuvacore-to-raise-over-200-million-to-redefine-cpu-performance-for-the-ai-era">NUVACORE to Raise Over $200 Million to Redefine CPU ...</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#Semiconductors`, `#CPU`, `#Arm`, `#Venture Capital`, `#Hardware`
 
 ---
 
 <a id="item-16"></a>
-## [Inference-Aware Fine Tuning for LLMs. Innovation in Verification](https://semiwiki.com/eda/cadence/376940-inference-aware-fine-tuning-for-llms-innovation-in-verification/) ⭐️ 7.0/10
+## [GTA VI launch triggers PS5 hardware repair surge](https://www.techpowerup.com/355349/gta-vi-related-console-doomsday-results-in-surge-of-repairs-at-console-repair-center) ⭐️ 5.5/10
 
-An industry perspective suggests that fine-tuning LLM weights to explicitly support sampling strategies can improve inference accuracy and mitigate the high computational costs of multiple attempts in EDA verification tasks.
+A console repair center has suspended PS5 repairs for the rest of 2026 due to a massive surge in hardware failures. These failures, characterized by overheating and dead SSDs, are linked to the demanding thermal requirements of GTA VI. This incident highlights the fragility of aging hardware components when subjected to the extreme thermal loads of modern, graphically intensive AAA games. It suggests a significant reliability concern for older console hardware as game engines push performance limits. Repair technicians reported that consoles often shut down mid-game, attributed to failing thermal interfaces, leading to secondary damage like SSD failures. The volume of incoming repair requests overwhelmed the shop's capacity.
 
-rss · SemiWiki · Nov 30, 14:00
+rss · TechPowerUp News · Nov 30, 23:54
 
-**Tags**: `#LLM`, `#EDA`, `#Fine-tuning`, `#Inference Optimization`
+**Background**: The PlayStation 5 utilizes a liquid metal thermal interface material (TIM) to manage heat from its custom APU. Liquid metal offers superior thermal conductivity compared to standard thermal paste but can pose challenges over time due to material aging or interfacial instability. Modern AAA games like GTA VI are engineered to utilize maximum hardware resources, causing sustained high temperatures that can accelerate component degradation.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://www.tomshardware.com/pc-components/cooling/experiment-shows-liquid-metal-tim-doesnt-dry-out-it-turns-solid-two-year-electron-microscope-test-finds-gallium-bonds-with-copper-coolers-and-nickel-plating-keeps-the-layer-about-10-times-thinner">Experiment shows liquid metal TIM doesn’t dry out... | Tom's Hardware</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#Hardware-Reliability`, `#Gaming`, `#PS5`, `#Thermal-Management`, `#GTA-VI`
 
 ---
 
 <a id="item-17"></a>
-## [Heronic leverages AI to make custom AI hardware accessible for low-volume production](https://www.eetimes.com/heronic-uses-ai-to-bring-specialized-ai-hardware-within-reach-for-small-volumes/) ⭐️ 7.0/10
+## [AMD Radeon 960M Leaked Benchmarks Show Modest RDNA 4 Performance Gains](https://www.techpowerup.com/355324/amd-radeon-960m-and-940m-igpu-leaked-benchmarks-reveal-promising-performance) ⭐️ 5.5/10
 
-Heronic, a hardware company specializing in AI accelerator architectures, is utilizing AI to automate the design of bespoke semiconductor hardware, making custom chips more affordable for smaller production volumes. This approach significantly lowers the barrier to entry for companies that need specialized AI compute but lack the volume to justify the high non-recurring engineering costs of traditional ASIC development. Heronic employs an automated toolflow to map AI models to bespoke FPGA accelerators, offering a flexible alternative to traditional ASIC designs for scenarios where high volume production is not economically viable.
+Leaked PassMark benchmarks for the upcoming AMD Radeon 960M integrated GPU indicate a performance score of 5192, placing it between the current Radeon 860M and 880M models. These results come from AMD engineering samples for the next-generation Medusa Point Ryzen AI 500-series APUs. The data provides an early indication of the RDNA 4m architecture's impact on mobile integrated graphics, showing a modest performance improvement over the previous generation. This is significant for users relying on iGPUs for light gaming and productivity tasks, as it confirms the incremental progress in AMD's mobile APUs. The leaked data suggests driver-related inconsistencies, as the DX12 score is unexpectedly low compared to the DX11 gains, implying that the actual performance may be higher once the new iGPU ships. The Radeon 940M also appears in the leaks, though specific details on its configuration are scarce.
 
-rss · EE Times · Nov 30, 13:05
+rss · TechPowerUp News · Nov 30, 17:54
 
-**Background**: ASICs are custom chips designed for a specific function but are typically expensive to develop and only cost-effective at high production volumes. FPGAs, which are reconfigurable after manufacturing, are often preferred for lower volumes because they avoid the massive upfront NRE costs of creating a dedicated ASIC. Heronic's technology aims to bridge this gap by applying AI to the semiconductor design process.
+**Background**: Integrated GPUs (iGPUs) share system memory and are built into AMD's Ryzen APUs, offering a balance between power efficiency and graphical capability for laptops. The transition from the RDNA 3 architecture to the new RDNA 4m is expected to bring improved performance and efficiency to the Medusa Point platform, which powers the Ryzen AI 500 series.
 
-<details><summary>References</summary>
-<ul>
-<li><a href="https://uk.linkedin.com/company/heronic">Heronic Technologies | LinkedIn</a></li>
-<li><a href="https://en.wikipedia.org/wiki/Application-specific_integrated_circuit">Application - specific integrated circuit - Wikipedia</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#AI Hardware`, `#Custom Chips`, `#ASIC Design`, `#Edge AI`, `#Manufacturing`
+**Tags**: `#AMD`, `#iGPU`, `#Benchmarks`, `#RDNA 4`, `#Mobile Hardware`
 
 ---
 
 <a id="item-18"></a>
-## [LoRaWAN reaches 150 million connected devices for low-power IoT](https://www.eetimes.com/lorawan-reaches-150-million-connected-devices-with-low-power-iot/) ⭐️ 7.0/10
+## [GMKtec EVO-X5 Pro Review: AMD Gorgon Halo Mini-PC with 10GbE](https://www.servethehome.com/gmktec-evo-x5-pro-review-192gb-amd-gorgon-halo-arrives-with-10gbe/) ⭐️ 5.5/10
 
-LoRaWAN has successfully connected 150 million devices, highlighting its massive expansion in low-power IoT applications. This growth is driven by cities seeking low-cost networks and greater data sovereignty. This milestone confirms that LoRaWAN has become the dominant technology for large-scale, low-power connectivity, significantly impacting the competitive landscape of the IoT market. It provides a proven infrastructure for smart cities and industrial applications that prioritize local data control and reduced operational costs. The network expansion specifically targets urban environments, focusing on the benefits of data sovereignty for local jurisdictions. The technology's success is tied to its ability to deliver low-cost, low-power connectivity at a massive scale of 150 million devices.
+ServeTheHome has released a review of the GMKtec EVO-X5 Pro mini-PC, which is based on the AMD Gorgon Halo platform and features the AMD Ryzen AI MAX+ 495 processor. The system highlights 192GB of unified memory and dual 10GbE network connectivity. This device provides a compact, high-memory solution for local AI inference and development, catering to users who need powerful on-device LLM capabilities without relying on cloud services. It targets enthusiasts and developers looking for dense, high-performance workstations in a small form factor. The GMKtec EVO-X5 Pro utilizes the AMD Ryzen AI MAX+ 495, which offers 16 cores and up to 192GB of unified memory, alongside dual 10GbE ports and USB4v2 support. The Gorgon Halo platform is AMD's designation for this high-bandwidth, integrated APU design optimized for memory-intensive tasks.
 
-rss · EE Times · Nov 30, 08:30
+rss · ServeTheHome · Nov 30, 23:00
 
-**Background**: LoRaWAN is a global standard for low-power, long-range communication networks that are particularly suited for the Internet of Things (IoT). The concept of data sovereignty allows cities and organizations to manage their own data locally, reducing dependence on centralized cloud providers. The 150 million figure represents a significant industrial scale milestone for this specific networking protocol.
-
-**Tags**: `#IoT`, `#LoRaWAN`, `#Networking`, `#Hardware`, `#Industry News`
-
----
-
-<a id="item-19"></a>
-## [Russian Firm Deploys Brain-Implanted Pigeons as Remote-Controlled Biodrones](https://www.tomshardware.com/tech-industry/drones/russian-firm-deploys-brain-implanted-pigeons-as-remote-controlled-biodrones-with-cameras-pigeons-offer-hours-long-aerial-photography-services-without-drone-permits) ⭐️ 6.5/10
-
-A Russian firm has deployed pigeons equipped with brain implants as remote-controlled biodrones for aerial photography. These pigeons are controlled via electrical stimulation to their brains and carry cameras on their chests. This innovation is significant because it allows for aerial photography services that bypass traditional drone permits, a major tactical advantage in conflict zones. It highlights a novel intersection of bioengineering and control systems in military applications. The pigeons offer hours-long aerial photography services without requiring drone permits. The control mechanism specifically relies on electrical stimulation to the brain of the avian subject.
-
-rss · Tom's Hardware · Nov 30, 10:00
-
-**Background**: Traditional drone operations are heavily regulated, often requiring specific permits that can be difficult to obtain in certain jurisdictions or conflict zones. Bioengineering and neural interfaces have traditionally been used for research or therapeutic purposes, not for remote control. The concept of a 'biodrone' leverages the agility and flight time of living animals while using technology for command and control.
-
-**Tags**: `#Bioengineering`, `#Drones`, `#Neural Interfaces`, `#Defense`, `#Hardware`
-
----
-
-<a id="item-20"></a>
-## [CrowdGPT launches distributed AI training on consumer GPUs](https://www.crowdgpt.net/) ⭐️ 6.0/10
-
-CrowdGPT has launched a distributed model training system that leverages consumer GPUs to train language models without requiring new datacenters. It positions itself as a more ecological approach by utilizing existing consumer hardware already powered on. This project explores the feasibility of decentralized AI infrastructure, which could significantly lower the barrier to entry for model training. It highlights the trade-offs between centralized datacenter optimization and distributed consumer-level compute for AI development. Critics argue that training on consumer hardware is vastly less efficient than datacenters due to lower energy and compute optimization, and that memory limits are a primary bottleneck. Additionally, the name 'CrowdGPT' faces serious legal risks regarding trademark infringement from OpenAI.
-
-hackernews · Vxtzq · Nov 30, 19:48 · [Discussion](https://news.ycombinator.com/item?id=50705136)
-
-**Background**: Distributed training traditionally relies on massive datacenters with specialized hardware to optimize energy efficiency and memory access. Consumer GPUs have limited memory and lack the centralized interconnects of datacenter chips, making large-scale training highly inefficient. Trademark law in the US allows companies to defend certain names even if their original trademark applications were rejected for being too generic.
+**Background**: AMD's Gorgon Halo platform is a high-end integrated computing solution that combines CPU and GPU with massive unified memory, similar in concept to Apple's unified memory architecture. The Ryzen AI MAX+ 495 is a 16-core processor capable of using up to 192GB of memory, making it suitable for running large language models locally. Dual 10GbE networking provides high-speed data transfer, which is increasingly important for AI workloads and data-intensive applications.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.crowdgpt.net/">CrowdGPT</a></li>
-<li><a href="https://reporank.net/en/repo/vxtzq-crowdgpt.html">CrowdGPT : Distributed LLM Training on Volunteered Compute...</a></li>
-<li><a href="https://huggingface.co/Vxtzq/Crowd-v1">Text Generation model with 1B parameters. Download, explore files...</a></li>
+<li><a href="https://acemagic.eu/blogs/einkaufsfuehrer/dgx-spark-vs-strix-halo-vs-gorgon-halo">DGX Spark vs Strix Halo vs Gorgon Halo : Which Hardware Fits Local...</a></li>
+<li><a href="https://www.amd.com/en/products/processors/laptop/ryzen-pro/ai-max-pro-400-series/amd-ryzen-ai-max-plus-pro-495.html">AMD Ryzen ™ AI Max+ PRO 495</a></li>
 
 </ul>
 </details>
 
-**Discussion**: The community sentiment is highly critical, with users pointing out that home training requires hundreds of times more resources than datacenters and that memory limits make the approach impractical. Many also strongly agree that OpenAI will likely issue a cease-and-desist order due to the 'GPT' trademark. Constructive suggestions focus on training smaller, better-curate models using community data rather than large, undertrained ones.
-
-**Tags**: `#Distributed-Training`, `#Consumer-GPU`, `#AI-Infrastructure`, `#Trademark`, `#HackerNews`
+**Tags**: `#Hardware`, `#AMD`, `#Mini-PC`, `#Networking`, `#Review`
 
 ---
