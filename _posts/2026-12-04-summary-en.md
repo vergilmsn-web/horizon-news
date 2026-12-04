@@ -5,318 +5,333 @@ date: 2026-12-04
 lang: en
 ---
 
-> From 90 items, 20 important content pieces were selected
+> From 91 items, 20 important content pieces were selected
 
 ---
 
-1. [Keeping HTTPS Connections Safe in Chrome](#item-1) ⭐️ 9.0/10
-2. [UALink adopters drop the technology as Marvell cancels native UALink switches — ‘as they say in the networking business, Ethernet always wins’ says CEO during earnings call](#item-2) ⭐️ 8.5/10
-3. [Anthropic's Paper Debunks Claims of Breaking RSA Encryption](#item-3) ⭐️ 8.5/10
-4. [Study identifies novel reptile protein family that suppresses arboviruses](#item-4) ⭐️ 8.3/10
-5. [Researcher nearly finds eMudhra's trivial ECDSA private key d=4 vulnerability](#item-5) ⭐️ 8.0/10
-6. [Engineer Builds 300k LOC Physics Engine Solo with AI Agents](#item-6) ⭐️ 8.0/10
-7. [Sebastian Raschka Analyzes Performance Gap Between Open and Closed LLMs](#item-7) ⭐️ 8.0/10
-8. [Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090](#item-8) ⭐️ 8.0/10
-9. [Qwen4-35B-A3B](#item-9) ⭐️ 8.0/10
-10. [SemiWiki Analysis: RISC-V Strategic Purpose Remains Misunderstood](#item-10) ⭐️ 8.0/10
-11. [Kyocera Uses Quadric Chimera GPNPU for Complete AI Signal Chains](#item-11) ⭐️ 8.0/10
-12. [Arm partners with Infinity Nikki on mobile AI upscaling](#item-12) ⭐️ 8.0/10
-13. [Microsoft Traces Windows 11 Boot Failures to an Outdated Disc-Burning Driver](#item-13) ⭐️ 7.5/10
-14. [Superlogical announces Rex terminal app availability](#item-14) ⭐️ 7.0/10
-15. [Intellectual Debt After Generative AI](#item-15) ⭐️ 7.0/10
-16. [Advanced Packaging and AI Chips Drive Materials Innovation](#item-16) ⭐️ 7.0/10
-17. [TNO and SES Discuss Practical Challenges of Satellite Quantum Key Distribution](#item-17) ⭐️ 7.0/10
-18. [Humanoid Robotics Advance via Convergence of Edge AI and Automotive Tech](#item-18) ⭐️ 7.0/10
-19. [YMTC Projected to Surpass SK hynix in NAND Production by Late 2027](#item-19) ⭐️ 6.5/10
-20. [Debate on Hacker News: Is Open Source the Future of Software?](#item-20) ⭐️ 6.0/10
+1. [Microsoft Expands Azure Maia AI Accelerators to Multi-Gigawatt Scale](#item-1) ⭐️ 9.0/10
+2. [Chinese satellite firm used Nvidia A800s for Iran-targeting military AI](#item-2) ⭐️ 8.5/10
+3. [AI Reportedly Rediscovers NSA's 2015 Elliptic Curve Attack](#item-3) ⭐️ 8.0/10
+4. [Building an Operating System Using the Actor Model Without Threads](#item-4) ⭐️ 8.0/10
+5. [The Transformation of Advanced Packaging: Are Intel, TSMC and Samsung Converging or Diverging?](#item-5) ⭐️ 8.0/10
+6. [Nearly 50% of All New Steam Games Released in 2026 Openly Used AI](#item-6) ⭐️ 7.5/10
+7. [鬣蜥的一种免疫蛋白能抑制多种蚊媒病毒](#item-7) ⭐️ 7.3/10
+8. [Claude still falls for old jailbreak exploits](#item-8) ⭐️ 7.0/10
+9. [Users leverage AI agents and ADB to remove Android TV ads](#item-9) ⭐️ 7.0/10
+10. [Analysis of Cognitive and Technical Debt from Generative AI Reliance](#item-10) ⭐️ 7.0/10
+11. [Wax: A High-Level Syntax to Simplify WebAssembly Development](#item-11) ⭐️ 7.0/10
+12. [Astrobase Space raises $75M for Everest rocket engine](#item-12) ⭐️ 7.0/10
+13. [PUBG Creator's Game Studio Files for Bankruptcy After Gen-AI Game Flops](#item-13) ⭐️ 6.5/10
+14. [Intel Launches Arc Pro B65 Super Workstation Graphics Card](#item-14) ⭐️ 6.5/10
+15. [Overclocker uses Claude to crack a three-year-old RTX 3050 bottleneck](#item-15) ⭐️ 6.5/10
+16. [Amazon Ergo 1.1T MoE Model Running on the 8x NVIDIA GB10 Cluster](#item-16) ⭐️ 6.5/10
+17. [Thunderbird transitions to Thunderbird Technologies Corporation](#item-17) ⭐️ 6.0/10
+18. [Artist Hand-Plots Bitcoin's secp256k1 Elliptic Curve](#item-18) ⭐️ 6.0/10
+19. [Dutch Experts Analyze Commercial Challenges of Satellite Quantum Key Distribution](#item-19) ⭐️ 6.0/10
+20. [Intel Reportedly Launching All Single-Tile Nova Lake-S Chips on the Same Day](#item-20) ⭐️ 5.5/10
 
 ---
 
 <a id="item-1"></a>
-## [Keeping HTTPS Connections Safe in Chrome](https://blog.google/security/keeping-https-connections-safe-in-chrome/) ⭐️ 9.0/10
+## [Microsoft Expands Azure Maia AI Accelerators to Multi-Gigawatt Scale](https://semiwiki.com/semiconductor-manufacturers/tsmc/376981-microsoft-to-expand-azure-maia-system-to-multi-gigawatt-deployments-with-tsmc/) ⭐️ 9.0/10
 
-Keeping HTTPS Connections Safe in Chrome
+Microsoft is expanding its custom-designed Azure Maia artificial intelligence (AI) accelerator platform to multi-gigawatt deployments starting in 2027. This move deepens its collaboration with Taiwan Semiconductor Manufacturing Company (TSMC) to enhance AI infrastructure efficiency. Scaling custom accelerators to multi-gigawatt levels represents a significant shift in hardware deployment strategies for the AI era. This development signals a major move toward improving energy efficiency and performance in large-scale AI infrastructure. The expansion is specifically planned to begin in 2027, marking a phased rollout of the multi-gigawatt deployment. The collaboration focuses on enhancing the efficiency of AI infrastructure through the use of custom Azure Maia accelerators manufactured by TSMC.
 
-hackernews · arwt · Dec 4, 05:16 · [Discussion](https://news.ycombinator.com/item?id=50756729)
+rss · SemiWiki · Dec 4, 14:00
 
-**Tags**: `#security`, `#cryptography`, `#HTTPS`, `#browsers`, `#post-quantum`
+**Background**: The Azure Maia is a custom AI accelerator developed by Microsoft to optimize machine learning workloads on its cloud platform. Multi-gigawatt deployments refer to massive data center facilities where power consumption exceeds one billion watts, posing significant challenges in energy management and cooling for modern AI infrastructure.
+
+**Tags**: `#Microsoft`, `#TSMC`, `#AI Infrastructure`, `#Semiconductors`, `#Custom Accelerators`
 
 ---
 
 <a id="item-2"></a>
-## [UALink adopters drop the technology as Marvell cancels native UALink switches — ‘as they say in the networking business, Ethernet always wins’ says CEO during earnings call](https://www.tomshardware.com/networking/ualink-adopters-drop-the-technology-as-marvell-cancels-native-ualink-switches-as-they-say-in-the-networking-business-ethernet-always-wins-says-ceo-during-earnings-call) ⭐️ 8.5/10
+## [Chinese satellite firm used Nvidia A800s for Iran-targeting military AI](https://www.tomshardware.com/tech-industry/artificial-intelligence/chinese-satellite-firm-used-16-nvidia-a800-gpus-to-train-military-spotting-ai-before-selling-a-satellite-to-iran-tehran-used-it-to-target-u-s-bases-in-saudi-arabia-and-jordan) ⭐️ 8.5/10
 
-Marvell has cancelled its native UALink switch development to focus on Ethernet-based scale-up networking, signaling a major pivot where Ethernet is gaining ground against competing AI fabric standards.
+A Chinese satellite company was revealed to have used 16 Nvidia A800 GPUs to train artificial intelligence for recognizing military targets. This capability was subsequently leveraged through the sale of a satellite to Iran to identify and attack US bases in Saudi Arabia and Jordan. This incident highlights a critical security gap in international export controls, showing that high-performance US-made AI hardware is being diverted to support adversarial military operations. It signals that AI-driven satellite reconnaissance can directly facilitate strikes on US interests, escalating regional geopolitical tensions. The specific hardware involved was 16 Nvidia A800 GPUs, which are high-end data center accelerators restricted under export regulations. The end application was military computer vision, allowing the Iran-based Revolutionary Guard to precisely target US military installations in the Middle East.
 
-rss · Tom's Hardware · Dec 4, 12:00
+rss · Tom's Hardware · Dec 4, 10:30
 
-**Tags**: `#AI Networking`, `#UALink`, `#Ethernet`, `#Marvell`, `#Datacenter Architecture`
+**Background**: Nvidia A800 GPUs are high-performance chips specifically designed for data center tasks and AI training, but they are subject to strict US export controls due to their military applications. Satellite reconnaissance in the 21st century increasingly relies on machine learning to sift through imagery and identify specific military vehicles or structures at high speed.
+
+**Tags**: `#AI Security`, `#Export Controls`, `#Geopolitics`, `#Computer Vision`, `#Hardware Supply Chain`
 
 ---
 
 <a id="item-3"></a>
-## [Anthropic's Paper Debunks Claims of Breaking RSA Encryption](https://www.tomshardware.com/tech-industry/cyber-security/anthropic-paper-leaves-rsa-encryption-intact-as-global-cybersecurity-panic-intensifies-november-30-study-addresses-theoretical-attacks-on-post-quantum-algorithms) ⭐️ 8.5/10
+## [AI Reportedly Rediscovers NSA's 2015 Elliptic Curve Attack](https://an.dywa.ng/ecc.html) ⭐️ 8.0/10
 
-A new paper by Anthropic, published on November 30, clarifies that RSA encryption remains intact and secure. This clarification is significant because it helps calm global cybersecurity panic that stemmed from rumors about theoretical attacks on post-quantum algorithms. The panic was not driven by a new AI-driven vulnerability in RSA-2048, but by theoretical attacks on NIST-standardized post-quantum cryptography.
+Reports suggest AI systems have independently rediscovered a cubic-root elliptic curve attack that the NSA had known since 2015. This discovery has sparked debate over the security of current 256-bit elliptic curve standards. If advanced AI can find sophisticated cryptographic attacks known only to intelligence agencies, it may force a rethink of public-key cryptography standards. The implications extend to the adequacy of current 256-bit curves for long-term security against well-resourced adversaries. Expert Alfred Menezes suggests NSA may have found an algorithm breaking elliptic curves with effort proportional to (2^N)^(1/3), which would compromise 256-bit curves but leave 384-bit curves safe. DJ Bernstein and Lange had previously published similar (2^N)^(1/3) algorithms.
 
-rss · Tom's Hardware · Dec 3, 13:00
+hackernews · cbeuw · Dec 4, 16:00 · [Discussion](https://news.ycombinator.com/item?id=50762585)
 
-**Background**: RSA is a widely used asymmetric encryption standard that protects data on the internet. Post-quantum cryptography refers to algorithms designed to resist attacks from future quantum computers, and NIST recently issued guidance urging organizations to transition to these new standards. Anthropic's recent paper addresses a specific class of theoretical attacks that could compromise some of these new post-quantum systems, not the legacy RSA standard.
-
+**Background**: Elliptic curve cryptography (ECC) uses the difficulty of solving the discrete logarithm problem on elliptic curves for secure key exchange and digital signatures. Standard implementations like P-256 provide 128-bit security, but the NSA has historically recommended larger curve sizes for higher classification levels. Cubic-root or exponent-1/3 attacks are a class of potential weaknesses that reduce the effective bit strength of a curve.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.theguardian.com/technology/2026/nov/30/anthropic-encryption-algorithm-data-security-post-quantum-cryptography-claude-explainer">What is Anthropic’s encryption breakthrough and how... | The Guardian</a></li>
-<li><a href="https://clashreport.com/world/articles/musk-ai-lab-rsa-2048-encryption-rumor-z4jlcb2spt">Elon Musk Says He Heard AI Lab May Have Cracked RSA -2048...</a></li>
+<li><a href="https://an.dywa.ng/ecc.html">Did AI rediscover a cryptographic attack NSA had known since 2015?</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Cryptography`, `#Post-Quantum Security`, `#Anthropic`, `#Cybersecurity`, `#RSA`
+**Discussion**: Commenters debate the validity of the claim that AI rediscovered the attack, with some skeptical and others citing expert Alfred Menezes to support the plausibility of a (2^N)^(1/3) breaking algorithm. A graduate student recalls NSA-related stories from a cryptography course, while others question the LLM's capability to independently produce such results without public literature.
+
+**Tags**: `#cryptography`, `#artificial_intelligence`, `#security`, `#elliptic_curves`
 
 ---
 
 <a id="item-4"></a>
-## [Study identifies novel reptile protein family that suppresses arboviruses](https://www.solidot.org/story?sid=86072) ⭐️ 8.3/10
+## [Building an Operating System Using the Actor Model Without Threads](https://www.timdbg.com/posts/dbgos-actor-model/) ⭐️ 8.0/10
 
-Researchers published a study in Science identifying a novel TRIM E3 ligase protein, harbiTRIM, in green iguanas that reduces the infection capability of major mosquito-borne viruses by over 1,000 times. This discovery was made through gene screening and evolutionary comparisons. This breakthrough provides critical insights into innate antiviral defense mechanisms in non-mammalian species, which are currently understudied. By understanding how these reptile-specific proteins target viral capsids, scientists can develop novel antiviral strategies that may impose evolutionary constraints on viruses, making it harder for them to develop resistance. harbiTRIM specifically targets viral capsids to interrupt a critical phase of the infection process. It effectively suppresses Dengue, Yellow Fever, West Nile, and Venezuelan equine encephalitis viruses, despite the latter being more distantly related to the others.
+The article presents a detailed technical design for building an operating system entirely on the Actor Model, eliminating traditional operating system threads in favor of concurrent message-passing actors. The post has generated a high-quality discussion exploring the trade-offs and historical foundations of this architectural choice. This approach is significant because it offers an alternative to shared-memory concurrency, potentially simplifying system design and improving isolation and scalability for complex distributed software. It highlights the viability of actor-based system design at the lowest levels of software infrastructure. A key caveat noted in the discussion is that classical actor systems primarily support non-blocking one-way messages, and adding power through remote procedure calls or request-response patterns can reintroduce blocking or complexity. Extending the model with linear-type message passing that transfers object ownership could also eliminate physical memory copying.
 
-rss · Solidot · Dec 4, 06:43
+hackernews · ingve · Dec 4, 09:34 · [Discussion](https://news.ycombinator.com/item?id=50758542)
 
-**Background**: TRIM proteins belong to a family of E3 ubiquitin ligases that function in the innate immune system by tagging foreign proteins with ubiquitin for subsequent degradation. Arboviruses, such as Dengue and Zika, are transmitted to humans primarily by mosquitoes, posing a significant public health threat with over 400 million infections annually. This study extends viral defense research beyond mammals to ancient reptile lineages, revealing previously unknown antiviral mechanisms.
+**Background**: The Actor Model is a mathematical model of concurrent computation that treats isolated, concurrently executed entities called 'actors' as the basic building block of computation. Actors communicate exclusively by sending and receiving asynchronous messages, allowing them to process data in parallel without sharing state. While widely used in high-level languages like Erlang, the application of this concurrency model directly to an operating system kernel represents a highly unconventional and advanced systems design.
 
-**Tags**: `#Immunology`, `#Virology`, `#Evolutionary Biology`, `#Science`, `#Antiviral`
+<details><summary>References</summary>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Actor_model">Actor model - Wikipedia</a></li>
+<li><a href="https://en.wikipedia.org/wiki/BEAM_(Erlang_virtual_machine)">BEAM ( Erlang virtual machine ) - Wikipedia</a></li>
+
+</ul>
+</details>
+
+**Discussion**: Community discussion features a historical perspective linking early Actor-like systems to 1970s COBOL queue processing, along with skepticism from one user regarding claims that actor systems are universally non-blocking. Additionally, readers recommend foundational talks by concurrency pioneers Carl Hewitt, Tony Hoare, and Joe Armstrong to understand the deep theoretical context behind Actor Model and CSP concurrency.
+
+**Tags**: `#Actor-Model`, `#Operating-Systems`, `#Concurrency`, `#System-Design`, `#Software-Engineering`
 
 ---
 
 <a id="item-5"></a>
-## [Researcher nearly finds eMudhra's trivial ECDSA private key d=4 vulnerability](https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html) ⭐️ 8.0/10
+## [The Transformation of Advanced Packaging: Are Intel, TSMC and Samsung Converging or Diverging?](https://semiwiki.com/semiconductor-manufacturers/tsmc/377120-the-transformation-of-advanced-packaging-are-intel-tsmc-and-samsung-converging-or-diverging/) ⭐️ 8.0/10
 
-A researcher documented a near-discovery that the eMudhra digital certificate authority used a private key of d=4 in their ECDSA implementation, which makes the key trivially brute-forceable. This highlights a critical cryptographic weakness where the smallest possible private key was nearly identified. This incident demonstrates how a seemingly minor implementation oversight could lead to total compromise of a digital trust anchor, exposing the fragility of cryptographic protocols when edge cases are not handled. It serves as a stark warning to all organizations relying on ECDSA to rigorously validate key generation and boundary conditions. The vulnerability specifically involves the ECDSA private key d being set to 4, which represents the smallest non-trivial value in the curve order space, making it susceptible to immediate manual verification or a single-step brute-force attack. The discovery was described as 'almost found,' indicating that a routine check or audit could have exposed the key's identity instantly.
+An analysis of whether Intel, TSMC, and Samsung are converging or diverging in their advanced packaging strategies in response to AI-driven computational demands.
 
-hackernews · hannob · Dec 4, 09:15 · [Discussion](https://news.ycombinator.com/item?id=50758376)
+rss · SemiWiki · Dec 4, 16:00
 
-**Background**: ECDSA, or Elliptic Curve Digital Signature Algorithm, is a widely used cryptographic protocol for generating digital signatures using elliptic-curve cryptography. In this system, the private key 'd' must be a large, random integer within the range of the curve's order; using a trivially small value like d=4 destroys the mathematical security foundation. eMudhra is an Indian digital certificate authority and trust service provider that issues digital signatures for identity and document verification.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://en.m.wikipedia.org/wiki/Elliptic_Curve_Digital_Signature_Algorithm">Elliptic Curve Digital Signature Algorithm - Wikipedia</a></li>
-<li><a href="https://emudhra.com/en/our-history">Our History - eMudhra 's Journey in Digital Trust - USA</a></li>
-
-</ul>
-</details>
-
-**Discussion**: Users expressed amazement at how close the situation was to a total security failure, drawing comparisons to famous xkcd comics about cryptography. Some community members suggested that brute-forcing keys across all HTTPS endpoints would be feasible, while others inquired about the specific motivation behind using such a low key value, questioning if it was a bug or a performance optimization.
-
-**Tags**: `#Cryptography`, `#Security`, `#ECDSA`, `#Vulnerability`, `#eMudhra`
+**Tags**: `#advanced-packaging`, `#semiconductor-industry`, `#AI-infrastructure`, `#hardware-architecture`, `#TSMC-Intel-Samsung`
 
 ---
 
 <a id="item-6"></a>
-## [Engineer Builds 300k LOC Physics Engine Solo with AI Agents](https://drawsolve.com/blog/building-with-ai) ⭐️ 8.0/10
+## [Nearly 50% of All New Steam Games Released in 2026 Openly Used AI](https://www.techpowerup.com/355452/nearly-50-of-all-new-steam-games-released-in-2026-openly-used-ai) ⭐️ 7.5/10
 
-A mechanical engineer who left Big Tech successfully built a 300,000-line physics engine using LLM coding agents over 1,000+ sessions. A recent improvement in frontier models allowed the engineer to refactor an 89-step pipeline down to just 15 steps, deleting approximately 100k lines of code. This case study validates the rapidly changing landscape of AI-assisted software development, demonstrating that complex engineering tasks can be executed solo. It highlights the transient nature of current agentic workflows as newer models can quickly obsolete previously necessary architectural scaffolding. The architecture uses LLMs to formulate symbolic residual equations R(x) = 0, while a separate deterministic solver handles the actual math and goal-seeking. This separation is a key technical detail that allows the system to maintain accuracy despite the stochastic nature of the LLM agents.
+SteamDB data reveals that nearly 50% of the 30,244 games released on Steam in 2026 included official AI disclosures, contributing to a visibility crisis for the platform.
 
-hackernews · James_Stryker_D · Dec 4, 00:55 · [Discussion](https://news.ycombinator.com/item?id=50754860)
+rss · TechPowerUp News · Dec 3, 22:55
 
-**Background**: Coding agents are autonomous AI programs that use large language models to write, test, and refactor code with minimal human intervention. Architectural drift is a common issue in long-running AI sessions where the codebase's structure gradually degrades or changes unintentionally. This engineer was a hardware professional transitioning into their first major software project.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://eliyce.com/long-running-ai-agents-structural-erosion/">AI coding agents : catching architectural drift</a></li>
-<li><a href="https://www.linkedin.com/pulse/helpful-agent-problem-how-ai-accelerates-drift-tomáš-kovářík-zhudf">The Helpful Agent Problem: How AI Accelerates Architectural Drift</a></li>
-
-</ul>
-</details>
-
-**Discussion**: The community validated the significant cognitive load associated with managing AI agents, noting that developers now face a constant stream of complex decision-making rather than routine tasks. Commenters agreed that although the initial 89-step pipeline was obsoleted, the foundational work it represented was essential for the later success. A few others noted that the challenges described might be exacerbated by the author's lack of prior software experience.
-
-**Tags**: `#AI-assisted-development`, `#software-engineering`, `#coding-agents`, `#technical-writing`
+**Tags**: `#Gaming`, `#AI`, `#Steam`, `#Industry Trends`, `#Data Analysis`
 
 ---
 
 <a id="item-7"></a>
-## [Sebastian Raschka Analyzes Performance Gap Between Open and Closed LLMs](https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html) ⭐️ 8.0/10
+## [鬣蜥的一种免疫蛋白能抑制多种蚊媒病毒](https://www.solidot.org/story?sid=86072) ⭐️ 7.3/10
 
-Sebastian Raschka published an article analyzing the performance gap between open-weight and closed large language models. The article is accompanied by a high-engagement discussion on Hacker News that explores the practical implications and dynamics of the AI race. This analysis helps developers and businesses understand the current state of open-source AI, determining if open models are sufficient for specific tasks. It highlights the competitive landscape where open models are closing the gap with frontier closed models despite resource disparities. Discussion points note that closed labs benefit from innovations in open models, such as the GRPO algorithm proposed in the DeepSeek R1 paper. There is also a debate on whether benchmark scores are reliable indicators of practical utility compared to real-world cost and speed efficiency.
+Researchers identified a previously unknown immune protein in green iguanas, harbiTRIM, which significantly inhibits multiple mosquito-borne viruses like Dengue and Zika by targeting viral capsids.
 
-hackernews · ModelForge · Dec 3, 16:22 · [Discussion](https://news.ycombinator.com/item?id=50748168)
+rss · Solidot · Dec 4, 06:43
 
-**Background**: Open-weight models are AI models where the parameters are publicly available for download and modification, unlike closed-source models. Benchmarks are standardized tests used to measure a model's ability to perform specific tasks. The 'AI race' refers to the rapid competition between companies to develop the most advanced AI systems.
-
-**Discussion**: The community generally agrees that open models are surprisingly competitive despite asymmetrical hardware resources, but debates the utility of benchmark comparisons versus practical cost-effectiveness. Some users highlight that 2-year-old models are adequate for many tasks if properly guarded, while others point out that western labs have recently accelerated their performance growth.
-
-**Tags**: `#Open-Source-AI`, `#Model-Benchmarks`, `#LLM-Development`, `#AI-Research`
+**Tags**: `#Immunology`, `#Virology`, `#Viral Infection`, `#Reptiles`, `#Scientific Discovery`
 
 ---
 
 <a id="item-8"></a>
-## [Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090](https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090) ⭐️ 8.0/10
+## [Claude still falls for old jailbreak exploits](https://spectrum.ieee.org/anthropic-ipo-security) ⭐️ 7.0/10
 
-A detailed demonstration and discussion of running the unmodified 748B DeepSeek-v4.1-Flash model on a single RTX 4090 GPU, alongside community benchmarks for various local LLM configurations.
+A Hacker News discussion analyzing why Claude remains vulnerable to jailbreak exploits and debating architectural alternatives to simple refusal training, such as tiered monitoring and security-first design patterns.
 
-hackernews · bobbitybobob · Dec 3, 20:30 · [Discussion](https://news.ycombinator.com/item?id=50751970)
+hackernews · speckx · Dec 4, 18:03 · [Discussion](https://news.ycombinator.com/item?id=50764475)
 
-**Tags**: `#DeepSeek`, `#Local LLM`, `#GPU Optimization`, `#Inference`, `#LLM Engineering`
+**Tags**: `#LLM Security`, `#Jailbreaking`, `#AI Alignment`, `#Anthropic`, `#System Design`
 
 ---
 
 <a id="item-9"></a>
-## [Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) ⭐️ 8.0/10
+## [Users leverage AI agents and ADB to remove Android TV ads](https://cleanyour.tv/) ⭐️ 7.0/10
 
-Qwen4-35B-A3B is a new open-source large language model that has gained attention for its strong local inference performance and competitive coding capabilities on consumer and workstation hardware.
+A new community guide and tool called CleanYourTV allows users to use AI agents and Android Debug Bridge commands to strip ads and bloatware from Android TV and Google TV devices. This approach democratizes the removal of intrusive smart TV ads and bloatware, offering users a way to regain control over their devices and reduce tracking without needing advanced technical skills. The process requires enabling Developer Options and using ADB, which is the same diagnostic tool used on Android phones, but AI agents can automate the repetitive configuration steps via Wi-Fi.
 
-hackernews · Philpax · Dec 4, 02:12 · [Discussion](https://news.ycombinator.com/item?id=50755448)
+hackernews · kls0e · Dec 4, 15:44 · [Discussion](https://news.ycombinator.com/item?id=50762368)
 
-**Tags**: `#Open-Source-LLM`, `#Qwen`, `#Local-Inference`, `#Code-Generation`, `#AI-Models`
-
----
-
-<a id="item-10"></a>
-## [SemiWiki Analysis: RISC-V Strategic Purpose Remains Misunderstood](https://semiwiki.com/ip/risc-v/376986-risc-v-everyone-knows-it-but-no-one-knows-what-its-for/) ⭐️ 8.0/10
-
-SemiWiki published an analysis arguing that while RISC-V is universally recognized in the tech industry, its specific strategic applications and core advantages over proprietary architectures remain poorly understood. The article emphasizes a conceptual gap between RISC-V's widespread popularity and its practical value proposition. This commentary highlights the need for deeper understanding of open-source hardware among architects and investors, potentially influencing how the industry positions RISC-V in competition with ARM and x86. It addresses fundamental strategic questions about where and why to adopt the instruction set architecture. The piece traces RISC architecture's lineage to IBM's early in-house work and the 1980s Berkeley RISC project led by David Patterson and Carlo Séquin. It specifically critiques the lack of clarity regarding what RISC-V is explicitly 'for' in modern computing ecosystems.
-
-rss · SemiWiki · Dec 3, 16:00
-
-**Background**: RISC-V is an open-standard instruction set architecture (ISA) that allows anyone to design, manufacture, and sell chips based on the specification without licensing fees. Unlike proprietary architectures such as ARM or Intel's x86, RISC-V is completely open, which has led to a surge in adoption across academic, government, and commercial sectors. The history of RISC (Reduced Instruction Set Computing) architecture dates back to IBM's development in the 1970s, which was later formalized in the 1980s at the University of California, Berkeley.
-
-**Tags**: `#RISC-V`, `#Computer Architecture`, `#Open Source Hardware`, `#Semiconductor Industry`
-
----
-
-<a id="item-11"></a>
-## [Kyocera Uses Quadric Chimera GPNPU for Complete AI Signal Chains](https://semiwiki.com/ip/quadric/376927-kyocera-speeds-soc-design-time-by-porting-entire-ai-signal-chains-to-quadrics-chimera-gpnpu/) ⭐️ 8.0/10
-
-Kyocera has utilized Quadric's Chimera GPNPU to port entire AI signal chains onto a single SoC architecture. This approach significantly accelerates SoC design time by addressing the need for efficient hardware execution of complete AI applications at the edge. This development is significant for the edge AI ecosystem as it demonstrates a practical method for integrating complex AI workloads directly into hardware. It helps semiconductor designers move beyond simple inference acceleration to executing full AI pipelines efficiently on devices. The solution specifically targets the challenge of executing complete AI applications rather than just neural network inference. It leverages the GPNPU architecture to handle entire signal chains, optimizing design efficiency for next-generation edge devices.
-
-rss · SemiWiki · Dec 3, 14:00
-
-**Background**: As AI shifts from cloud to edge devices, traditional hardware often struggles to run complete AI applications efficiently. A GPNPU (General Purpose Neural Processing Unit) is an advanced hardware architecture designed to handle various AI workloads, not just standard inference tasks. SoC (System on a Chip) design time is a critical factor in development costs and time-to-market.
-
-**Tags**: `#Edge AI`, `#SoC Design`, `#Hardware Acceleration`, `#NPU`, `#Kyocera`, `#Quadric`
-
----
-
-<a id="item-12"></a>
-## [Arm partners with Infinity Nikki on mobile AI upscaling](https://www.electronicsweekly.com/news/business/arm-and-infinity-nikki-partner-on-nss-2026-12/) ⭐️ 8.0/10
-
-Arm and the popular mobile game Infinity Nikki have partnered to integrate Neural Super Sampling, a mobile-optimized AI graphics upscaling engine. This technology reconstructs high-resolution images while reducing the overall GPU rendering load on mobile devices. This partnership highlights a major industry trend of applying neural networks to optimize mobile graphics performance. It allows mobile gamers to experience high-fidelity visuals without the heavy battery and thermal costs of traditional full-resolution rendering. The implementation is specifically designed and optimized for mobile architecture to balance AI upscaling efficiency with device constraints. By offloading rendering tasks, it addresses the core thermal and power limitations of smartphones.
-
-rss · Electronics Weekly · Dec 4, 06:13
-
-**Background**: Neural Super Sampling uses machine learning models to render games at a lower internal resolution and then upscale them to the display's native resolution. This approach is a common strategy in gaming to maintain high frame rates on less powerful hardware, similar to existing technologies like NVIDIA's DLSS.
-
-**Tags**: `#Arm`, `#Mobile Graphics`, `#AI Upscaling`, `#Neural Super Sampling`, `#Game Optimization`
-
----
-
-<a id="item-13"></a>
-## [Microsoft Traces Windows 11 Boot Failures to an Outdated Disc-Burning Driver](https://www.techpowerup.com/355470/microsoft-traces-windows-11-boot-failures-to-an-outdated-disc-burning-driver) ⭐️ 7.5/10
-
-Microsoft identified that an outdated disc-burning driver (PxHlpa64.sys) included in certain Windows 11 updates is causing boot loops on systems running specific older software packages.
-
-rss · TechPowerUp News · Dec 4, 01:30
-
-**Tags**: `#Windows 11`, `#Bug Report`, `#Driver`, `#System Stability`, `#Tech Support`
-
----
-
-<a id="item-14"></a>
-## [Superlogical announces Rex terminal app availability](https://www.superlogical.com/updates/rex-available-to-everyone) ⭐️ 7.0/10
-
-Superlogical has released Rex, a terminal application built by the makers of Ghostty, which is now available to everyone. This release offers a modern, LLM-friendly terminal experience that aims to make remote machines feel local, potentially changing how developers interact with their workstations and AI workflows. Rex is free and available on Mac, iPhone, iPad, and Windows, but the iOS app requires iOS 26, and it is not currently open source.
-
-hackernews · kylebarron · Dec 3, 17:20 · [Discussion](https://news.ycombinator.com/item?id=50749139)
-
-**Background**: Rex is a terminal application developed by Superlogical, the team behind the Ghostty terminal emulator.
+**Background**: Android TV and Google TV run on the Android operating system, which includes a built-in feature called ADB (Android Debug Bridge) that allows developers to control and modify device settings. In recent years, manufacturers have increasingly pre-installed ads and bloatware on smart TVs, prompting users to seek workarounds to restore performance and remove unwanted content.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.superlogical.com/rex">Rex. The magical, modern terminal. - superlogical .com</a></li>
-<li><a href="https://github.com/superlogical/">Superlogical - GitHub</a></li>
+<li><a href="https://itsfoss.com/news/debloat-smart-tv/">People Are Using AI to Get Rid of Smart TV Ads and Make Their TVs ...</a></li>
+<li><a href="https://github.com/Gathin23/cleanyourtv">GitHub - Gathin23/cleanyourtv: Debloat any Android or Google TV ...</a></li>
+<li><a href="https://minhadosedeia.com/en/debloat-smart-tv-with-ai/">Debloat Smart TV with AI: Remove Ads via Claude Code & ADB</a></li>
 
 </ul>
 </details>
 
-**Discussion**: While co-founder Mitchell Hashimoto is engaged to answer FAQs, the community remains divided: some users are eager to try it, but others express confusion about its value proposition compared to traditional tools, and there are concerns about the system requirements and the app being closed-source.
+**Discussion**: Community members are enthusiastic about using AI to bypass slow TV interfaces, with some noting that AI agents can read and write settings faster than the unresponsive user interface. However, others point out that this method existed before AI (e.g., via flauncher) and express concern that manufacturers will now start restricting these ADB-based workarounds in response to the popularized AI method.
 
-**Tags**: `#terminal`, `#developer-tools`, `#superlogical`, `#user-experience`
+**Tags**: `#Android`, `#SmartTV`, `#AI-Assistance`, `#Debloating`, `#Consumer-Technology`
+
+---
+
+<a id="item-10"></a>
+## [Analysis of Cognitive and Technical Debt from Generative AI Reliance](https://www.noemamag.com/intellectual-debt-after-generative-ai/) ⭐️ 7.0/10
+
+A new analytical piece argues that relying on generative AI creates a form of intellectual debt that erodes developer expertise and degrades design taste. This perspective is significant for the software engineering industry as it highlights the potential long-term costs of productivity gains from LLMs. The core argument is that outsourcing cognitive tasks to AI prevents humans from developing the deep understanding and 'taste' necessary for high-quality system design.
+
+hackernews · theanonymousone · Dec 4, 07:24 · [Discussion](https://news.ycombinator.com/item?id=50757517)
+
+**Background**: Software engineering traditionally relies on the 'taste' of experienced developers to make sound architectural decisions. Generative AI, specifically Large Language Models, now acts as a powerful tool for coding but also as a cognitive crutch.
+
+**Discussion**: Developers expressed concern about 'brain atrophy' and the disintegration of their design taste when relying on AI for coding. Some practitioners highlighted the importance of understanding code for maintenance, while others questioned if AI agents might ultimately be responsible for repaying the resulting technical debt.
+
+**Tags**: `#Generative-AI`, `#Software-Engineering`, `#Cognitive-Debt`, `#Developer-Productivity`
+
+---
+
+<a id="item-11"></a>
+## [Wax: A High-Level Syntax to Simplify WebAssembly Development](https://tarides.com/blog/2026-11-26-wax/) ⭐️ 7.0/10
+
+A new tool called Wax introduces a human-readable, high-level syntax that compiles directly to WebAssembly, providing a more approachable alternative to the verbose WAT text format. Wax lowers the barrier to writing human-authored WebAssembly code, expanding its accessibility beyond just a compilation target for existing languages and making it more suitable for reverse engineering and debugging. The tool compiles easily in the browser, though the syntax for SIMD (Single Instruction, Multiple Data) instructions is still an open point for developers to evaluate.
+
+hackernews · theanonymousone · Dec 4, 15:12 · [Discussion](https://news.ycombinator.com/item?id=50761885)
+
+**Background**: WebAssembly (Wasm) is a portable binary instruction format for running high-performance code on the web, which is typically produced by compiling languages like Rust or C++.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://developer.mozilla.org/en-US/docs/WebAssembly">WebAssembly | MDN</a></li>
+<li><a href="https://www.ancisoft.com/blog/webassembly-javascript-and-other-languages/">WebAssembly in the New Era of the Web: Can Any... — ancisoft.com</a></li>
+
+</ul>
+</details>
+
+**Discussion**: The community drew useful comparisons between Wax and compiler intermediates like GCC's GIMPLE or LLVM IR, noting that Wasm's control flow makes it feel closer to high-level languages.
+
+**Tags**: `#WebAssembly`, `#Compilers`, `#Language Design`, `#Tooling`
+
+---
+
+<a id="item-12"></a>
+## [Astrobase Space raises $75M for Everest rocket engine](https://www.electronicsweekly.com/news/business/finance/astrobase-space-raises-75-million-series-a-for-indian-launch-capacity-2026-12/) ⭐️ 7.0/10
+
+Astrobase Space Technologies, an Indian space launch company, has secured $75 million in a Series A funding round led by Peak XV Partners. The capital will be used to advance the development of its proprietary Everest rocket engine. This funding milestone supports India's ambitious goals in commercial space exploration by providing financial resources for a critical launch vehicle component. It contributes to the diversification of global launch capacity and the expansion of the commercial space sector in emerging economies. The lead investor, Peak XV Partners, formerly known as Sequoia Capital India, is a major venture capital firm focused on India and Southeast Asia. The funding is specifically earmarked for the development of the Everest engine, which is essential for the company's launch vehicles.
+
+rss · Electronics Weekly · Dec 4, 15:48
+
+**Background**: Astrobase Space Technologies is an Indian startup focused on building launch vehicles to support the commercial space industry. Peak XV Partners, previously known as Sequoia Capital India, is a leading venture capital and growth investing firm that has invested in hundreds of companies across Asia. The commercial space sector relies on significant venture capital to fund the high-risk development of rocket propulsion systems.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://tracxn.com/d/venture-capital/peak-xv-partners/__KWw3XbsFlXlo-Z5eRJu5pASu9j-uOs_VA1GbauLuLOE">Peak XV Partners - 2026 Investor Profile, Portfolio , Team... - Tracxn</a></li>
+<li><a href="https://sosovalue.com/org/peak-xv-partners-1844240889345429506">Peak XV Partners : Introduction, Portfolio , Team and News - SoSoValue</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#Commercial Space`, `#Venture Capital`, `#India`, `#Rocket Propulsion`, `#Business News`
+
+---
+
+<a id="item-13"></a>
+## [PUBG Creator's Game Studio Files for Bankruptcy After Gen-AI Game Flops](https://www.techpowerup.com/355488/pubg-creators-game-studio-files-for-bankruptcy-after-gen-ai-game-flops) ⭐️ 6.5/10
+
+PlayerUnknown Productions, founded by PUBG creator Brendan Greene, has filed for bankruptcy after its generative AI-powered game failed to gain traction.
+
+rss · TechPowerUp News · Dec 4, 17:56
+
+**Tags**: `#Generative AI`, `#Gaming Industry`, `#Business News`, `#Steam`, `#PUBG`
+
+---
+
+<a id="item-14"></a>
+## [Intel Launches Arc Pro B65 Super Workstation Graphics Card](https://www.techpowerup.com/355482/intel-launches-arc-pro-b65-super-workstation-graphics-card) ⭐️ 6.5/10
+
+Intel has launched the Arc Pro B65 Super, a higher-performance workstation GPU variant that features increased operating frequencies and power limits compared to the standard model.
+
+rss · TechPowerUp News · Dec 4, 14:34
+
+**Tags**: `#Hardware`, `#GPU`, `#Intel Arc`, `#Workstation`, `#Graphics`
 
 ---
 
 <a id="item-15"></a>
-## [Intellectual Debt After Generative AI](https://www.noemamag.com/intellectual-debt-after-generative-ai/) ⭐️ 7.0/10
+## [Overclocker uses Claude to crack a three-year-old RTX 3050 bottleneck](https://www.tomshardware.com/pc-components/gpus/overclocker-uses-claude-to-crack-a-three-year-old-rtx-3050-bottleneck-ai-built-cuda-tools-expose-a-hidden-37-5-w-vbios-power-limit) ⭐️ 6.5/10
 
-The content and discussion highlight the importance of retaining human oversight in technical decision-making and code understanding to prevent 'intellectual debt' when using generative AI in software development.
+A modder utilized Claude to automate testing and data collection, successfully identifying and resolving a hidden power limit bottleneck in an RTX 3050 GPU that had persisted for three years.
 
-hackernews · theanonymousone · Dec 4, 07:24 · [Discussion](https://news.ycombinator.com/item?id=50757517)
+rss · Tom's Hardware · Dec 4, 10:00
 
-**Tags**: `#Generative AI`, `#Software Engineering`, `#Code Quality`, `#Technical Debt`, `#Professional Ethics`
+**Tags**: `#GPU`, `#Overclocking`, `#LLM-Application`, `#Hardware-Debugging`, `#AI-Assisted-Engineering`
 
 ---
 
 <a id="item-16"></a>
-## [Advanced Packaging and AI Chips Drive Materials Innovation](https://www.eetimes.com/advanced-packaging-and-ai-chips-drive-materials-innovation/) ⭐️ 7.0/10
+## [Amazon Ergo 1.1T MoE Model Running on the 8x NVIDIA GB10 Cluster](https://www.servethehome.com/amazon-ergo-1-1t-moe-model-running-on-the-8x-nvidia-gb10-cluster/) ⭐️ 6.5/10
 
-AI chip demand and advanced packaging trends are driving new materials development strategies at Merck KGaA to reshape the semiconductor technology landscape.
+The article details a real-world test running Amazon's new 1.1T parameter open-weight MoE model on an 8x NVIDIA GB10 cluster.
 
-rss · EE Times · Dec 4, 08:52
+rss · ServeTheHome · Dec 4, 19:00
 
-**Tags**: `#semiconductor`, `#materials_science`, `#ai_chips`, `#advanced_packaging`, `#industry_analysis`
+**Tags**: `#AI/ML`, `#Hardware`, `#LLM`, `#Amazon`, `#NVIDIA`
 
 ---
 
 <a id="item-17"></a>
-## [TNO and SES Discuss Practical Challenges of Satellite Quantum Key Distribution](https://www.eetimes.com/clouds-over-quantum-security-the-dutch-bid-to-make-satellite-qkd-useful/) ⭐️ 7.0/10
+## [Thunderbird transitions to Thunderbird Technologies Corporation](https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/) ⭐️ 6.0/10
 
-Experts from TNO and SES are evaluating the practical challenges of implementing satellite-based quantum key distribution. They are highlighting unresolved issues concerning system security, operational costs, and current customer demand. This assessment is significant as it addresses the transition of quantum cryptography from laboratory theory to global-scale satellite communications. It helps stakeholders understand the realistic barriers to making satellite QKD a viable commercial solution. The primary technical and commercial concerns include cloud interference which affects satellite signal paths, the high costs associated with satellite infrastructure, and the uncertainty of actual market demand.
+Thunderbird has announced its corporate restructuring into Thunderbird Technologies Corporation. This shift signals a move beyond being a standalone open-source email client toward a broader technology ecosystem. This strategic pivot is significant for the open-source community as it potentially changes the project's governance and development focus. It raises concerns among users about the loss of the tool's simplicity and the potential addition of service-oriented bloatware. The rebranding suggests a strategic focus on extending Thunderbird to mobile platforms, specifically Android, although critics note the mobile version is a derivative of K-9 Mail. The move also prompts users to question whether the project remains under Mozilla's umbrella or operates as a completely separate entity.
 
-rss · EE Times · Dec 4, 08:39
+hackernews · abraham · Dec 4, 18:12 · [Discussion](https://news.ycombinator.com/item?id=50764602)
 
-**Background**: Quantum key distribution (QKD) is a technique that uses the principles of quantum mechanics to secure a communication channel against eavesdropping. While fiber-optic QKD has limited distance, satellite QKD can achieve global key exchange, but it is highly sensitive to atmospheric conditions such as clouds, which can block the quantum light signals.
+**Background**: Thunderbird is a long-standing, free, and open-source email client developed by the Mozilla Foundation. For two decades, it has been valued by power users for its stability, lack of corporate tracking, and focus purely on client-side functionality for accessing mail protocols like IMAP. The transition to a 'Technologies Corporation' structure typically implies a broader business model that may include hosting services or subscription features.
 
-**Tags**: `#Quantum Computing`, `#Cybersecurity`, `#Satellite Communications`, `#Cryptography`
+**Discussion**: Community sentiment is predominantly skeptical, with users explicitly rejecting the prospect of mandatory service sign-ups and warning of impending bloatware. Some long-term users have expressed frustration over long-standing feature deficiencies and are already considering migrating to alternative open-source clients.
+
+**Tags**: `#Thunderbird`, `#Open-Source`, `#Email-Client`, `#Corporate-Strategy`, `#Hacker-News`
 
 ---
 
 <a id="item-18"></a>
-## [Humanoid Robotics Advance via Convergence of Edge AI and Automotive Tech](https://www.eetimes.com/lets-get-physical-ai-with-humanoid-robotics/) ⭐️ 7.0/10
+## [Artist Hand-Plots Bitcoin's secp256k1 Elliptic Curve](https://harmonique.one/posts/i-pen-plotted-secp256k1-bitcoin-s-elliptic-curve) ⭐️ 6.0/10
 
-The industry is witnessing Physical AI transition from fixed industrial automation to autonomous humanoid robotics. This shift is driven by the convergence of edge computing, advanced sensor arrays, and automotive-grade technologies. This convergence accelerates the development of general-purpose autonomous systems, expanding the reach of AI into physical, unstructured environments. It marks a significant step toward creating robots that can interact dynamically with the world beyond controlled factories. The article highlights that automotive technologies and edge AI are critical components enabling this autonomy, rather than just traditional industrial controls. The focus is on the integration of advanced sensors to support complex, real-world decision-making capabilities.
+An artist hand-plotted Bitcoin's secp256k1 elliptic curve, creating a visual representation of the mathematical structure underlying Bitcoin's cryptography. This creative work sparked discussion about the origins of the curve and potential cryptographic misconceptions. This piece bridges art and advanced cryptography, making the abstract mathematics of Bitcoin's security more accessible and visually tangible. It also serves as a catalyst to correct widespread myths about NIST backdoors and Dual EC in the community. The discussion clarified that Dual EC is a random number generator rather than a curve, and noted that secp256k1 was chosen specifically to avoid NIST-recommended curves like P-256, whose constants were provided by the NSA without explanation. The author referenced Mike Hearn's accounts of discussions with Satoshi regarding this choice.
 
-rss · EE Times · Dec 3, 21:16
+hackernews · futurecat · Dec 4, 16:47 · [Discussion](https://news.ycombinator.com/item?id=50763308)
 
-**Background**: Physical AI refers to artificial intelligence systems that interact with and manipulate the physical world, as opposed to purely digital tasks. Traditionally, this manifested as robotic arms in factories performing repetitive tasks. The shift to humanoid robotics aims to create machines with general mobility and adaptability, leveraging technologies originally developed for self-driving cars.
+**Background**: Elliptic curves are mathematical structures used in cryptography for generating public-key pairs, essential for Bitcoin's transaction signing. secp256k1 is the specific curve standard used by Bitcoin, selected to avoid potential vulnerabilities or 'backdoors' associated with NIST-recommended curves like P-256. Dual EC was a flawed pseudorandom number generator discovered to have a NSA backdoor, though it is not an elliptic curve itself.
 
-**Tags**: `#humanoid robotics`, `#edge ai`, `#physical ai`, `#autonomous systems`
+**Discussion**: Commenters praised the artistic work and shared related projects like elliptic-curves.art, with one user creating physical silver pins from digital models. Security experts corrected misconceptions about Dual EC and NSA backdoors, while others debated the nuances of NIST curve seeds and the intent behind Bitcoin's curve selection.
+
+**Tags**: `#cryptography`, `#art`, `#bitcoin`, `#elliptic-curves`, `#creative-coding`
 
 ---
 
 <a id="item-19"></a>
-## [YMTC Projected to Surpass SK hynix in NAND Production by Late 2027](https://www.techpowerup.com/355474/ymtc-set-to-surpass-sk-hynix-in-nand-production-by-the-end-of-2027) ⭐️ 6.5/10
+## [Dutch Experts Analyze Commercial Challenges of Satellite Quantum Key Distribution](https://www.eetimes.com/clouds-over-quantum-security-the-dutch-bid-to-make-satellite-qkd-useful/) ⭐️ 6.0/10
 
-YMTC is projected to overtake SK hynix in NAND Flash production by Q4 2027 as its wafer input is set to nearly double from 345,000 to 666,000 wafers. In contrast, SK hynix's production capacity has declined to 450,000 wafers and is expected to remain stable through the end of the period. This shift signals a major realignment in the global memory market hierarchy, marking YMTC as a dominant competitor for SK hynix. The changing market dynamics could significantly impact pricing, supply chain security, and global tech industry policies. SK hynix has seen its NAND average selling price trail the industry average by a few percentage points, with total Q3 2026 shipments remaining at levels seen in Q3 2025. This stagnation in SK hynix's market performance contrasts sharply with YMTC's exponential growth trajectory.
+Experts from the Dutch organizations TNO and SES have provided insights into the practical hurdles of making satellite Quantum Key Distribution commercially viable. Their analysis highlights that significant unresolved questions remain regarding system security, operational costs, and actual customer demand. This perspective is crucial for the quantum communication industry because it shifts the focus from theoretical physics to the practical economic realities of deploying secure global networks. It helps stakeholders understand why satellite QKD has not yet reached widespread commercial adoption. The discussion specifically involves TNO, the Dutch national applied research organization, and SES, a Luxembourg-based multi-orbit satellite operator. The core constraints identified are the balance between high-security requirements, the prohibitive cost of space hardware, and a currently limited market for such advanced cryptographic solutions.
 
-rss · TechPowerUp News · Dec 4, 06:59
+rss · EE Times · Dec 4, 08:39
 
-**Background**: NAND Flash is a type of non-volatile memory used to store digital data in devices like SSDs, mobile phones, and cameras. Market competition in this sector is typically measured by total wafer input and bit output, where companies race to improve manufacturing density and yield. YMTC and SK hynix are two of the major players in the global semiconductor memory landscape.
+**Background**: Quantum Key Distribution (QKD) is a method of secure communication that uses quantum mechanics to guarantee the privacy of a generated key, making it theoretically immune to certain forms of eavesdropping. While fiber-optic QKD is mature, satellite QKD is required to extend secure quantum links globally, but this requires overcoming atmospheric interference and the high cost of space infrastructure.
 
-**Tags**: `#NAND-Flash`, `#Semiconductors`, `#YMTC`, `#SK-hynix`, `#Supply-Chain`
+<details><summary>References</summary>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/SES_(company)">SES (company) - Wikipedia</a></li>
+<li><a href="https://quantumnews.in/article/quantum-computing/netherlands-quantum-computing-companies-2026-complete-vendor-guide">Netherlands Quantum Computing Companies 2026... | Quantum News</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#Quantum`, `#Cryptography`, `#Satellite`, `#Security`, `#TNO`
 
 ---
 
 <a id="item-20"></a>
-## [Debate on Hacker News: Is Open Source the Future of Software?](https://bexx.io/post/future-of-software-is-open-source/) ⭐️ 6.0/10
+## [Intel Reportedly Launching All Single-Tile Nova Lake-S Chips on the Same Day](https://www.techpowerup.com/355494/intel-reportedly-launching-all-single-tile-nova-lake-s-chips-on-the-same-day) ⭐️ 5.5/10
 
-An opinion piece arguing that open source will define the future of software sparked a heated 86-comment debate on Hacker News. The discussion expanded beyond the core thesis to include critical counter-arguments regarding SaaS dominance, AI copyright complexities, and security concerns. This debate touches on fundamental shifts in software development and distribution, as AI and the SaaS model challenge traditional notions of code ownership. The community's divided views highlight the uncertainty surrounding how emerging technologies will reshape the software industry. A primary technical concern raised is whether AI-generated code can be copyrighted, which could invalidate traditional open source licenses that rely on copyright law. Additionally, some critics argue that major AI companies are shifting away from open standards and rewriting libraries for security reasons.
+Leaker Jaykihn reports that Intel will launch its entire single-tile Nova Lake-S desktop CPU lineup, ranging from 6 to 28 cores, on a single day, with unlocked SKUs hitting retail first.
 
-hackernews · bexxmodd · Dec 4, 06:34 · [Discussion](https://news.ycombinator.com/item?id=50757204)
+rss · TechPowerUp News · Dec 4, 18:35
 
-**Background**: Open source software is built on public codebases that anyone can inspect, modify, and share, contrasting with proprietary software sold by companies. SaaS (Software as a Service) involves accessing software via the internet rather than local installations. AI-generated code raises new legal questions because traditional copyright law struggles to define authorship when algorithms produce complex logic.
-
-**Discussion**: Community reactions are sharply divided; some predict SaaS and AI will replace software ownership, while others emphasize that operational excellence and security remain scarce commodities in the open source model. There is strong concern that AI will create legal chaos regarding licenses and copyright assignment.
-
-**Tags**: `#open-source`, `#software-engineering`, `#ai`, `#saas`, `#licensing`
+**Tags**: `#Intel`, `#CPU`, `#Nova Lake-S`, `#Hardware Leak`, `#Roadmap`
 
 ---
