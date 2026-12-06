@@ -5,244 +5,260 @@ date: 2026-12-06
 lang: en
 ---
 
-> From 43 items, 13 important content pieces were selected
+> From 36 items, 15 important content pieces were selected
 
 ---
 
-1. [Anthropic and OpenAI Issue Joint Statement on Cryptographic Advances](#item-1) ⭐️ 10.0/10
-2. [NVIDIA Halts Server Shipments for Export Compliance Review](#item-2) ⭐️ 9.5/10
-3. [Confirmed P-256 Weakness Triggers Browser Deprecation and Market Shifts](#item-3) ⭐️ 9.3/10
-4. [P-256 Elliptic Curve Cryptography Suspected of New Theoretical Break](#item-4) ⭐️ 9.0/10
-5. [China’s ‘scientific’ satellite reportedly tried to shoot down a ground-launched missile with a projectile shot from space](#item-5) ⭐️ 8.5/10
-6. [Applying The Bitter Lesson to AI Agent Memory Systems](#item-6) ⭐️ 8.0/10
-7. [OpenSSH: "switch default key type generated to ECDSA NISTP384"](#item-7) ⭐️ 8.0/10
-8. [Intel Confirms Hyper-Threading Flaw Across Multiple CPU Generations, No Fix Planned](#item-8) ⭐️ 7.5/10
-9. [Claude LLM Controls Low-Cost Drone, Challenging Expensive Autonomy Stacks](#item-9) ⭐️ 7.0/10
-10. [Mistral AI Launches Vibe, a European-Hosted Coding Agent for VS Code](#item-10) ⭐️ 7.0/10
-11. [OpenBridge Launches as Modern Open Standard for Industrial UIs](#item-11) ⭐️ 6.0/10
-12. [DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166](#item-12) ⭐️ 6.0/10
-13. [WINDRV adds modern driver support to legacy DOS and Windows systems](#item-13) ⭐️ 5.5/10
+1. [Making Open-Source Models Reliable Research Assistants for Mathematicians](#item-1) ⭐️ 9.0/10
+2. [OpenSSH adds support for composite ML-DSA 87 / ECDSA p384](#item-2) ⭐️ 9.0/10
+3. [MAI Transcribe 2.5: The new frontier of speech recognition](#item-3) ⭐️ 8.0/10
+4. [OpenAI CFO clarifies $3B ad run rate derived from single day](#item-4) ⭐️ 8.0/10
+5. [Intel Begins Initial Production of Nine-Reticle Class AI Chip Package](#item-5) ⭐️ 8.0/10
+6. [DAISY 1.2 Rewrites Windows Games Natively for Apple Silicon Macs](#item-6) ⭐️ 7.5/10
+7. [300 Companies Smuggled $108M in Nvidia GPUs to Russia Despite Sanctions](#item-7) ⭐️ 7.5/10
+8. [Wrist-mounted radar turns your forearm into a multi-finger, force-sensitive trackpad](#item-8) ⭐️ 7.5/10
+9. [How fast can you break an elliptic curve?](#item-9) ⭐️ 7.0/10
+10. [U.S. nuclear missile base orders seven DJI drones despite Pentagon ban](#item-10) ⭐️ 6.5/10
+11. [Linux 5.x 系列内核终止支持](#item-11) ⭐️ 6.3/10
+12. [Hacker News Critiques AI-Generated UI Anti-Patterns and Medium Limitations](#item-12) ⭐️ 6.0/10
+13. [Intel Core 2000HX Raptor Lake-HX Next Specs Leaked for Q2 2027](#item-13) ⭐️ 5.5/10
+14. [IT THINKS! allows players to build a GPU from a single logic gate](#item-14) ⭐️ 5.5/10
+15. [Xilinx FPGA-based Pentium Pro PC runs Windows 95 and Quake](#item-15) ⭐️ 5.5/10
 
 ---
 
 <a id="item-1"></a>
-## [Anthropic and OpenAI Issue Joint Statement on Cryptographic Advances](https://www.anthropic.com/news/joint-statement-cryptography) ⭐️ 10.0/10
+## [Making Open-Source Models Reliable Research Assistants for Mathematicians](https://hy.tencent.ai/research/hymath?langVersion=en) ⭐️ 9.0/10
 
-Anthropic and OpenAI released a joint statement disclosing a significant advance in cryptography that potentially undermines current encryption standards. The companies have restricted access to these findings and are not publishing their methods or exact discovery timelines. This announcement is a paradigm-shifting event for the tech industry, as a potential fundamental break in cryptography by two leading AI labs raises critical questions about national security and global data protection. Defenders and governments need clarity to make effective risk management choices regarding encryption standards. Speculation suggests the new algorithm reduces the security of an N-bit elliptic curve key from N/2 bits to N/3 bits, but this is not an immediate threat requiring only nation-state level resources. Notably, cryptographer Shafi Goldwasser has commented that slowing legitimate research will not prevent adversaries from making similar discoveries.
+Tencent's open-source Hy4 model system, combined with Lean verification, solved 65 open mathematical problems, demonstrating that smaller open models can achieve high-level mathematical reasoning through robust feedback loops.
 
-hackernews · aghuang · Dec 5, 17:22 · [Discussion](https://news.ycombinator.com/item?id=50775641)
+hackernews · iamjs · Dec 6, 16:04 · [Discussion](https://news.ycombinator.com/item?id=50784883)
 
-**Background**: Modern encryption standards like RSA and Elliptic Curve Cryptography (ECC) rely on mathematical problems that are assumed to be computationally hard to solve. A cryptographic break typically means an algorithm has been found that can solve these problems efficiently, rendering current data unencrypted if retroactively applied. The joint statement indicates that independent research by major AI labs can now uncover such vulnerabilities, changing the landscape of cryptographic security.
-
-**Discussion**: The community debate centers on the justification of secrecy, with users arguing that defenders need transparency to manage risks even if the threat requires nation-state resources. There is skepticism about the statement that restricting research prevents adversaries, and some users question if the release of frontier models will be delayed.
-
-**Tags**: `#cryptography`, `#AI`, `#security`, `#breaking-news`
+**Tags**: `#AI Research`, `#Automated Theorem Proving`, `#Lean`, `#Open Source`, `#Mathematics`
 
 ---
 
 <a id="item-2"></a>
-## [NVIDIA Halts Server Shipments for Export Compliance Review](https://www.techpowerup.com/355523/nvidia-reportedly-halts-all-server-shipments-for-export-compliance-re-checks) ⭐️ 9.5/10
+## [OpenSSH adds support for composite ML-DSA 87 / ECDSA p384](https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94) ⭐️ 9.0/10
 
-NVIDIA has reportedly halted all server shipments to manufacturing partners to undergo a re-review of export compliance following the reinstatement of its CEO. The pause is a response to new U.S. export control regulations that took effect on November 19. This complete halt in server shipments will cause significant delays in hardware delivery, creating months-long waits for customers in affected regions like Singapore and Malaysia. The move reflects the escalating impact of export controls on the global AI hardware supply chain. The compliance review process is expected to take at least eight weeks, and at least two server partners had already paused shipments independently. Customers in affected regions currently cannot even reapply for Global Trade Compliance approval.
+OpenSSH integrates support for the composite ML-DSA 87 / ECDSA P-384 cryptographic suite, marking a significant step towards post-quantum security in widespread infrastructure.
 
-rss · TechPowerUp News · Dec 6, 00:55
+hackernews · weeha · Dec 6, 05:37 · [Discussion](https://news.ycombinator.com/item?id=50781297)
 
-**Background**: Recent U.S. export controls require a license to ship advanced AI chips to several Asian and South American countries. This regulation also restricts data centers anywhere that rent large amounts of compute to Chinese companies.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://www.charteredsemi.com/semiconductor-export-controls-explained/">Semiconductor Export Controls Explained (November 2026)</a></li>
-<li><a href="https://www.cbsnews.com/news/nvidia-export-control-committee-china-chips/">Nvidia 's board forms export oversight panel after scrutiny... - CBS News</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#NVIDIA`, `#Supply Chain`, `#Export Controls`, `#AI Hardware`, `#Enterprise IT`
+**Tags**: `#OpenSSH`, `#Post-Quantum Cryptography`, `#Security`, `#ML-DSA`, `#Networking`
 
 ---
 
 <a id="item-3"></a>
-## [Confirmed P-256 Weakness Triggers Browser Deprecation and Market Shifts](https://www.solidot.org/story?sid=86085) ⭐️ 9.3/10
+## [MAI Transcribe 2.5: The new frontier of speech recognition](https://microsoft.ai/news/mai-transcribe-2-5/) ⭐️ 8.0/10
 
-Bruce Schneier confirmed that the ECC P-256 curve has a security weakness, causing Google Chrome to announce the deprecation of P-256 certificates in 2027. The revelation triggered immediate volatility in the Bitcoin market, with values dropping to $41,000 and $3.6 billion in positions being liquidated. This represents a major paradigm shift in web security standards as major browsers migrate to post-quantum algorithms, while the direct threat to Bitcoin highlights the vulnerability of cryptographic infrastructure to consensus-based security models. Google recommends migrating server keys to hybrid ML-KEM mechanisms like X25519MLKEM768, while Mozilla adopts a more cautious approach. Bitcoin developers have set a January 2027 deadline for post-quantum signature proposals to address the crisis.
+Microsoft releases MAI Transcribe 2.5, a new speech recognition model that users report excels in transcription accuracy, speaker attribution, and handling non-native accents, sparking debate about on-premise vs. cloud solutions.
 
-rss · Solidot · Dec 5, 12:52
+hackernews · gmays · Dec 6, 04:03 · [Discussion](https://news.ycombinator.com/item?id=50780836)
 
-**Background**: ECC P-256 is a widely used elliptic curve for public-key cryptography, forming the foundation for many web security certificates. Its confirmation of weakness forces the industry to accelerate the transition to post-quantum cryptographic standards designed to resist both classical and quantum attacks.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://grokipedia.com/page/X25519MLKEM768">X25519MLKEM768</a></li>
-<li><a href="https://en.wikipedia.org/wiki/Elliptic-curve_cryptography">Elliptic - curve cryptography - Wikipedia</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#Cryptography`, `#Security`, `#ECC`, `#Post-Quantum`, `#Bitcoin`
+**Tags**: `#speech-recognition`, `#ai-models`, `#microsoft-ai`, `#transcription`, `#nlp`
 
 ---
 
 <a id="item-4"></a>
-## [P-256 Elliptic Curve Cryptography Suspected of New Theoretical Break](https://www.int08h.com/post/how-cooked-are-your-keys/) ⭐️ 9.0/10
+## [OpenAI CFO clarifies $3B ad run rate derived from single day](https://twitter.com/ns123abc/status/2128911006709457268) ⭐️ 8.0/10
 
-Recent analysis and NSA guidance suggest that NIST P-256 elliptic curve cryptography has been compromised by a specific 'little-b' break, whereas RSA-2048 remains relatively secure, prompting a debate on asymmetric cryptanalysis progress. This development implies that data encrypted with P-256 today is vulnerable to future decryption, necessitating immediate transition to post-quantum algorithms for any secret intended for long-term confidentiality. The 'little-b' break is theoretically specific to elliptic curves, meaning that P-384 may still be safe and that O(2^(n/3)) attacks might not be feasible, though the exact computational complexity remains under community debate.
+OpenAI's CFO revealed that the reported $3 billion ad run rate was annualized from just one day of revenue, not a consistent monthly figure. This nuance sparked debate about whether the standard financial framing could be misinterpreted as a sustained performance metric. This clarification is critical for stakeholders evaluating OpenAI's commercial viability, especially in the context of a potential IPO where transparent and accurate revenue reporting is essential. It highlights the difference between marketing-friendly annualized figures and sustainable operational performance. The CFO explicitly disclaimed that the single-day spike is not expected to be consistent in the short term. The figure originated from a Wall Street Journal report regarding OpenAI's plans to expand advertising in ChatGPT.
 
-hackernews · int08h · Dec 5, 17:37 · [Discussion](https://news.ycombinator.com/item?id=50775795)
+hackernews · Noaidi · Dec 6, 14:46 · [Discussion](https://news.ycombinator.com/item?id=50784182)
 
-**Background**: Elliptic-curve cryptography (ECC) is a public-key system based on elliptic curves that allows for smaller key sizes and faster computations compared to RSA. NIST P-256 is a standard curve used in TLS, and 'little-b' refers to theoretical weaknesses that reduce security strength without immediately breaking the algorithm. Post-quantum cryptography, such as ML-KEM, is designed to resist both classical and quantum attacks.
+**Background**: Run rates are financial metrics that extrapolate recent performance over a longer period, often used to project future results. Annualizing a single day's revenue can significantly inflate the perceived scale of a business, making it crucial for investors to understand the underlying data granularity.
 
-<details><summary>References</summary>
-<ul>
-<li><a href="https://neilmadden.blog/2026/12/04/is-elliptic-curve-crypto-broken/">Is elliptic curve crypto broken? – Neil Madden</a></li>
-<li><a href="https://en.wikipedia.org/wiki/Elliptic-curve_cryptography">Elliptic-curve cryptography - Wikipedia</a></li>
-<li><a href="https://www.cyberkendra.com/2026/12/nsa-post-quantum-cryptography-warning-explained.html">NSA Post-Quantum Warning Explained: Is RSA-2048 Broken?</a></li>
+**Discussion**: Community reactions were mixed, with some arguing the CFO's statement was reasonable and transparent because she explicitly disclaimed the lack of consistency. Others raised concerns about the potential for this framing to mislead shareholders if OpenAI were to proceed with an IPO.
 
-</ul>
-</details>
-
-**Discussion**: The community is surprised that RSA-2048 might survive an attack that specifically breaks ECC-256, leading some to suspect undisclosed NSA intelligence. A major concern is that encrypted data captured today could be decrypted later, forcing users to immediately swap to better encryption for sensitive secrets, while others remain skeptical about the practicality of breaking 256-bit ECC on current supercomputers.
-
-**Tags**: `#Cryptography`, `#Security`, `#Post-Quantum`, `#Elliptic Curve`, `#RSA`
+**Tags**: `#OpenAI`, `#Financial Reporting`, `#Business`, `#AI Industry`
 
 ---
 
 <a id="item-5"></a>
-## [China’s ‘scientific’ satellite reportedly tried to shoot down a ground-launched missile with a projectile shot from space](https://www.tomshardware.com/tech-industry/space/chinas-scientific-satellite-reportedly-tried-to-shoot-down-a-ground-launched-missile-with-a-projectile-shot-from-space-attempted-a-bullet-hitting-a-bullet-missile-intercept-from-orbit-u-s-officials-call-it-a-system-of-many-targets) ⭐️ 8.5/10
+## [Intel Begins Initial Production of Nine-Reticle Class AI Chip Package](https://semiwiki.com/semiconductor-manufacturers/intel/377167-intel-claims-a-foundry-first-with-its-nine-reticle-ai-chip-package/) ⭐️ 8.0/10
 
-A Chinese scientific satellite reportedly attempted to intercept a ground-launched missile by firing a projectile from space, a capability described by U.S. officials as a 'system of many targets.'
+Intel Foundry has initiated production of a 120x120mm chip package in the nine-reticle class, which allows multiple processors and high-bandwidth memory stacks to be housed in a single assembly. The company also completed HBM certifications with Samsung, SK Hynix, and Micron to support this advanced packaging. This milestone makes Intel the only foundry currently capable of mass-producing nine-reticle packages, providing a crucial capability for scaling AI accelerators and competing with TSMC. It enables the construction of larger, more powerful AI chips necessary for modern data center workloads. The package utilizes Intel's EMIB-T advanced packaging technology, and initial-lot production for the first customer product using this 120x120mm format began following a design completion. Intel is also developing larger 240x240mm quarter-panel designs for future mass production expected around 2027.
 
-rss · Tom's Hardware · Dec 5, 14:06
+rss · SemiWiki · Dec 6, 16:00
 
-**Tags**: `#space technology`, `#defense systems`, `#geopolitics`, `#orbital mechanics`, `#missile interception`
+**Background**: A reticle is the maximum field of view of a photolithography tool, and a nine-reticle class package refers to a chip assembly that requires stitching together nine separate wafers or die to reach a massive 120x120mm footprint. Advanced packaging techniques, such as 2.5D integration with High Bandwidth Memory (HBM), are essential for breaking the 'memory wall' in AI computing by allowing data to move faster between processors and memory.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://thetechnews.com/posts/intel-foundry-9-reticle-ai-packages-hbm-certification">Intel Foundry Begins Mass Production of 9-Reticle AI Packages ...</a></li>
+<li><a href="https://xenospectrum.com/en/intel-emib-t-initial-production/">Intel Foundry Starts Initial Production of 120mm EMIB-T ...</a></li>
+<li><a href="https://wccftech.com/intel-becomes-the-only-foundry-able-to-mass-produce-9x-reticle-packages-spanning-120-x-120-mm-with-240-x-240-mm-quarter-panel-designs-in-development/">Intel Becomes The Only Foundry Able To Mass-Produce 9x ...</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#Intel`, `#Semiconductor Manufacturing`, `#AI Chips`, `#Advanced Packaging`, `#Foundry`
 
 ---
 
 <a id="item-6"></a>
-## [Applying The Bitter Lesson to AI Agent Memory Systems](https://hatchery.build/blog/the-bitter-lesson-for-agent-memory) ⭐️ 8.0/10
+## [DAISY 1.2 Rewrites Windows Games Natively for Apple Silicon Macs](https://www.techpowerup.com/355531/windows-games-can-now-run-natively-on-apple-silicon-through-daisy-1-2) ⭐️ 7.5/10
 
-Hatchery Build published an analysis arguing that AI agent memory should prioritize scalable, simple approaches over complex hand-tuned ontologies. The post applies Richard Sutton's 'The Bitter Lesson' to suggest that brute-force scaling and simple structures often outperform intricate, human-designed memory architectures. This perspective is significant for AI engineers designing multi-session agents, as it challenges the assumption that complex knowledge graphs or rigid databases are necessary for effective long-term memory. It encourages a shift toward simpler, scalable infrastructure that aligns with the growing capabilities of large language models. Practitioners report that current built-in memory features in tools like Claude can inject excessive context, leading to performance issues and incorrect generalizations. A proposed alternative is a simple directory structure for storing specs and research, which remains effective without binding structural constraints on the agent's hot path.
+NullMoth Systems released DAISY 1.2, a free tool that converts both 32-bit and 64-bit Windows executables into native arm64 code for macOS. This update also adds support for AVX/AVX2 instructions and converts Direct3D 12 shaders to Apple's Metal API. This breakthrough removes the need for runtime translation layers like Rosetta 2 or Wine, offering a new path for Windows gaming on Apple Silicon without the performance overhead of emulation. It is a significant step forward for Mac users who want to play unsupported PC games natively. DAISY requires macOS 12 or newer, and it cannot convert games with kernel-level anti-cheat or Steam DRM. The 64-bit version of Chocolate Doom 3.1.1 was converted in about 10 minutes on an M1 Pro MacBook Pro.
 
-hackernews · tosh · Dec 6, 00:06 · [Discussion](https://news.ycombinator.com/item?id=50779419)
+rss · TechPowerUp News · Dec 6, 19:37
 
-**Background**: 'The Bitter Lesson' is an essay by AI researcher Richard Sutton, which argues that general-purpose methods based on computation and learning will ultimately outperform specialized human knowledge. In the context of AI agents, 'memory' refers to the system's ability to store and retrieve information across multiple interactions or sessions, which is crucial for maintaining context in long-term tasks.
+**Background**: Historically, running Windows games on Macs has relied on compatibility layers like Wine or Apple's Rosetta 2 translation layer. Because Apple Silicon chips do not support x86 instructions or AVX extensions, direct code translation has been a major bottleneck for high-performance PC gaming on the Mac platform.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://ullyer.medium.com/the-legendary-openai-engineers-must-have-classic-a-bitter-lesson-1948e6ac6c4a">The Legendary OpenAI Engineer’s Must-Have Classic: A Bitter Lesson</a></li>
+<li><a href="https://www.notebookcheck.net/No-Wine-no-Rosetta-Free-Mac-app-rewrites-Windows-games-for-Apple-Silicon.1469237.0.html">No Wine, no Rosetta: Free Mac app rewrites Windows games for ...</a></li>
+<li><a href="https://github.com/nullmoth/daisy">GitHub - nullmoth/daisy: Rewrites Windows programs, old 32 ...</a></li>
+<li><a href="https://www.techpowerup.com/355531/windows-games-can-now-run-natively-on-apple-silicon-through-daisy-1-2">Windows Games Can Now Run Natively on Apple Silicon Through...</a></li>
 
 </ul>
 </details>
 
-**Discussion**: Community members generally agree with the article's thesis, citing personal experiences where built-in memory features caused context bloat and logical errors. Several users advocate for disabling default memory or using simple, unstructured file systems instead of complex ontologies, emphasizing that a fresh session with a precise prompt is often superior to accumulated, messy context.
-
-**Tags**: `#agent-memory`, `#LLM`, `#AI-architecture`, `#hackernews`
+**Tags**: `#Apple Silicon`, `#Game Emulation`, `#Cross-Platform`, `#macOS`, `#DirectX`
 
 ---
 
 <a id="item-7"></a>
-## [OpenSSH: "switch default key type generated to ECDSA NISTP384"](https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8) ⭐️ 8.0/10
+## [300 Companies Smuggled $108M in Nvidia GPUs to Russia Despite Sanctions](https://www.tomshardware.com/tech-industry/policy/at-least-300-companies-routed-usd108-million-in-nvidia-gpus-to-russia-despite-sanctions-chips-later-found-in-ai-drones-and-cruise-missiles-jetson-chips-discovered-in-wreckage) ⭐️ 7.5/10
 
-OpenSSH has switched its default key generation to ECDSA NIST P-384, a move driven by the adoption of composite post-quantum algorithms and concerns over NIST-curve security, sparking high-level debate on cryptographic standards and alternatives like Curve448.
+An investigation revealed that over 300 companies routed $108 million worth of Nvidia GPUs into Russia in violation of sanctions. These chips were subsequently detected in military hardware, including AI drones and cruise missiles. This exposes a critical loophole in global export control regimes, posing a direct threat to national security. It highlights how advanced AI hardware is being repurposed for offensive military systems, complicating sanctions enforcement for governments. The investigation noted that most of the 300 companies involved had only exported the products once, suggesting coordinated one-off transactions rather than ongoing supply chains. Jetson chips were specifically identified in the wreckage of military targets.
 
-hackernews · throw0101d · Dec 5, 12:51 · [Discussion](https://news.ycombinator.com/item?id=50772977)
+rss · Tom's Hardware · Dec 6, 16:06
 
-**Tags**: `#OpenSSH`, `#Cryptography`, `#ECDSA`, `#Post-Quantum`, `#Security`
+**Background**: Nvidia produces high-performance computing chips that are critical for training and running artificial intelligence models. Many governments impose export sanctions on these chips to prevent rival nations from enhancing their military and cyber capabilities. Smuggling these chips involves bypassing official customs and verification channels, often using transshipment hubs.
+
+**Tags**: `#export-controls`, `#nvidia`, `#geopolitics`, `#supply-chain`, `#ai-security`
 
 ---
 
 <a id="item-8"></a>
-## [Intel Confirms Hyper-Threading Flaw Across Multiple CPU Generations, No Fix Planned](https://www.techpowerup.com/355512/intel-confirms-hyper-threading-flaw-across-multiple-cpu-generations-no-fix-planned) ⭐️ 7.5/10
+## [Wrist-mounted radar turns your forearm into a multi-finger, force-sensitive trackpad](https://www.tomshardware.com/peripherals/wearable-tech/wrist-mounted-radar-turns-your-forearm-into-a-multi-finger-force-sensitive-trackpad-millimeter-wave-radar-fits-in-a-4-to-5mm-watch-bezel-achieves-over-92-percent-gesture-accuracy-after-a-4-minute-ai-calibration) ⭐️ 7.5/10
 
-Intel has confirmed a Hyper-Threading flaw affecting multiple CPU generations, including Raptor Lake and Xeon variants, which can cause delayed instruction execution but will not be fixed with a software update.
+The EpiPad is a wrist-mounted millimeter-wave radar device that turns the user's forearm into a high-accuracy, force-sensitive trackpad with minimal calibration time.
 
-rss · TechPowerUp News · Dec 5, 14:27
+rss · Tom's Hardware · Dec 6, 14:40
 
-**Tags**: `#Intel`, `#Hyper-Threading`, `#CPU Architecture`, `#Bug`, `#Raptor Lake`
+**Tags**: `#wearable-technology`, `#human-computer-interaction`, `#mmWave-radar`, `#hardware-innovation`, `#ai-calibration`
 
 ---
 
 <a id="item-9"></a>
-## [Claude LLM Controls Low-Cost Drone, Challenging Expensive Autonomy Stacks](https://oleksgorpynich.com/blog/claude-drone) ⭐️ 7.0/10
+## [How fast can you break an elliptic curve?](https://ecdlp.live/) ⭐️ 7.0/10
 
-A developer demonstrated that a $100 drone can be piloted autonomously using Claude's vision and reasoning capabilities, replacing complex proprietary software with a simple API integration. This experiment signifies that advanced large language models are beginning to replace multi-million-dollar specialized autonomy stacks, potentially democratizing robotic control systems. The setup relies on Claude's visual reasoning to make flight decisions based on live video, which is currently most viable in indoor environments due to outdoor depth estimation limitations like ±10m errors in Depth Anything V2.
+An interactive website allows users to estimate the difficulty of solving the Elliptic Curve Discrete Logarithm Problem for various curve sizes, sparking discussion on the feasibility of breaking standard cryptographic curves.
 
-hackernews · oleksg · Dec 5, 23:13 · [Discussion](https://news.ycombinator.com/item?id=50778976)
+hackernews · grittygrease · Dec 6, 17:44 · [Discussion](https://news.ycombinator.com/item?id=50785772)
 
-**Background**: Traditionally, autonomous drone systems required massive, expensive software development involving specialized deep learning pipelines to detect obstacles and navigate. Recently, the 'Bitter Lesson' concept in AI suggests that general-purpose learning methods like LLMs are starting to outperform these specialized, hand-crafted autonomy solutions.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://platform.claude.com/docs/en/build-with-claude/vision">Vision - Claude Platform Docs</a></li>
-<li><a href="https://script-kit.github.io/claude-research/docs/core/vision-capabilities">Claude Vision and Multi-Modal Capabilities</a></li>
-
-</ul>
-</details>
-
-**Discussion**: Commenters express amazement at how a $100 drone can replicate functionality that previously required $100M startups, while also debating the practical safety limits of using LLMs in outdoor environments with less precise depth data.
-
-**Tags**: `#LLM`, `#Robotics`, `#Autonomy`, `#ComputerVision`, `#Drones`
+**Tags**: `#Cryptography`, `#Elliptic Curves`, `#Security`, `#Educational Resource`
 
 ---
 
 <a id="item-10"></a>
-## [Mistral AI Launches Vibe, a European-Hosted Coding Agent for VS Code](https://mistral.ai/products/vibe/) ⭐️ 7.0/10
+## [U.S. nuclear missile base orders seven DJI drones despite Pentagon ban](https://www.tomshardware.com/tech-industry/drones/u-s-nuclear-missile-base-orders-seven-dji-drones-despite-pentagon-ban-procurement-officer-wanted-specific-chinese-brand-to-make-up-red-force-for-counter-uas-training) ⭐️ 6.5/10
 
-Mistral AI has launched Vibe, a new coding agent for Visual Studio Code that replaces its previous tool, Le Chat. Vibe hosts Mistral's own models along with third-party options like GLM and DeepSeek on European servers. Vibe provides a European-hosted alternative to US-based coding assistants, addressing data sovereignty concerns and reducing dependency on providers like OpenAI or Anthropic. This is significant for developers and enterprises in Europe prioritizing local data infrastructure. Vibe is accessible as a VS Code extension and supports API pricing models, which may be more expensive than flat-rate subscriptions for heavy workloads. It hosts a variety of LLMs on European infrastructure rather than relying solely on a single proprietary model.
+A U.S. nuclear missile base purchased seven DJI drones despite a Pentagon ban to train security forces on recognizing and countering Chinese-made UAS.
 
-hackernews · doener · Dec 5, 15:38 · [Discussion](https://news.ycombinator.com/item?id=50774578)
+rss · Tom's Hardware · Dec 6, 15:05
 
-**Background**: Mistral AI is a major European artificial intelligence research and development organization that builds and hosts large language models. Coding agents are specialized AI tools integrated into code editors that assist developers by generating, reviewing, or refactoring code autonomously.
-
-**Discussion**: Users report that Vibe performs well for standard coding tasks and chat, though some find it slightly less thorough than US models like Claude for complex 'deep research'. Community sentiment is strongly influenced by the desire for data sovereignty and reduced dependence on US tech companies, though cost remains a factor for heavy users.
-
-**Tags**: `#Mistral`, `#AI Coding Agents`, `#Developer Tools`, `#LLM`, `#Open Source`
+**Tags**: `#Military`, `#UAS`, `#DJI`, `#Procurement`, `#Security`
 
 ---
 
 <a id="item-11"></a>
-## [OpenBridge Launches as Modern Open Standard for Industrial UIs](https://www.openbridge.no/) ⭐️ 6.0/10
+## [Linux 5.x 系列内核终止支持](https://www.solidot.org/story?sid=86089) ⭐️ 6.3/10
 
-OpenBridge has been introduced as a modern, open-source design standard specifically for industrial user interfaces. It was recently discussed on Hacker News, highlighting its construction using the Lit framework and providing a comprehensive toolkit for designing industrial workplaces. Standardizing industrial user interfaces improves safety, consistency, and usability in high-stakes environments like shipping and control rooms. The adoption of modern web technologies like Lit makes these specialized design systems more maintainable and interoperable across various platforms. The OpenBridge system is built using the Lit framework, a lightweight library for building fast web components that work in any framework or without one. A recent release of OpenBridge 6.1 focuses on standardizing vessel bridge interface design, with design files available immediately and code libraries updated in March.
+Greg Kroah-Hartman announced the final releases for Linux 5.10 and 5.15 LTS kernels, officially ending support for the 5.x series and shifting maintenance focus to the 6.x LTS line.
 
-hackernews · starkparker · Dec 5, 21:31 · [Discussion](https://news.ycombinator.com/item?id=50778049)
+rss · Solidot · Dec 6, 15:46
 
-**Background**: Human-Machine Interfaces (HMI) are critical in industrial automation, serving as the primary control and display interfaces for managing complex machinery. Lit is a modern JavaScript library developed by Google that simplifies the creation of web components, which are reusable, encapsulated HTML tags that work across browsers. Open-source design systems like Material Design provide guidelines and components for consistent user experiences, and OpenBridge applies this concept to the specialized domain of industrial operations.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://www.openbridge.no/">OpenBridge | Industrial User Interface design system</a></li>
-<li><a href="https://smartmaritimenetwork.com/2025/12/10/openbridge-6-1-released-to-standardise-vessel-bridge-interface-design/">OpenBridge 6.1 released to standardise ... - Smart Maritime Network</a></li>
-<li><a href="https://lit.dev/">Lit</a></li>
-
-</ul>
-</details>
-
-**Discussion**: The community noted that OpenBridge is the third major design system in the military or control space built with Lit, following SpaceX and the US Space Force. Critics raised concerns about the immature mobile experience, such as overlapping menus and background scrolling issues. Additionally, there was skepticism about the system's openness, as many resources were linked to Figma rather than being fully accessible open-source code.
-
-**Tags**: `#Design Systems`, `#Industrial UI`, `#Lit`, `#Frontend Development`, `#Human-Computer Interaction`
+**Tags**: `#Linux`, `#Kernel`, `#Maintenance`, `#EOL`
 
 ---
 
 <a id="item-12"></a>
-## [DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166](https://dreamstation.systems/personal/dkimdebian.html) ⭐️ 6.0/10
+## [Hacker News Critiques AI-Generated UI Anti-Patterns and Medium Limitations](https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb) ⭐️ 6.0/10
 
-An analysis of how the timing of DKIM's introduction coincided with the discovery of a critical OpenSSL vulnerability, leading to persistent insecure key configurations in email systems today.
+A widely shared Gist titled 'LLM UI Smells and How to Avoid Them' catalogues common visual anti-patterns in AI-generated interfaces. The post drew significant criticism for lacking visual examples while discussing a topic that requires them. As generative AI becomes the primary driver of UI code production, recognizing and avoiding 'default' visual tics is critical for maintaining professional design standards and user trust. The debate highlights a gap between text-based guidance and the visual nature of interface design. The source is a plain text Gist that lacks the visual examples necessary for a UI/UX topic, leading to accessibility complaints in the comments. Some users noted that the writing style and use of specific analogies gave the text a strong AI-generated 'smell'.
 
-hackernews · robinpie · Dec 5, 19:12 · [Discussion](https://news.ycombinator.com/item?id=50776787)
+hackernews · supermatt · Dec 6, 13:36 · [Discussion](https://news.ycombinator.com/item?id=50783703)
 
-**Tags**: `#email-security`, `#dkim`, `#openssl`, `#vulnerabilities`, `#infrastructure`
+**Background**: In software engineering, 'code smells' refer to indicators of potential problems in the codebase that may suggest deeper architectural issues. In the context of UI/UX, 'smells' refer to recurring, low-quality visual patterns—like default gradients or excessive padding—that are frequently generated by Large Language Models (LLMs) trained on average web data, often lacking human creative intent.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://daily.dev/posts/llm-ui-smells-and-how-to-avoid-them-yblk22brf">LLM UI Smells and How to Avoid Them - daily.dev</a></li>
+<li><a href="https://zeli.app/story/50783703">LLMs Keep Adding Glowing Purple Orbs · Hacker News | Zeli</a></li>
+
+</ul>
+</details>
+
+**Discussion**: Commenters largely agreed that the listed AI UI tics are real but argued that similar issues predate AI, citing long-standing trends in human-driven marketing and 'bland average' design. Many users found the lack of images in a text-only Gist to be a major accessibility flaw, and a significant portion suspected the article itself was written by an LLM.
+
+**Tags**: `#UI/UX`, `#Generative-AI`, `#Code-Quality`, `#Hacker-News`
 
 ---
 
 <a id="item-13"></a>
-## [WINDRV adds modern driver support to legacy DOS and Windows systems](https://www.tomshardware.com/video-games/retro-gaming/dev-revamps-45-year-old-dos-and-windows-3-1-with-drivers-that-support-modern-audio-disks-and-usb-on-new-systems-adds-nvme-usb4-thunderbolt-intel-hd-audio-and-blu-ray-udf-support) ⭐️ 5.5/10
+## [Intel Core 2000HX Raptor Lake-HX Next Specs Leaked for Q2 2027](https://www.techpowerup.com/355533/intel-core-2000hx-raptor-lake-hx-next-specs-leak-reportedly-arriving-in-q2-2027) ⭐️ 5.5/10
 
-The open-source project WINDRV has revamped 45-year-old DOS and Windows 3.1 by integrating new drivers that support modern hardware. This enables these legacy operating systems to interface with NVMe storage, USB, and high-definition audio devices. This development significantly lowers the barrier for retrocomputing enthusiasts and preservationists by allowing classic operating systems to function on modern computing hardware. It extends the usable lifespan of legacy software without requiring expensive specialized vintage hardware. The WINDRV project specifically adds support for NVMe, USB4, Thunderbolt, Intel HD Audio, and Blu-ray UDF standards. These additions ensure compatibility with contemporary motherboard architectures that lack legacy ISA or parallel ports.
+Reliable leaker Jaykihn published the full specifications for Intel's upcoming Core 2000HX 'Raptor Lake-HX Next' laptop processors, which are scheduled for release in Q2 2027. The leaked SKUs include the Core 9 2800HX, Core 7 2700HX, and Core 7 2600HX, offering minor clock speed improvements over their 14th-generation predecessors. This leak provides the first official-looking details on Intel's next-generation high-performance mobile CPUs, allowing the laptop OEM industry to plan their product roadmaps for 2027. It confirms that Intel is continuing to update its hybrid architecture for laptops, although the modest performance gains suggest a focus on maturity and efficiency rather than a major architectural breakthrough. The flagship Core 9 2800HX matches the i9-14900HX exactly, retaining 8 P-cores and 16 E-cores with a 5.8 GHz boost. A notable change is the Core 7 2600HX, which drops its minimum clock frequency from 800 MHz to 300 MHz, a feature exclusive to the laptop Raptor Lake Next chips.
 
-rss · Tom's Hardware · Dec 5, 14:47
+rss · TechPowerUp News · Dec 6, 20:46
 
-**Background**: Operating systems like DOS and Windows 3.1 were designed in the 1980s and early 1990s, relying on hardware interfaces that have since been phased out from modern computers. Modern systems use USB for connectivity and NVMe for storage, making it difficult to run old operating systems natively without emulation or extensive modification.
+**Background**: Intel's hybrid architecture, introduced with 12th-gen processors, combines high-power P-cores for heavy tasks with efficient E-cores for background work. The 'Raptor Lake' codename refers to the 13th and 14th-generation CPUs, while 'Raptor Lake-HX Next' likely denotes a refresh of this specific high-performance mobile line. The 'HX' suffix in Intel's naming convention typically indicates unlocked multipliers and high power limits, targeting gaming and workstation laptops.
 
-**Tags**: `#retrocomputing`, `#legacy-operating-systems`, `#drivers`, `#hardware-emulation`, `#preservation`
+<details><summary>References</summary>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Raptor_Lake">Raptor Lake - Wikipedia</a></li>
+<li><a href="https://www.intel.com/content/www/us/en/support/articles/000091896/processors.html">What Is Performance Hybrid Architecture? - Intel</a></li>
+<li><a href="https://artofpc.com/cpu-names/">A Guide to Intel and AMD CPU Naming Conventions – Art of PC</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#Intel`, `#Hardware`, `#CPUs`, `#Leak`, `#Laptops`
+
+---
+
+<a id="item-14"></a>
+## [IT THINKS! allows players to build a GPU from a single logic gate](https://www.tomshardware.com/video-games/pc-gaming/steam-game-lets-you-build-your-own-gpu-from-scratch-title-turns-engineering-problems-into-a-factory-simulation-while-teaching-you-about-logic) ⭐️ 5.5/10
+
+The Steam game "IT THINKS! - Build Your Own GPU" offers a hands-on hardware puzzle experience where players start with a single NAND gate and progressively design a working GPU. The title features 62 engineering contracts and includes a free demo that showcases all ten contracts from Act 1. This game gamifies complex computer architecture concepts, providing an intuitive and interactive learning tool for understanding logic design and systems optimization. It connects educational simulation with the gaming market, appealing to hardware enthusiasts and students. The full game costs $14.99 and provides options to test designs using DirectX 12 or Vulkan. Players must manage resources and optimize systems, blending engineering puzzles with factory simulation mechanics.
+
+rss · Tom's Hardware · Dec 6, 14:20
+
+**Background**: A GPU (Graphics Processing Unit) is a specialized processor built for parallel computing, traditionally used for rendering graphics but now essential for AI and high-performance computing. Logic gates, such as the NAND gate mentioned in the game, are fundamental electronic circuits used to implement the basic operations of digital logic.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://store.steampowered.com/app/5196330/IT_THINKS_Build_Your_Own_GPU/">IT THINKS! - Build Your Own GPU on Steam Top Stories IT THINKS! - Build Your Own GPU Demo on Steam IT THINKS! Build Your Own GPU: Circuit Puzzle Game Offers ... IT THINKS! Build Your Own GPU: Official Site and Free Browser ... Steam game lets you build your own GPU from scratch — title ... Someone made a game where you can build your own GPU IT THINKS!: Build Your Own GPU — Press Kit | Catchy Games</a></li>
+<li><a href="https://windowsforum.com/news/it-thinks-build-your-own-gpu-circuit-puzzle-game-offers-free-steam-and-browser-demos.455599/">IT THINKS! Build Your Own GPU: Circuit Puzzle Game Offers ...</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#GPU-Architecture`, `#Educational-Gaming`, `#Logic-Design`, `#Simulation`, `#Hardware`
+
+---
+
+<a id="item-15"></a>
+## [Xilinx FPGA-based Pentium Pro PC runs Windows 95 and Quake](https://www.tomshardware.com/video-games/retro-gaming/homemade-pentium-pro-class-pc-released-for-xilinx-fpga-users-z86-pc-platform-demonstrated-running-windows-95-nt-4-and-quake) ⭐️ 5.5/10
+
+A complete Pentium Pro-class PC environment has been released for users of Xilinx UltraScale+ FPGA boards. This platform demonstrates the ability to run legacy operating systems like Windows 95 and NT 4.0, as well as classic games such as Quake, on programmable hardware. This project showcases the advanced capabilities of modern FPGAs in emulating complex x86 architectures and entire PC ecosystems for retro-computing. It serves as a technical benchmark for hobbyists who prefer hardware-accurate emulation over software-based approaches for preservation and gaming. The system targets Xilinx UltraScale+ boards and specifically emulates the performance class of the Pentium Pro processor. It is demonstrated to successfully execute Windows 95, NT 4.0, and the game Quake, indicating a functional x86 pipeline on the FPGA fabric.
+
+rss · Tom's Hardware · Dec 6, 13:05
+
+**Background**: FPGA emulation differs from software emulation by recreating the original hardware logic directly on the chip, often resulting in more accurate cycle-level behavior. The Pentium Pro was a significant x86 processor from the late 1990s that introduced out-of-order execution to the consumer market. Xilinx UltraScale+ FPGAs are high-end programmable chips that offer the logic density required to synthesize complex CPU cores and peripheral interfaces.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://forum.vcfed.org/index.php?threads/is-fpga-emulation.1254442/">Is FPGA ' emulation '? | Vintage Computer Federation Forums</a></li>
+<li><a href="https://www.androidauthority.com/fpga-vs-software-emulation-3497449/">FPGA vs software emulation : Which is best for retro gaming?</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#FPGA`, `#Emulation`, `#Retro-Computing`, `#Hardware`, `#Xilinx`
 
 ---
