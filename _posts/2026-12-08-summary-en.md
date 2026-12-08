@@ -5,304 +5,358 @@ date: 2026-12-08
 lang: en
 ---
 
-> From 83 items, 20 important content pieces were selected
+> From 77 items, 20 important content pieces were selected
 
 ---
 
-1. [Critical Vulnerability Chain in TeamViewer Clients](#item-1) ⭐️ 9.0/10
-2. [Trump breaks ground on TSMC fab in Phoenix](#item-2) ⭐️ 9.0/10
-3. [MiniMax says its M4 model on Huawei’s Ascend 950DT matches rivals on Nvidia’s GB300 in tokens per chip](#item-3) ⭐️ 8.5/10
-4. [Unprivileged users can hijack TCP ports on Linux kernels since 4.11](#item-4) ⭐️ 8.0/10
-5. [Samsung Pushes for Another 20% DRAM Price Hike in Q4](#item-5) ⭐️ 7.5/10
-6. [China Could Block Samsung and SK hynix from Licensing YMTC's 3D Stacking Tech](#item-6) ⭐️ 7.5/10
-7. [China Launches Mice with Wireless Brain Computer Interfaces Into Space](#item-7) ⭐️ 7.5/10
-8. [Musk claims Starlink V4 will outperform undersea cables](#item-8) ⭐️ 7.5/10
-9. [Intel Lists Hyper-Threading Bug as No Fix for 12th-14th Gen Core CPUs](#item-9) ⭐️ 7.5/10
-10. [TSMC CEO Blames Equipment Shortages for Global Compute Crisis](#item-10) ⭐️ 7.5/10
-11. [Japanese researchers use AI to design materials for 60TB hard drives](#item-11) ⭐️ 7.5/10
-12. [HN Debate: Is Deep Software Engineering Learning Obsolete in the AI Era?](#item-12) ⭐️ 7.0/10
-13. [21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets](#item-13) ⭐️ 7.0/10
-14. [Cohere Transcribe 2: Open-Weight Speech Recognition](#item-14) ⭐️ 7.0/10
-15. [They are vibecoding in the field](#item-15) ⭐️ 7.0/10
-16. [Government gives advance POs for UK chip companies](#item-16) ⭐️ 7.0/10
-17. [IonQ awarded £12.9m contract to build 256-qubit quantum computer](#item-17) ⭐️ 7.0/10
-18. [Aegiq secures £14m ProQure contract for photonic quantum computers](#item-18) ⭐️ 7.0/10
-19. [Xbox 360 Emulation Reaches Playable State on Android](#item-19) ⭐️ 6.5/10
-20. [Solidigm Cancels $45B New York NAND Fab Over US Export Controls](#item-20) ⭐️ 6.5/10
+1. [Researcher Finds Zero-Day RCE in Zoom Custom H.264 Video Codec](#item-1) ⭐️ 9.0/10
+2. [Alpöge Claims LLM-Assisted Proofs for Major Number Theory Conjectures](#item-2) ⭐️ 9.0/10
+3. [Samsung Pushes for Another 20% DRAM Price Hike in Q4](#item-3) ⭐️ 8.5/10
+4. [MiniMax says its M4 model on Huawei’s Ascend 950DT matches rivals on Nvidia’s GB300 in tokens per chip](#item-4) ⭐️ 8.5/10
+5. [China sends four mice with wireless brain computer interfaces into space](#item-5) ⭐️ 8.5/10
+6. [China’s draft export rule threatens Samsung and SK hynix’s reported patent licensing deals with country's premier flash fab](#item-6) ⭐️ 8.5/10
+7. [Linux Kernel Flaw Lets Unprivileged Users Hijack TCP Ports](#item-7) ⭐️ 8.0/10
+8. [Neural Deformable Optimizer enables real-time learned cloth simulation](#item-8) ⭐️ 8.0/10
+9. [Cohere Transcribe 2 Releases Open-Weight Speech Recognition Model](#item-9) ⭐️ 8.0/10
+10. [CXMT Begins HBM3E Mass Production with Initial 40% Yield](#item-10) ⭐️ 7.5/10
+11. [Musk claims unannounced Starlink V4 satellites will outperform undersea cables](#item-11) ⭐️ 7.5/10
+12. [Intel marks Hyper-Threading bug as 'No Fix' for 12th-14th Gen CPUs](#item-12) ⭐️ 7.5/10
+13. [MSI EdgeXpert MS-C931 Review: MSI’s Expert Take on GB10](#item-13) ⭐️ 7.5/10
+14. [Ask HN: Is learning a waste of time?](#item-14) ⭐️ 7.0/10
+15. [21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets](#item-15) ⭐️ 7.0/10
+16. [They are vibecoding in the field](#item-16) ⭐️ 7.0/10
+17. [Arteris CEO Predicts 2027 Chiplet and AI Semiconductor Trends](#item-17) ⭐️ 7.0/10
+18. [Automakers Explore 48V Architectures to Reduce Vehicle Wiring Weight](#item-18) ⭐️ 7.0/10
+19. [Solidigm Cancels $45 Billion New York NAND Fab Over Export Controls](#item-19) ⭐️ 6.5/10
+20. [Allstate CEO: Widespread Tech Outage Was 'Necessary' and 'Intentional'](#item-20) ⭐️ 6.0/10
 
 ---
 
 <a id="item-1"></a>
-## [Critical Vulnerability Chain in TeamViewer Clients](https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/) ⭐️ 9.0/10
+## [Researcher Finds Zero-Day RCE in Zoom Custom H.264 Video Codec](https://mrbruh.com/zoom/) ⭐️ 9.0/10
 
-TeamViewer has issued an urgent security update to address a critical 10.0 CVSS vulnerability chain that could allow remote code execution, with the vendor implementing additional server-side restrictions to limit the attack surface.
+A security researcher discovered a zero-day buffer overflow in Zoom's custom C++ implementation of the H.264 video decoder that allows for Remote Code Execution. The vulnerability remains unpatched, and Zoom closed the researcher's report by marking it as 'Informative'. Zoom is a widely used enterprise communication platform, meaning this zero-day vulnerability poses a significant security risk to millions of users and organizations relying on the application. Unpatched buffer overflows in custom video processing components can lead to malicious code execution during standard video calls. The vulnerability is specifically located in Zoom's proprietary H.264 video decoder/encoder written in C++. Demonstrations of code execution were limited to local testing and have not yet been proven in a real meeting scenario.
 
-hackernews · gaybees · Dec 7, 11:35 · [Discussion](https://news.ycombinator.com/item?id=50793983)
+hackernews · mtlynch · Dec 8, 01:32 · [Discussion](https://news.ycombinator.com/item?id=50803168)
 
-**Tags**: `#security`, `#vulnerability`, `#TeamViewer`, `#CVSS`, `#remote-access`
+**Background**: H.264 is a standard video coding format used for compressing video data, often utilized in video conferencing tools like Zoom. A buffer overflow is a software bug that occurs when data writes beyond the allocated memory boundary, which can be exploited by attackers to hijack control flow and execute arbitrary code. A zero-day vulnerability refers to a security flaw that is unknown to the software vendor and unpatched at the time of its disclosure.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://mrbruh.com/zoom/">Finding a zero-day RCE in Zoom’s custom video codec</a></li>
+<li><a href="https://pasqualepillitteri.it/en/news/40242/zoom-video-decoder-flaw-unpatched">Zoom video decoder flaw is still unpatched, what to do</a></li>
+
+</ul>
+</details>
+
+**Discussion**: Community members shared related experiences of Zoom installing scheduled tasks to run hourly even when inactive users are logged in, causing unauthorized program warnings on locked-down systems. There is also mild pushback against researchers disclosing their personal struggles and burnout alongside security findings.
+
+**Tags**: `#security`, `#zero-day`, `#zoom`, `#vulnerability-research`, `#rce`
 
 ---
 
 <a id="item-2"></a>
-## [Trump breaks ground on TSMC fab in Phoenix](https://www.electronicsweekly.com/news/tsmc-to-invest-another-100bn-in-us-2026-12/) ⭐️ 9.0/10
+## [Alpöge Claims LLM-Assisted Proofs for Major Number Theory Conjectures](https://twitter.com/__alpoge__/status/2130080183470411888) ⭐️ 9.0/10
 
-US President Donald Trump ceremonially broke ground on the fifth TSMC fab in Phoenix, marking a significant expansion of American semiconductor manufacturing capacity.
+Mathematician Luis Alpöge claims to have used LLMs, specifically Anthropic's Claude, to prove major unsolved number theory conjectures including the ABC and Vojta conjectures. This extends his recent work that also produced an AI-assisted proof of the Riemann hypothesis. If verified, these proofs would represent a paradigm shift in mathematics, demonstrating that LLMs can tackle some of the most fundamental unsolved problems in number theory. It intensifies the debate about the role of human mathematicians versus AI in theoretical research. Alpöge previously posted his Claude proof of the Riemann hypothesis coded in the Lean programming language, which verifies mathematical correctness. The Vojta conjecture is a highly influential result that implies many other major conjectures in Diophantine approximation and arithmetic geometry.
 
-rss · Electronics Weekly · Dec 7, 06:15
+hackernews · magoghm · Dec 7, 23:34 · [Discussion](https://news.ycombinator.com/item?id=50802204)
 
-**Tags**: `#semiconductors`, `#geopolitics`, `#manufacturing`, `#TSMC`
+**Background**: The ABC conjecture and Vojta's conjecture are central, long-unproven hypotheses in number theory that imply many other famous mathematical results. Lean is a dependently typed programming language and theorem prover that is increasingly used to formally verify complex mathematical proofs. Paul Vojta's conjecture draws analogies between diophantine approximation and Nevanlinna theory, serving as a 'pinnacle' from which other major conjectures can be deduced.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Vojta's_conjecture">Vojta's conjecture</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Abc_conjecture">abc conjecture - Wikipedia</a></li>
+
+</ul>
+</details>
+
+**Discussion**: Community members express amazement at LLMs achieving Vojta, noting it completes 1/7th of a major 'pinnacle' list of unsolved conjectures. Some argue that the credit belongs to mathematicians who rigorously defined the problems, while others see this as proof that LLMs are no longer limited to simple pattern matching and can build novel theories. There is also speculation about LLMs moving into biomedicine for more direct economic returns.
+
+**Tags**: `#AI`, `#Mathematics`, `#Number Theory`, `#LLM`, `#Research`
 
 ---
 
 <a id="item-3"></a>
-## [MiniMax says its M4 model on Huawei’s Ascend 950DT matches rivals on Nvidia’s GB300 in tokens per chip](https://www.tomshardware.com/tech-industry/artificial-intelligence/huaweis-ascend-950dt-reportedly-matches-nvidia-gb300-decode-speeds-on-minimax-m4-new-chinese-ai-model-offloads-kv-cache-to-ssds-to-overcome-hbm-limits) ⭐️ 8.5/10
+## [Samsung Pushes for Another 20% DRAM Price Hike in Q4](https://www.techpowerup.com/355550/samsung-pushes-for-another-20-dram-price-hike-in-q4) ⭐️ 8.5/10
 
-MiniMax reports that its M4 model achieves decode speeds matching Nvidia's GB300 on Huawei's Ascend 950DT by using SSD offloading to mitigate memory constraints.
+Samsung has reportedly raised DRAM prices for Q4 2026 by another 20%, resulting in a cumulative price increase of approximately 274% compared to Q4 2025.
 
-rss · Tom's Hardware · Dec 7, 15:00
+rss · TechPowerUp News · Dec 7, 14:44
 
-**Tags**: `#AI Hardware`, `#Huawei Ascend`, `#Nvidia`, `#Inference Optimization`, `#Geopolitics`
+**Tags**: `#DRAM`, `#Samsung`, `#Memory Pricing`, `#Hardware`, `#Supply Chain`
 
 ---
 
 <a id="item-4"></a>
-## [Unprivileged users can hijack TCP ports on Linux kernels since 4.11](https://www.openwall.com/lists/oss-security/2026/12/07/3) ⭐️ 8.0/10
+## [MiniMax says its M4 model on Huawei’s Ascend 950DT matches rivals on Nvidia’s GB300 in tokens per chip](https://www.tomshardware.com/tech-industry/artificial-intelligence/huaweis-ascend-950dt-reportedly-matches-nvidia-gb300-decode-speeds-on-minimax-m4-new-chinese-ai-model-offloads-kv-cache-to-ssds-to-overcome-hbm-limits) ⭐️ 8.5/10
 
-Unprivileged users on Linux kernels 4.11+ can hijack TCP ports bound by root services, a vulnerability discussed with mitigations and impact analysis in the community.
+MiniMax reports that its M4 model achieves competitive decode speeds on Huawei's Ascend 950DT by offloading KV cache to SSDs, matching performance seen on Nvidia's GB300.
 
-hackernews · acossta · Dec 7, 21:06 · [Discussion](https://news.ycombinator.com/item?id=50800677)
+rss · Tom's Hardware · Dec 7, 15:00
 
-**Tags**: `#security`, `#linux`, `#kernel`, `#vulnerability`, `#networking`
+**Tags**: `#AI Hardware`, `#Huawei Ascend`, `#LLM Inference`, `#KV Cache Optimization`, `#Nvidia Competition`
 
 ---
 
 <a id="item-5"></a>
-## [Samsung Pushes for Another 20% DRAM Price Hike in Q4](https://www.techpowerup.com/355550/samsung-pushes-for-another-20-dram-price-hike-in-q4) ⭐️ 7.5/10
+## [China sends four mice with wireless brain computer interfaces into space](https://www.tomshardware.com/tech-industry/space/china-sends-four-mice-with-wireless-brain-computer-interfaces-into-space-ai-aided-tracking-studies-microgravitys-impact-on-sleep-and-stress-for-human-missions) ⭐️ 8.5/10
 
-Samsung has escalated DRAM price hikes to 20% in Q4 2026, resulting in a cumulative 374% cost increase over the past year that is driving consumers out of the market.
+China launched mice equipped with wireless brain-computer interfaces into space to study the effects of microgravity on sleep and stress, utilizing AI for data tracking.
 
-rss · TechPowerUp News · Dec 7, 14:44
+rss · Tom's Hardware · Dec 7, 13:58
 
-**Tags**: `#Hardware`, `#Memory`, `#Supply Chain`, `#Semiconductors`, `#Industry Trends`
+**Tags**: `#Brain-Computer Interface`, `#Space Exploration`, `#Neuroscience`, `#Bioengineering`, `#Microgravity`
 
 ---
 
 <a id="item-6"></a>
-## [China Could Block Samsung and SK hynix from Licensing YMTC's 3D Stacking Tech](https://www.techpowerup.com/355543/china-could-block-samsung-and-sk-hynix-from-licensing-ymtcs-3d-stacking-tech) ⭐️ 7.5/10
+## [China’s draft export rule threatens Samsung and SK hynix’s reported patent licensing deals with country's premier flash fab](https://www.tomshardware.com/tech-industry/semiconductors/chinas-draft-export-rule-threatens-samsung-and-sk-hynixs-reported-patent-licensing-deals-with-countrys-premier-flash-fab-exporting-3d-nand-wafer-bonding-tech-would-need-beijings-approval) ⭐️ 8.5/10
 
-China is reportedly drafting an export control law that could prevent Samsung and SK hynix from licensing YMTC's Xtacking 3D NAND technology, marking a major shift in global semiconductor dynamics.
+China's draft export control rules regarding 3D NAND wafer-bonding technology pose a direct threat to patent licensing agreements between YMTC and major competitors Samsung and SK hynix.
 
-rss · TechPowerUp News · Dec 7, 09:55
+rss · Tom's Hardware · Dec 7, 13:02
 
-**Tags**: `#Semiconductors`, `#Geopolitics`, `#NAND-Flash`, `#Supply-Chain`, `#Export-Controls`
+**Tags**: `#semiconductors`, `#export controls`, `#3D NAND`, `#geopolitics`, `#patent licensing`
 
 ---
 
 <a id="item-7"></a>
-## [China Launches Mice with Wireless Brain Computer Interfaces Into Space](https://www.tomshardware.com/tech-industry/space/china-sends-four-mice-with-wireless-brain-computer-interfaces-into-space-ai-aided-tracking-studies-microgravitys-impact-on-sleep-and-stress-for-human-missions) ⭐️ 7.5/10
+## [Linux Kernel Flaw Lets Unprivileged Users Hijack TCP Ports](https://www.openwall.com/lists/oss-security/2026/12/07/3) ⭐️ 8.0/10
 
-China recently launched four mice into space, with two of them equipped with wireless brain-computer interfaces. This experimental mission is specifically designed to study how microgravity affects sleep and stress levels. This milestone significantly advances the understanding of neural interfaces in extreme environments, directly supporting the development of monitoring systems for future long-duration human space missions. It also demonstrates the robustness of BCI technology under the physical constraints of orbital mechanics. The experiment focuses on using AI-aided tracking to monitor the physiological changes, specifically sleep and stress, of the BCI-equipped rodents in microgravity. It highlights the integration of biomedical engineering with space exploration for potential human health applications.
+A security vulnerability in Linux kernels since version 4.11 allows unprivileged users to hijack TCP ports by exploiting a logic error in socket binding checks. An attacker achieves this by pre-binding a non-conflicting socket, such as an IPv6-only socket, before binding a conflicting one. This flaw is significant for shared systems like bastion hosts because it enables local privilege escalation and service disruption by stealing network endpoints from legitimate services. While not an initial remote attack vector, it complicates incident response and requires kernel updates for mitigation. The vulnerability specifically bypasses checks when the new socket resembles a previously accepted non-conflicting socket, leading to unverified binds on target addresses and ports. The issue affects the standard bind logic, making services listening on wildcard addresses particularly susceptible to cross-protocol spoofing.
 
-rss · Tom's Hardware · Dec 7, 13:58
+hackernews · acossta · Dec 7, 21:06 · [Discussion](https://news.ycombinator.com/item?id=50800677)
 
-**Background**: A Brain-Computer Interface (BCI) is a system that establishes a direct communication pathway between the brain and external electronic devices, usually by decoding neural signals. Microgravity is the near-absence of gravitational force experienced in space, which can significantly alter physiological processes and neurological functions. Long-term space travel poses unique medical challenges, making it crucial to understand how the brain and body react to such environments.
+**Background**: In Linux, binding a socket to a network port is governed by strict rules to prevent multiple processes from occupying the same endpoint. Unprivileged users are generally restricted from binding to ports below 1024, and simultaneous binding to the same address and port is prohibited unless specific socket options allow it. A logic error in these checks can allow an attacker to sneak a malicious socket into a reserved or occupied state.
 
-**Tags**: `#Neuroscience`, `#Space Technology`, `#Brain-Computer Interfaces`, `#Microgravity`, `#Biomedical Engineering`
+**Discussion**: Commenters highlight that while this is not a typical initial attack vector, it poses significant risks on shared jump boxes after a shell has been compromised. Some users note that legitimate services supporting IPv6 are less vulnerable, while others point out that auditd rules can be configured to detect such anomalous binding activities.
+
+**Tags**: `#Linux Security`, `#Kernel Vulnerability`, `#TCP/IP`, `#Cryptography`, `#System Exploitation`
 
 ---
 
 <a id="item-8"></a>
-## [Musk claims Starlink V4 will outperform undersea cables](https://www.tomshardware.com/tech-industry/elon-musk-says-unannounced-starlink-v4-satellites-will-beat-undersea-cables-jpmorgan-ceo-jamie-dimon-eager-to-test-spacex-network-amid-russia-china-and-iran-cable-threats) ⭐️ 7.5/10
+## [Neural Deformable Optimizer enables real-time learned cloth simulation](https://zhoujingyu.com/nedo/) ⭐️ 8.0/10
 
-Elon Musk stated that SpaceX's upcoming Starlink V4 satellites will outperform undersea data cables. This claim followed JPMorgan CEO Jamie Dimon's public concerns about the geopolitical vulnerabilities of physical cable infrastructure. If low-orbit satellite networks can replace undersea cables, it would significantly shift global digital sovereignty and reduce dependence on fragile subsea infrastructure. This development is critical for financial institutions seeking resilient backup channels amid rising threats from rival nations. The V4 satellite upgrade remains unannounced and unverified, representing a major leap in laser inter-satellite link capacity required to match fiber-optic speeds. The discussion highlights growing security threats from Russia, China, and Iran targeting global undersea cable systems.
+A new tool called the Neural Deformable Optimizer (Nedo) uses a learned iterative solver to update constraints in cloth simulation. It employs a hybrid approach that combines traditional physics with neural models to achieve real-time performance. This development is significant because it bridges the gap between traditional physics-based solvers and modern machine learning for procedural animation. It demonstrates that learned models can be efficiently integrated into physics frameworks to handle complex deformable simulations in real time. The approach specifically uses the neural model to update constraints within a hybrid physics framework rather than replacing physics entirely. It also shows promise in generalizing beyond cloth, with examples of simulating smashing glass.
 
-rss · Tom's Hardware · Dec 7, 13:24
+hackernews · lnyan · Dec 8, 02:03 · [Discussion](https://news.ycombinator.com/item?id=50803387)
 
-**Background**: Most global internet and financial traffic relies on undersea fiber-optic cables, which are physically vulnerable to sabotage or geopolitical interference. Starlink uses a constellation of Low Earth Orbit (LEO) satellites equipped with laser links to provide global broadband, aiming to offer an alternative data transport layer that bypasses physical cable risks.
+**Background**: Cloth simulation has traditionally relied on manually coded physics equations and solvers to predict fabric movement. With the rise of machine learning, there has been interest in using neural networks to approximate these physical processes, often challenging the need for explicit physics coding.
 
-**Tags**: `#Starlink`, `#SpaceX`, `#Telecommunications`, `#Cybersecurity`, `#Infrastructure`
+**Discussion**: The community noted that this method is a hybrid that retains traditional solvers for accuracy and training data, rather than fully replacing physics with ML. Users discussed the possibility of baking simulations for runtime use and expressed surprise at the model's ability to generalize to simulating glass breaking.
+
+**Tags**: `#Computer Graphics`, `#Machine Learning`, `#Simulation`, `#Procedural Animation`, `#Solver Optimization`
 
 ---
 
 <a id="item-9"></a>
-## [Intel Lists Hyper-Threading Bug as No Fix for 12th-14th Gen Core CPUs](https://www.tomshardware.com/pc-components/cpus/intel-lists-hyper-threading-bug-as-no-fix-for-12th-13th-and-14th-gen-core-cpus-an-abnormal-thread-delay-can-cause-unexpected-behavior-but-a-bios-update-may-mitigate-it) ⭐️ 7.5/10
+## [Cohere Transcribe 2 Releases Open-Weight Speech Recognition Model](https://cohere.com/blog/transcribe-2) ⭐️ 8.0/10
 
-Intel has officially documented a Hyper-Threading erratum affecting 12th, 13th, and 14th Gen Core CPUs, noting that one thread can delay the other on the same core and cause unexpected behavior. The company explicitly marks this issue as “No Fix” in its processor errata documents, meaning the silicon limitation cannot be permanently resolved. This is significant for system architects and developers relying on multi-threaded performance consistency across a large installed base of modern desktop and laptop processors. The lack of a permanent silicon fix means users must rely on firmware workarounds, adding complexity to systems that strictly require stable and predictable multi-thread execution. The issue specifically impacts 12th, 13th, and 14th Gen Core CPUs, as well as some Core Ultra 200U models, where one logical thread can delay instruction execution on the other thread. While there is no permanent fix, a BIOS update may be able to mitigate the issue by restricting the specific behavior that causes the thread delay.
+Cohere has released Transcribe 2, an open-weight speech recognition model that achieves the lowest English word error rate among open-weight models as of December 2026. The release includes a 450M Nano model variant and introduces support for word-level timestamps. This release is significant because it provides a highly accurate, freely accessible alternative to established proprietary tools like OpenAI's Whisper for local speech-to-text applications. It lowers the barrier to high-quality audio transcription, particularly for developers who prioritize data privacy and offline functionality. Cohere Transcribe 2 utilizes a Conformer-based encoder-decoder architecture and is natively supported in the Hugging Face transformers library, requiring Python 3.11 or later. It supports multiple audio formats including FLAC, MP3, OGG, and WAV, offering users a choice between verbatim or cleaned-up transcripts.
 
-rss · Tom's Hardware · Dec 7, 12:50
+hackernews · handfuloflight · Dec 7, 19:49 · [Discussion](https://news.ycombinator.com/item?id=50799662)
 
-**Background**: Intel's Hyper-Threading (HT) technology allows a single physical CPU core to act as two virtual processing units, enabling higher overall performance by executing more instructions concurrently. Processor errata are documented limitations or bugs in a CPU's silicon that may cause abnormal behavior under specific conditions. For severe or unfixable errata, Intel explicitly marks them as 'No Fix' to inform users and software developers that the underlying hardware limitation will remain for the life of the processor.
+**Background**: Open-weight models are AI models whose parameters are publicly available for local execution, differing from closed-source APIs. Whisper is a widely-used open-source speech recognition model developed by OpenAI that has long served as a standard benchmark in the field. Word error rate (WER) is a primary metric used to evaluate the accuracy of automatic speech recognition systems.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.tomshardware.com/pc-components/cpus/intel-lists-hyper-threading-bug-as-no-fix-for-12th-13th-and-14th-gen-core-cpus-an-abnormal-thread-delay-can-cause-unexpected-behavior-but-a-bios-update-may-mitigate-it">Intel lists Hyper - Threading bug as 'No Fix' for 12th... | Tom's H...</a></li>
-<li><a href="https://www.notebookcheck.net/Intel-finds-Hyper-Threading-bug-affecting-multiple-Core-CPU-generations-but-has-no-fix-for-it.1468434.0.html">Intel finds Hyper - Threading bug affecting... - Notebookcheck News</a></li>
-<li><a href="https://www.techpowerup.com/355512/intel-confirms-hyper-threading-flaw-across-multiple-cpu-generations-no-fix-planned">Intel Confirms Hyper - Threading Flaw Across Multiple... | TechPowerUp</a></li>
+<li><a href="https://cohere.com/blog/transcribe-2">Cohere Transcribe 2 : Open-Weight Speech Recognition | Cohere</a></li>
+<li><a href="https://huggingface.co/CohereLabs/cohere-transcribe-2.0">CohereLabs/ cohere - transcribe - 2 .0 · Hugging Face</a></li>
+<li><a href="https://theplanettools.ai/blog/cohere-transcribe-open-source-asr-beats-whisper">Whisper Just Lost #1 — Meet Its Free Replacement</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Hardware`, `#Intel`, `#CPU`, `#Hyper-Threading`, `#Erratum`
+**Discussion**: Community feedback is mixed; while some users praise the model's impressive accuracy in dictating complex technical jargon, others criticize it for hallucinating catastrophically in specific use cases like radio monitoring. Comparisons with Whisper v3 are frequent, with some users reporting Whisper still outperforms the new model in handling real-world radio recordings.
+
+**Tags**: `#speech-recognition`, `#open-source-ai`, `#nlp`, `#cohere`, `#whisper`
 
 ---
 
 <a id="item-10"></a>
-## [TSMC CEO Blames Equipment Shortages for Global Compute Crisis](https://www.tomshardware.com/tech-industry/semiconductors/remember-his-face-tsmc-leader-puts-ceos-of-asml-lam-research-and-applied-materials-on-the-spot-for-global-compute-shortage-points-out-that-fab-chipmaking-tool-shortages-are-root-cause-of-maxed-out-wafer-supply) ⭐️ 7.5/10
+## [CXMT Begins HBM3E Mass Production with Initial 40% Yield](https://www.techpowerup.com/355556/cxmt-starts-hbm3e-mass-production-with-40-yields) ⭐️ 7.5/10
 
-TSMC Chairman C.C. Wei publicly identified equipment and tool shortages from key suppliers as the root cause of the global wafer supply crisis. He directly engaged the CEOs of ASML, Lam Research, and Applied Materials in a meeting to address this structural bottleneck. This shift in focus highlights that the constraint on AI infrastructure expansion is now manufacturing capability rather than just demand. The coordinated response among the world's largest chipmaker and its equipment providers is critical for long-term compute scaling. C.C. Wei humorously but firmly stated that there are no extra wafers available and that the presence of the toolmakers confirms they are the source of the bottleneck. This direct attribution places specific pressure on the semiconductor capital equipment industry to increase production capacity.
+Chinese DRAM manufacturer CXMT has commenced mass production of HBM3E memory, achieving an initial manufacturing yield of 40%. The company plans to increase production volume by 2027 to meet growing demand from Chinese ASIC designers. This marks a crucial milestone for China's domestic semiconductor supply chain, providing AI accelerators with a viable alternative to memory stacks currently monopolized by US and South Korean firms. It signals a significant shift in global high-bandwidth memory production dynamics. Current production struggles with the immaturity of Through-Silicon Via (TSV) technology, relying on only 3,000 TSVs per layer compared to over 5,000 in Samsung's HBM2. Yields are projected to improve to a 50-70% range by Q2 2027.
 
-rss · Tom's Hardware · Dec 7, 12:03
+rss · TechPowerUp News · Dec 7, 18:36
 
-**Background**: TSMC is the world's leading semiconductor foundry, essential for AI chip production. ASML, Lam Research, and Applied Materials are the primary manufacturers of the specialized equipment required to build and maintain chip fabrication plants. In recent years, the explosion of AI has outpaced the supply of both the chips and the machinery needed to make them.
+**Background**: HBM3E (High Bandwidth Memory 3 Extended) is an advanced memory technology used in AI and HPC workloads to provide high bandwidth to accelerators. TSVs are vertical wires formed by etching trenches in silicon that physically connect stacked memory chips, making them critical to HBM architecture. CXMT, headquartered in Hefei, is a leading Chinese DRAM manufacturer founded in 2016.
 
-**Tags**: `#Semiconductors`, `#Supply Chain`, `#TSMC`, `#Hardware Infrastructure`, `#AI Compute`
+<details><summary>References</summary>
+<ul>
+<li><a href="https://geniustechlab.com/posts/2026-07-06-hbm3e-memory-ai-inference">HBM 3 e Memory : The Silent Bottleneck in AI... | GeniusTechLab</a></li>
+<li><a href="https://benchgecko.ai/learn/glossary/hbm3e">HBM 3 e is a memory technology used in AI accelerators. | BenchGecko</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#HBM3E`, `#CXMT`, `#Semiconductor Manufacturing`, `#Supply Chain`, `#TSV Technology`
 
 ---
 
 <a id="item-11"></a>
-## [Japanese researchers use AI to design materials for 60TB hard drives](https://www.tomshardware.com/pc-components/hdds/japanese-researchers-use-ai-to-discover-new-materials-for-60tb-hard-drives-in-just-14-experiments-machine-learning-sifts-480-combinations-for-over-3-tbit-in2-magnetic-media) ⭐️ 7.5/10
+## [Musk claims unannounced Starlink V4 satellites will outperform undersea cables](https://www.tomshardware.com/tech-industry/elon-musk-says-unannounced-starlink-v4-satellites-will-beat-undersea-cables-jpmorgan-ceo-jamie-dimon-eager-to-test-spacex-network-amid-russia-china-and-iran-cable-threats) ⭐️ 7.5/10
 
-Japanese researchers utilized machine learning to identify novel magnetic materials capable of supporting 60TB+ hard drives through just 14 experiments. The AI system sifted through 480 material combinations to select candidates for over 3 Tbit/in² magnetic media. This discovery significantly accelerates the development of high-density data storage by drastically reducing the time and cost of material experimentation. It demonstrates the practical value of AI in solving complex materials science challenges for the next generation of hardware. The identified materials target a data density of over 3 Tbit/in², which enables single-drive capacities of 60TB or more. The search space was narrowed down from a massive 480 combinations to just 14 experimental trials.
+Elon Musk stated that SpaceX's unannounced Starlink V4 satellites will surpass traditional undersea cables in performance. This claim was made in direct response to concerns raised by JPMorgan Chase CEO Jamie Dimon regarding threats to global data cables. This move signals a strategic shift toward space-based infrastructure as a resilient alternative to vulnerable terrestrial networks. It could profoundly impact global cybersecurity, finance, and telecommunications by decoupling critical data transmission from physical oceanic routes. While LEO satellites currently face latency and bandwidth challenges compared to fiber, the 'V4' designation indicates advanced, unreleased hardware intended to close this performance gap. The context involves active geopolitical threats from nations like Russia, China, and Iran to undersea cable infrastructure.
 
-rss · Tom's Hardware · Dec 7, 10:30
+rss · Tom's Hardware · Dec 7, 13:24
 
-**Background**: Modern high-capacity hard disk drives increasingly rely on heat-assisted magnetic recording and non-granular magnetic media like iron platinum to overcome physical limits. Finding materials that can store data at multi-terabit densities requires extensive trial and error, which makes AI-guided discovery a vital tool for hardware manufacturers.
+**Background**: Undersea fiber optic cables form the physical backbone of global internet and financial data, making them highly vulnerable to geopolitical sabotage or warfare. Low Earth Orbit (LEO) satellite constellations, like Starlink, offer a highly distributed alternative where individual links are more difficult to target simultaneously, providing a layer of resilience for critical data.
 
-**Tags**: `#Artificial Intelligence`, `#Materials Science`, `#Data Storage`, `#Machine Learning`, `#Hardware`
+<details><summary>References</summary>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/List_of_Starship_launches">List of Starship launches - Wikipedia</a></li>
+<li><a href="/go/v1/AVQfpZVyxOI1axfPvAEoIE1v-wr9fVpVVltJFe47gNCnU1VKTt6_9wvQSMqQqQZ76ZNfe5U-pwTY6uoAYph72iiuwDYBMYcqHzbvz_aBFq-xPxqVvxWVs7unp4l2lnvTGrGIMX8oN01XLaSn2netE56RkAxAQQi1ezhUVWY_7a7u2Dgs_ghb9cte3P4xUHR7fghTQVQKorN46wMv-ApeayAJK39FWydq6azXwHRMYeX38y0wBHuH2h_JWHxvbFYS2q6-IB5tkTyitLVDfAEYx4Df2-5786sVcBeuHfn4AA">The Battle for Bandwidth: Submarine Cable and Broadband Satellite Data | New Space Economy</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#Satellite-Communication`, `#SpaceX`, `#Cybersecurity`, `#Infrastructure`, `#Networking`
 
 ---
 
 <a id="item-12"></a>
-## [HN Debate: Is Deep Software Engineering Learning Obsolete in the AI Era?](https://news.ycombinator.com/item?id=50797973) ⭐️ 7.0/10
+## [Intel marks Hyper-Threading bug as 'No Fix' for 12th-14th Gen CPUs](https://www.tomshardware.com/pc-components/cpus/intel-lists-hyper-threading-bug-as-no-fix-for-12th-13th-and-14th-gen-core-cpus-an-abnormal-thread-delay-can-cause-unexpected-behavior-but-a-bios-update-may-mitigate-it) ⭐️ 7.5/10
 
-A developer shared their frustration on Hacker News after someone claimed they could clone their app in 25 minutes using AI. This incident sparked a broad discussion about the future value of specialized technical skills and the uncertainty in career investment. This debate highlights the rapidly shifting landscape of software engineering careers, where traditional deep expertise is challenged by AI-assisted rapid prototyping. It impacts thousands of professionals currently deciding how to allocate their time and skills in an uncertain future. The original poster spent approximately 3,100 hours over three years building a time-tracker app, learning complex concepts like time zones, offline syncing, and web locks. The core question is not just about coding, but about which strategic skills will remain marketable as AI becomes more capable.
+Intel has officially designated a Hyper-Threading erratum affecting 12th, 13th, and 14th Gen Core CPUs as 'No Fix' in its November 2026 specification updates. The company notes that one logical thread can delay the other on the same core, recommending a BIOS update to mitigate the issue. This designation is significant because it confirms that a hardware limitation will persist indefinitely across a large installed base of Intel processors. It impacts users relying on multi-core stability for sensitive workloads and may erode confidence in Intel's hardware reliability. The erratum, identified in codes such as RPL081 and ADL095, causes instruction execution delays when long-latency instructions run on one thread, triggered by specific microarchitectural conditions. Intel has no silicon fix, but a firmware or BIOS mitigation is expected to be delivered to affected motherboards and laptops.
 
-hackernews · dylanhouli · Dec 7, 17:37
+rss · Tom's Hardware · Dec 7, 12:50
 
-**Background**: In the traditional software engineering model, deep knowledge of underlying system concepts and complex problem-solving was a prerequisite for a successful career. However, the rise of generative AI has significantly lowered the barrier to entry for basic app development. This shift has triggered a re-evaluation of the strategic value of technical depth versus the efficiency of AI-assisted workflows.
+**Background**: Hyper-Threading (HT) is a technology that splits one physical CPU core into two logical threads that share the core's execution units and caches to improve performance. When a manufacturer marks a bug as 'No Fix,' it means the hardware silicon cannot be changed, so the issue must be managed through software or firmware updates rather than a new physical chip revision.
 
-**Discussion**: Community responses were divided but offered nuanced perspectives, with some arguing that learning for its own sake is more valuable now than ever, while others suggested focusing on being a nimble generalist who solves problems using AI as a tool.
+<details><summary>References</summary>
+<ul>
+<li><a href="https://www.tomshardware.com/pc-components/cpus/intel-lists-hyper-threading-bug-as-no-fix-for-12th-13th-and-14th-gen-core-cpus-an-abnormal-thread-delay-can-cause-unexpected-behavior-but-a-bios-update-may-mitigate-it">Intel lists Hyper-Threading bug as 'No Fix' for 12th... | Tom's H...</a></li>
 
-**Tags**: `#AI`, `#Software Engineering`, `#Career Advice`, `#Discussion`
+</ul>
+</details>
+
+**Tags**: `#Intel`, `#Hardware`, `#CPUs`, `#Bug`, `#Hyper-Threading`
 
 ---
 
 <a id="item-13"></a>
-## [21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets](https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/) ⭐️ 7.0/10
+## [MSI EdgeXpert MS-C931 Review: MSI’s Expert Take on GB10](https://www.servethehome.com/msi-edgexpert-ms-c931-review-msis-expert-take-on-gb10/) ⭐️ 7.5/10
 
-A 21-year-old flaw in the Linux kernel allows firewall bypass using crafted IPv6 packets, highlighting security issues with fragment reassembly in Netfilter's connection tracking.
+ServeTheHome reviews the MSI EdgeXpert MS-C931, a compact AI workstation featuring the NVIDIA GB10 Grace Blackwell Superchip with 128GB of unified memory.
 
-hackernews · talboren · Dec 7, 21:20 · [Discussion](https://news.ycombinator.com/item?id=50800830)
+rss · ServeTheHome · Dec 7, 20:33
 
-**Tags**: `#security`, `#linux`, `#ipv6`, `#kernel`, `#firewall`
+**Tags**: `#Hardware`, `#AI-Infrastructure`, `#NVIDIA`, `#Arm-Architecture`, `#Workstation`
 
 ---
 
 <a id="item-14"></a>
-## [Cohere Transcribe 2: Open-Weight Speech Recognition](https://cohere.com/blog/transcribe-2) ⭐️ 7.0/10
+## [Ask HN: Is learning a waste of time?](https://news.ycombinator.com/item?id=50797973) ⭐️ 7.0/10
 
-Cohere releases Transcribe 2, a new open-weight speech recognition model that attracts high community interest and discussion comparing its real-world accuracy and hallucination rates against Whisper v3.
+A Hacker News discussion exploring whether traditional software engineering learning is obsolete in the face of AI's ability to rapidly generate code, highlighting the distinction between prototype speed and production quality.
 
-hackernews · handfuloflight · Dec 7, 19:49 · [Discussion](https://news.ycombinator.com/item?id=50799662)
+hackernews · dylanhouli · Dec 7, 17:37
 
-**Tags**: `#SpeechRecognition`, `#OpenSource`, `#AI`, `#Cohere`, `#NLP`
+**Tags**: `#AI`, `#Career`, `#Software Engineering`, `#Productivity`, `#Discussion`
 
 ---
 
 <a id="item-15"></a>
-## [They are vibecoding in the field](https://fig.blue/posts/they-are-vibecoding-in-the-field/) ⭐️ 7.0/10
+## [21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets](https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/) ⭐️ 7.0/10
 
-A post and subsequent discussion explore how 'vibe coding' is being adopted by non-engineers in field operations, such as maritime surveillance and military engineering, to solve complex logistical and tooling challenges.
+A long-standing flaw in the Linux kernel's IPv6 fragmentation handling allows attackers to bypass firewall rules via crafted packets.
 
-hackernews · nathanfig · Dec 7, 17:00 · [Discussion](https://news.ycombinator.com/item?id=50797510)
+hackernews · talboren · Dec 7, 21:20 · [Discussion](https://news.ycombinator.com/item?id=50800830)
 
-**Tags**: `#vibe-coding`, `#low-code`, `#field-operations`, `#human-computer-interaction`, `#HackerNews`
+**Tags**: `#linux-kernel`, `#ipv6`, `#network-security`, `#firewall`, `#vulnerability`
 
 ---
 
 <a id="item-16"></a>
-## [Government gives advance POs for UK chip companies](https://www.electronicsweekly.com/news/business/government-gives-advance-pos-for-uk-chip-companies-2026-12/) ⭐️ 7.0/10
+## [They are vibecoding in the field](https://fig.blue/posts/they-are-vibecoding-in-the-field/) ⭐️ 7.0/10
 
-The UK government has allocated £146.8 million in advance contracts to Fractile, OLIX, and Lumai to support domestic chip development.
+A discussion on the practical application of 'vibecoding' in field operations, particularly for maritime surveillance in developing nations and internal US government tools, supported by diverse real-world examples from the community.
 
-rss · Electronics Weekly · Dec 7, 14:03
+hackernews · nathanfig · Dec 7, 17:00 · [Discussion](https://news.ycombinator.com/item?id=50797510)
 
-**Tags**: `#Semiconductors`, `#UK Government`, `#Advanced Market Commitment`, `#Hardware`, `#Industry News`
+**Tags**: `#vibecoding`, `#AI-coding`, `#field-operations`, `#low-resource-tech`, `#hackernews`
 
 ---
 
 <a id="item-17"></a>
-## [IonQ awarded £12.9m contract to build 256-qubit quantum computer](https://www.electronicsweekly.com/news/business/iona-gets-12-9m-contract-to-build-256qubit-quantum-computer-2026-12/) ⭐️ 7.0/10
+## [Arteris CEO Predicts 2027 Chiplet and AI Semiconductor Trends](https://www.eetimes.com/2027-semiconductor-predictions-complexity-ai-and-human-ingenuity/) ⭐️ 7.0/10
 
-IonQ was selected for a Phase 1 contract under the UK government's ProQure programme, receiving £12.9 million to build a 256-qubit quantum computer. This government-backed contract represents a significant step in scaling UK quantum computing infrastructure and highlights growing international commitment to developing practical, large-scale quantum hardware. The contract is specifically a Phase 1 award under the ProQure programme, focusing on the construction of a 256-qubit system as part of the initiative to scale UK quantum capabilities.
+K. Charles Janac, CEO of Arteris, published five key predictions for the 2027 semiconductor industry, focusing on AI economics, the adoption of chiplets, data movement, and security challenges. The article serves as a strategic opinion piece for industry stakeholders. As the semiconductor industry shifts toward modular chiplet architectures and AI-driven hardware, these predictions provide critical foresight for investors and engineers planning future product roadmaps. The insights connect chiplet economics to broader AI computing trends. The predictions address the transition from monolithic SoCs to chiplet-based designs, highlighting the role of interconnect IP and data movement in determining future AI hardware performance and power efficiency. The author specifically points to the complexities of security and human ingenuity required to manage distributed silicon.
 
-rss · Electronics Weekly · Dec 7, 06:16
+rss · EE Times · Dec 7, 14:00
 
-**Background**: Quantum computers utilize qubits, which can exist in multiple states simultaneously, to process complex information far beyond the capabilities of classical computers. The UK government's ProQure programme aims to accelerate the national development of quantum hardware by funding the creation of more powerful systems.
+**Background**: Arteris is a company known for providing system-level interconnect IP, such as its FlexNoC network-on-chip (NoC) solutions, which are essential for connecting different components within a complex SoC. The UCIe (Universal Chiplet Interconnect Express) standard, developed by industry giants like Intel and AMD, is the leading open specification that allows these separate chiplets to communicate effectively, moving the industry away from proprietary, single-piece silicon designs.
 
-**Tags**: `#Quantum Computing`, `#IonQ`, `#UK Government`, `#Hardware`, `#Industry News`
+<details><summary>References</summary>
+<ul>
+<li><a href="https://www.insidedeeptech.com/chiplets-ucie-full-guide/">Chiplets and UCIe: A Full Guide (2026) - insidedeeptech.com</a></li>
+<li><a href="https://en.wikipedia.org/wiki/UCIe">UCIe - Wikipedia</a></li>
+<li><a href="https://www.arteris.com/products/">System IP & Interconnect Products for High-Performance... - Arteris</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#semiconductors`, `#industry-predictions`, `#chiplets`, `#AI-hardware`
 
 ---
 
 <a id="item-18"></a>
-## [Aegiq secures £14m ProQure contract for photonic quantum computers](https://www.electronicsweekly.com/news/aegik-wins-14m-quantum-contract-2026-12/) ⭐️ 7.0/10
+## [Automakers Explore 48V Architectures to Reduce Vehicle Wiring Weight](https://www.eetimes.com/more-power-less-current-why-automakers-are-exploring-48v-architectures/) ⭐️ 7.0/10
 
-Sheffield-based photonic quantum computing company Aegiq has won a £14 million contract through the UK government's ProQure programme. The funding will be used to accelerate the development, validation, and deployment of their quantum computing technologies. This contract represents a significant step in the UK's £2 billion national quantum strategy by supporting domestic full-stack photonic quantum hardware. It helps validate Aegiq's technology for practical use and positions the UK as a key player in global quantum development. The contract is part of the ProQure programme, which opened its first phase in March 2026 to invite companies to apply for up to £14 million each for quantum solutions. Aegiq specializes in photonic quantum computing, distinct from the neutral atom or ion systems also contributing to the UK ecosystem.
+Automakers are actively exploring and testing 48V power architectures to reduce overall current draw, electrical losses, and wiring weight in vehicles. This shift involves maintaining 12V systems for smaller auxiliary loads while adopting the higher voltage for power-intensive components. This transition is significant for embedded systems engineers and automotive designers as it enables more efficient power delivery for advanced features like active safety and comfort systems. It supports the broader industry trend of weight reduction, which is critical for optimizing fuel economy in both combustion and electric vehicles. The 48V architecture allows for thinner wiring due to lower current requirements, which directly cuts down on vehicle mass and copper costs. It typically coexists with the traditional 12V system to bridge high-power needs and small electronic loads in zonal electrical architectures.
 
-rss · Electronics Weekly · Dec 7, 06:15
+rss · EE Times · Dec 7, 13:32
 
-**Background**: The UK government's ProQure programme is a flagship initiative aimed at identifying and deploying world-leading quantum computing capabilities domestically. It follows the National Quantum Computing Centre's earlier testbed initiative, which established a unique UK capability by hosting seven commercial quantum computers across five different qubit modalities.
+**Background**: Traditional vehicles have relied on 12V electrical systems for over a century, which was sufficient for basic loads like lights and ignition. As cars incorporate heavy electronic loads such as air conditioning compressors, active suspension, and radar, 12V systems become inefficient and require heavy, expensive copper cabling to minimize resistance.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://postquantum.com/quantum-policy/uk-2-billion-quantum-proqure/">UK Commits £2B to Quantum , Launches First Procurement Programme</a></li>
-<li><a href="https://quantumzeitgeist.com/nqcc-quantum-computing-ecosystem-centre-uks/">National Quantum Computing Centre Builds UK ’s National Quantum ...</a></li>
+<li><a href="https://thecarjourney.com/autmotive/12v-vs-48v-car-electrical-systems-key-differences-explained/">12V vs 48V Car Electrical Systems: Key Differences Explained</a></li>
+<li><a href="https://www.vicorpower.com/industries-and-innovations/automotive">48 V Automotive Power Delivery | EV Power Applications, Modules...</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Quantum Computing`, `#Government Funding`, `#UK Tech`, `#Industry News`
+**Tags**: `#automotive`, `#power-systems`, `#electrical-engineering`, `#embedded-systems`
 
 ---
 
 <a id="item-19"></a>
-## [Xbox 360 Emulation Reaches Playable State on Android](https://www.techpowerup.com/355568/xbox-360-games-get-surprisingly-playable-on-android-with-xendroid) ⭐️ 6.5/10
+## [Solidigm Cancels $45 Billion New York NAND Fab Over Export Controls](https://www.techpowerup.com/355553/solidigm-cancel-plans-for-ususd-45-billion-nand-fab-in-new-york) ⭐️ 6.5/10
 
-The open-source Xendroid+ 0.4.0 emulator allows Xbox 360 games to run at playable frame rates on Snapdragon-powered Android devices. A recent evaluation of 15 games confirmed that high-end mobile SoCs like the Snapdragon 8 Gen 2 and 8 Elite can successfully handle titles ranging from Forza Horizon to Call of Duty 4. This milestone significantly broadens the accessibility of next-gen and retro gaming by bringing Xbox 360 compatibility to affordable, portable mobile hardware. It highlights the rapid advancement of emulation technology, which is currently expanding to handle PS5 and Switch 2 workloads on standard computers and mobile devices. Snapdragon 8 Gen 2 devices represent the bare minimum for a good experience, while Snapdragon 8 Elite-class hardware provides the best results for heavier titles. Performance varies by game, with Forza Horizon maintaining its native 30 FPS, Dante's Inferno reaching 60 FPS, and more demanding games like Crackdown hovering between 15 and 20 FPS.
+Solidigm, a subsidiary of SK hynix, has officially canceled its $45 billion plan to build a NAND fab in Marcy, New York, primarily because the U.S. government has not approved the export of American-made chipmaking equipment to its facilities in China. This decision was communicated to state officials just last week. This cancellation highlights the complex geopolitical pressures and regulatory hurdles that foreign semiconductor manufacturers face when attempting to invest in U.S. facilities while maintaining operations in China. It represents a significant setback for New York's efforts to attract large-scale semiconductor manufacturing investment. Solidigm currently operates Fab 1 in Dalian, China, and was accelerating the construction of Fab 2 to increase production by 50% by 2027. The company is now exploring locations elsewhere in the world for its new NAND fab, though specific details have not been shared.
 
-rss · TechPowerUp News · Dec 8, 01:13
+rss · TechPowerUp News · Dec 7, 15:49
 
-**Background**: Xendroid+ is an enhanced fork of the XenDroid project, built on the Xenia emulator core and specifically optimized for Qualcomm Snapdragon chips and Adreno GPUs. Xbox 360 emulation has historically been a significant technical challenge due to the console's complex hardware architecture and reliance on the Xbox kernel. This development is part of a broader 'emulation renaissance' where mobile devices are now capable of emulating more powerful, modern gaming systems.
+**Background**: The CHIPS Act was introduced to provide financial incentives for semiconductor manufacturers to build production facilities in the United States to strengthen supply chain security. Solidigm is the U.S. arm of SK hynix, a major South Korean memory chipmaker that also operates in China. NAND flash memory is a critical component in storage devices like SSDs, and manufacturing it requires highly specialized, expensive fabrication plants.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://github.com/phforner0/Xendroid-Plus">GitHub - phforner0/Xendroid-Plus: Xendroid+ is an enhanced fork...</a></li>
-<li><a href="https://www.goretroid.com/products/retroid-pocket-6-handheld">Retroid Pocket 6 Handheld</a></li>
+<li><a href="https://www.techspot.com/news/114443-us-export-restrictions-china-threaten-sk-hynix-plans.html">US export restrictions on China threaten SK Hynix's plans to ...</a></li>
+<li><a href="https://www.techpowerup.com/354285/solidigm-considers-usd-45-billion-investment-in-u-s-nand-flash-manufacturing">Solidigm Considers $45 Billion Investment in U.S. NAND Flash ...</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Emulation`, `#Xbox 360`, `#Android`, `#Mobile Hardware`, `#Retro Gaming`
+**Tags**: `#Semiconductor Industry`, `#Geopolitics`, `#SK Hynix`, `#NAND Flash`, `#Manufacturing`
 
 ---
 
 <a id="item-20"></a>
-## [Solidigm Cancels $45B New York NAND Fab Over US Export Controls](https://www.techpowerup.com/355553/solidigm-cancel-plans-for-ususd-45-billion-nand-fab-in-new-york) ⭐️ 6.5/10
+## [Allstate CEO: Widespread Tech Outage Was 'Necessary' and 'Intentional'](https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/) ⭐️ 6.0/10
 
-Solidigm, an SK hynix subsidiary, has cancelled its plans to invest US$45 billion in a new NAND fab in New York after the U.S. government refused to approve the export of American-made equipment to its Chinese facilities. The company is now exploring other global locations for its new NAND manufacturing plant. The cancellation disrupts the U.S. effort to reshore advanced semiconductor manufacturing, particularly in memory, and highlights the complex tension between American industrial policy and export controls. It forces Solidigm to look elsewhere for capacity expansion, shifting the competitive landscape in the NAND flash market. New York state officials were informed of the cancellation last Thursday and are reportedly disappointed with the outcome. While no specific new location has been confirmed, the primary obstacle identified was the government's refusal to allow the export of U.S.-made equipment to Solidigm's Chinese fabs.
+The CEO of Allstate publicly justified a widespread service outage as a necessary and intentional measure. This statement has sparked speculation that the downtime was related to an undisclosed security incident or coordinated infrastructure maintenance. A major insurer declaring a system outage as "intentional" raises questions about operational resilience and security practices in the financial sector. It highlights the tension between maintaining continuous service and managing critical vulnerabilities or maintenance windows. Allstate's CEO characterized the outage as both necessary and intentional, a framing that suggests a deliberate strategic decision rather than an accidental failure. The lack of specific technical details in the official statement has fueled community conjecture about coordinated patching or security protocols.
 
-rss · TechPowerUp News · Dec 7, 15:49
+hackernews · wglb · Dec 8, 01:43 · [Discussion](https://news.ycombinator.com/item?id=50803268)
 
-**Background**: Solidigm was formed in 2021 when SK hynix acquired Intel's NAND flash and SSD business for approximately US$9 billion. NAND flash memory is a type of non-volatile storage technology where the "NAND" name refers to the logic gate that controls the internal structure of the memory cells. This fab was intended to be a major US investment in semiconductor production under the CHIPS Act framework.
+**Background**: Allstate is a major American insurance company that relies heavily on digital infrastructure to manage policies and claims for millions of customers. "Intentional outages" in the tech industry often refer to planned downtime used to apply critical security patches, update core systems, or test disaster recovery plans without public alarm. In the context of cybersecurity, companies sometimes take systems offline to prevent attackers from exploiting known vulnerabilities while they implement fixes.
 
-<details><summary>References</summary>
-<ul>
-<li><a href="https://www.ibm.com/think/topics/nand-flash">What is NAND flash memory? - IBM</a></li>
-<li><a href="https://www.linkedin.com/pulse/solidigm-sk-hynixs-nand-vanguard-10-qujfc">Solidigm : SK hynix ’s “NAND Vanguard” and a $10 Billion AI Power Play</a></li>
+**Discussion**: Community members largely viewed the intentional outage as a responsible move, preferring it to a potential massive data breach. Several users speculated that the downtime was a coordinated effort to patch critical vulnerabilities, noting similar patterns with recent outages at other insurance firms like Prudential.
 
-</ul>
-</details>
-
-**Tags**: `#Semiconductors`, `#NAND Flash`, `#Supply Chain`, `#SK hynix`, `#Industrial Policy`
+**Tags**: `#cybersecurity`, `#operational-resilience`, `#insurance-industry`, `#incident-response`
 
 ---
