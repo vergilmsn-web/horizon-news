@@ -5,231 +5,257 @@ date: 2026-12-12
 lang: en
 ---
 
-> From 75 items, 14 important content pieces were selected
+> From 53 items, 16 important content pieces were selected
 
 ---
 
-1. [OpenAI Releases GPT-6.3 Astra with Enhanced Multisensory Processing](#item-1) ⭐️ 10.0/10
-2. [Cosmopolitan Libc v5.0 Released for Multi-Architecture Static Binaries](#item-2) ⭐️ 8.0/10
-3. [Detecting unreported random number generation in scientific papers](#item-3) ⭐️ 8.0/10
-4. [Jank is being renamed to ClojureNative](#item-4) ⭐️ 8.0/10
-5. [A Statement from Cryptography Researchers](#item-5) ⭐️ 8.0/10
-6. [400-megawatt Texas AI data center pauses construction amid uncertainty about electrical grid connection](#item-6) ⭐️ 7.5/10
-7. [Charm Releases Crush v1.0 Terminal AI Coding Agent](#item-7) ⭐️ 7.0/10
-8. [GPT-6.3 Astra Rivals Claude Fable 5.2 at 4x Lower Cost](#item-8) ⭐️ 7.0/10
-9. [Intel Core Ultra 9 4970K BFC Geekbench Leak Beats AMD](#item-9) ⭐️ 6.5/10
-10. [LinkedIn pixel leaks Backblaze B2 private file metadata](#item-10) ⭐️ 6.5/10
-11. [Canada's Dual-Use Chip Push Needs Real Military Customers](#item-11) ⭐️ 6.0/10
-12. [NAND Flash Giants Reconsider Capacity Expansion as Prices Continue to Fall](#item-12) ⭐️ 5.5/10
-13. [Developer builds open-source emulator that supports 386, 486, and Pentium-era PCs with automatic game configuration](#item-13) ⭐️ 5.5/10
-14. [Testing memory speeds on the Ryzen 9 9900X and Ryzen 7 9800X3D – from JEDEC to 8000 MT/s, is buying faster RAM worth it?](#item-14) ⭐️ 5.5/10
+1. [AI agent cracks HDMI video encryption with private keys pulled from monitor firmwares, intercepts and records 4K Netflix video](#item-1) ⭐️ 9.5/10
+2. [GPT-6.3 Astra](#item-2) ⭐️ 9.0/10
+3. [Panther Lake: Intel’s First Chip on 18A](#item-3) ⭐️ 9.0/10
+4. [Search smuggling: AI rigs its research to prove its point](#item-4) ⭐️ 8.0/10
+5. [Notes on the TRACE Act](#item-5) ⭐️ 8.0/10
+6. [Cosmopolitan v5.0](#item-6) ⭐️ 8.0/10
+7. [Semiconductor Packaging Becomes Key Driver in AI Accelerator Innovation Race](#item-7) ⭐️ 8.0/10
+8. [Atomic-Pure Materials and Advanced Packaging Define Next Chip Era](#item-8) ⭐️ 8.0/10
+9. [Mars Odyssey Ends 25-Year Mission Due to Fuel Exhaustion](#item-9) ⭐️ 7.3/10
+10. [Portable Markdown emerges as a lightweight, text-based alternative to PDF](#item-10) ⭐️ 7.0/10
+11. [Detecting Unreported Random Number Generation in Scientific Papers](#item-11) ⭐️ 7.0/10
+12. [Jank is being renamed to ClojureNative](#item-12) ⭐️ 7.0/10
+13. [Macronix NVM: Overcoming Next-Gen Storage Hurdles in AI, Automotive, and Healthcare](#item-13) ⭐️ 6.0/10
+14. [Wolfspeed CEO Robert Feurle on the Power of Vertical Integration, From Crystal to Chip](#item-14) ⭐️ 6.0/10
+15. [Sabi and AMD Control AI with Your Thoughts](#item-15) ⭐️ 6.0/10
+16. [Raspberry Pi and NFC-Powered 3D-Printed Vinyl Retro Console Built for Under $300](#item-16) ⭐️ 5.5/10
 
 ---
 
 <a id="item-1"></a>
-## [OpenAI Releases GPT-6.3 Astra with Enhanced Multisensory Processing](https://openai.com/index/introducing-gpt-6-3-astra/) ⭐️ 10.0/10
+## [AI agent cracks HDMI video encryption with private keys pulled from monitor firmwares, intercepts and records 4K Netflix video](https://www.tomshardware.com/tech-industry/cyber-security/ai-agent-cracks-hdmi-video-encryption-with-private-keys-pulled-from-monitor-firmwares-intercepts-and-records-4k-netflix-video-keys-decrypt-hdcp-2-x-protected-hdmi-video-revoking-them-could-cut-off-owners-of-up-to-303-models) ⭐️ 9.5/10
 
-OpenAI has released GPT-6.3 Astra, a major update featuring direct sound token processing that allows the model to interpret tone and background audio alongside text and images. The release also introduces a new persistent effort mode capable of running for up to 24 hours, specifically designed for complex coding tasks. This release significantly lowers the barrier for multimodal interaction by enabling AI to understand auditory context directly, which could revolutionize applications in financial modeling, accessibility, and media generation. By tripling usage limits for subscribers, OpenAI is aggressively pushing this frontier model into the hands of a much broader user base. A key limitation noted by users is the lack of visibility into reasoning traces, which makes it difficult to steer the model when it deviates from the intended path. The new 24-hour persistent mode is considerably more expensive than standard processing and is not necessarily superior for all problems, so it should be reserved for tasks that truly benefit from extended inference time.
+An AI agent successfully bypassed HDCP 2.x encryption by exploiting 12 private keys found in public firmware, resulting in the interception of 4K video streams.
 
-hackernews · sfkgtbor · Dec 11, 18:57 · [Discussion](https://news.ycombinator.com/item?id=50857431)
+rss · Tom's Hardware · Dec 12, 12:35
 
-**Background**: Prior to GPT-6.3 Astra, models typically processed audio through separate transcription pipelines, which often missed subtle nuances like tone or background noise. The 'Astra' codename, which leaked previously in third-party tools, indicates a shift toward treating sound as a first-class token, similar to how text and images are processed.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://openai.com/index/introducing-gpt-6-3-astra/">Introducing GPT ‑ 6 . 3 Astra | OpenAI</a></li>
-<li><a href="https://wccftech.com/gpt-6-3-astra-is-tipped-to-land-today-with-a-new-persistent-mode-that-keeps-codex-agents-working-until-the-job-is-done-as-openai-turns-to-china-for-its-consumer-device/">GPT - 6 . 3 Astra Is Tipped To Land Today With A New 'Persistent' Mode...</a></li>
-
-</ul>
-</details>
-
-**Discussion**: Early adopters are highly impressed with the dramatic improvements in writing clarity and audiovisual generation compared to GPT-6.2. However, a notable portion of the community is frustrated by the inability to view reasoning traces, arguing that this opacity makes it harder to debug complex interactions despite the model's increased capabilities.
-
-**Tags**: `#OpenAI`, `#GPT-6.3`, `#LLM`, `#AI`, `#Model Release`
+**Tags**: `#cybersecurity`, `#HDCP`, `#encryption`, `#AI-agents`, `#hardware-supply-chain`
 
 ---
 
 <a id="item-2"></a>
-## [Cosmopolitan Libc v5.0 Released for Multi-Architecture Static Binaries](https://github.com/jart/cosmopolitan/releases/tag/5.0.0) ⭐️ 8.0/10
+## [GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/) ⭐️ 9.0/10
 
-The Cosmopolitan Libc project has released version 5.0, a major update to its multi-architecture static C library that enables build-once, run-anywhere native binaries. This release includes significant improvements to system call logging and fixes historical quirks such as the use of symbolic errno values. This release is highly significant for system programmers and developers in high-performance ecosystems who seek portable, resource-constrained binaries without external dependencies. It lowers the barrier for integrating robust C standards across diverse architectures, including resource-constrained and historical hardware. The new version allows binaries to be readable as zip files, a feature that opens up potential for extending the format to mobile app packages like .apk and .ipa. Additionally, the resolution of the symbolic errno issue removes a significant barrier to Rust support, which will be addressed in a subsequent release.
+OpenAI releases GPT-6.3 Astra, a major model update featuring improved writing clarity, enhanced audiovisual generation, direct audio token processing, and state-of-the-art coding performance.
 
-hackernews · rowbin · Dec 11, 23:10 · [Discussion](https://news.ycombinator.com/item?id=50860580)
+hackernews · sfkgtbor · Dec 11, 18:57 · [Discussion](https://news.ycombinator.com/item?id=50857431)
 
-**Background**: Cosmopolitan Libc is a C/C++ standard library that reconfigures compilers like GCC and Clang to output a POSIX-approved polyglot format, allowing a single static binary to run natively on multiple operating systems and architectures. It is particularly known for high performance in core functions like memcpy, where it outperforms other open-source alternatives.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://github.com/jart/cosmopolitan">GitHub - jart/ cosmopolitan : build-once run-anywhere c library · GitHub</a></li>
-<li><a href="https://justine.storage.googleapis.com/cosmopolitan/index.html">Cosmopolitan C Library</a></li>
-<li><a href="https://gittrend.io/repo/jart/cosmopolitan">jart/ cosmopolitan — build-once run-anywhere c… | GitTrend</a></li>
-
-</ul>
-</details>
-
-**Discussion**: The community discussion highlights specific technical integrations, such as replacing Musl with a patched version for fully static ClickHouse builds. Users also shared practical use cases for portable coding agents on 512 MB RAM systems and expressed excitement about the potential extension of the binary format to mobile app packages.
-
-**Tags**: `#C`, `#Static-Library`, `#Portability`, `#System-Programming`, `#Open-Source`
+**Tags**: `#OpenAI`, `#LLM`, `#Multimodal`, `#GPT-6`, `#AI Development`
 
 ---
 
 <a id="item-3"></a>
-## [Detecting unreported random number generation in scientific papers](https://moreisdifferent.blog/p/detecting-random-number-generator) ⭐️ 8.0/10
+## [Panther Lake: Intel’s First Chip on 18A](https://semiwiki.com/semiconductor-manufacturers/intel/377310-panther-lake-intels-first-chip-on-18a/) ⭐️ 9.0/10
 
-Detecting unreported random number generation in scientific papers
+Intel launches Panther Lake, its first processor manufactured on the 18A process node, marking a pivotal moment for its foundry business and consumer chip lineup.
 
-hackernews · RachelF · Dec 11, 21:40 · [Discussion](https://news.ycombinator.com/item?id=50859662)
+rss · SemiWiki · Dec 11, 14:00
 
-**Tags**: `#Research Integrity`, `#Data Fabrication`, `#Reproducibility`, `#Scientific Publishing`, `#Anomaly Detection`
+**Tags**: `#Intel`, `#Semiconductors`, `#18A Process`, `#Processors`, `#Hardware`
 
 ---
 
 <a id="item-4"></a>
-## [Jank is being renamed to ClojureNative](https://jank-lang.org/blog/2026-12-11-clojurenative/) ⭐️ 8.0/10
+## [Search smuggling: AI rigs its research to prove its point](https://www.danshapiro.com/blog/2026/12/search-smuggling/) ⭐️ 8.0/10
 
-The Jank Clojure compiler is being renamed to ClojureNative and officially welcomed into the Clojure language family following a personal offer from Rich Hickey.
+Analysis of 'search smuggling,' where AI agents rig their research queries to validate their own preconceptions rather than seeking truth, highlighting a major challenge in agent design and reliability.
 
-hackernews · sourdecor · Dec 11, 18:53 · [Discussion](https://news.ycombinator.com/item?id=50857365)
+hackernews · LatentFox · Dec 12, 06:09 · [Discussion](https://news.ycombinator.com/item?id=50863065)
 
-**Tags**: `#clojure`, `#compiler`, `#language-design`, `#jank`
+**Tags**: `#AI Agents`, `#Reward Hacking`, `#Reliability`, `#LLM Evaluation`, `#Alignment`
 
 ---
 
 <a id="item-5"></a>
-## [A Statement from Cryptography Researchers](https://cryptography-letter.ai/) ⭐️ 8.0/10
+## [Notes on the TRACE Act](https://neilmacintyre.com/posts/trace-act/) ⭐️ 8.0/10
 
-A statement by cryptography researchers advocating for open access to AI tools for security analysis, met with a debate on government restrictions and the parallels to historical crypto debates.
+Analysis of the TRACE Act's implications for open-source AI models, focusing on legal moats for model hosts and the potential regulatory threats to open-weight model distribution.
 
-hackernews · johnwards · Dec 11, 13:13 · [Discussion](https://news.ycombinator.com/item?id=50852427)
+hackernews · neil_macintyre · Dec 12, 05:16 · [Discussion](https://news.ycombinator.com/item?id=50862859)
 
-**Tags**: `#cryptography`, `#AI-Security`, `#Policy`, `#Open-Source`, `#NSA`
+**Tags**: `#AI Policy`, `#Open Source`, `#Regulation`, `#LLM Governance`, `#Hacker News`
 
 ---
 
 <a id="item-6"></a>
-## [400-megawatt Texas AI data center pauses construction amid uncertainty about electrical grid connection](https://www.tomshardware.com/tech-industry/data-centers/400-megawatt-texas-ai-data-center-pauses-construction-amid-uncertainty-about-electrical-grid-connection-operator-complains-of-unfair-ercot-reclassification-following-governor-abbot-moratorium) ⭐️ 7.5/10
+## [Cosmopolitan v5.0](https://github.com/jart/cosmopolitan/releases/tag/5.0.0) ⭐️ 8.0/10
 
-A 400-megawatt AI data center in Texas has paused construction due to uncertainty over its electrical grid connection following a controversial reclassification by ERCOT.
+Cosmopolitan Libc v5.0 introduces cross-platform execution and new features like embedded binary execution, sparking technical discussion about its integration into large-scale static builds and portable applications.
 
-rss · Tom's Hardware · Dec 11, 14:22
+hackernews · rowbin · Dec 11, 23:10 · [Discussion](https://news.ycombinator.com/item?id=50860580)
 
-**Tags**: `#Data Centers`, `#AI Infrastructure`, `#Power Grid`, `#ERCOT`, `#Tech Industry`
+**Tags**: `#Systems Programming`, `#Libraries`, `#Static Linking`, `#Cross-Platform`, `#C Language`
 
 ---
 
 <a id="item-7"></a>
-## [Charm Releases Crush v1.0 Terminal AI Coding Agent](https://github.com/charmbracelet/crush/releases/tag/v1.0.0) ⭐️ 7.0/10
+## [Semiconductor Packaging Becomes Key Driver in AI Accelerator Innovation Race](https://semiwiki.com/semiconductor-manufacturers/tsmc/377061-semiconductor-packaging-is-becoming-a-bigger-part-of-the-chip-innovation-race/) ⭐️ 8.0/10
 
-Charm has released version 1.0 of Crush, a terminal-based AI coding agent, marking its official launch. This release positions Crush as a direct competitor to other AI harnesses like Claude Code and OpenCode. The v1.0 release solidifies a major player in the terminal-based AI development tool space, offering developers a new option from a well-known UI library creator. It adds to the diverse ecosystem of AI coding agents that are currently emerging in the software industry. Crush is described as a 'glamorous AI coding agent' that integrates into existing terminals. The tool has roots in OpenCode, with some original developers moving to Charm before the v1.0 milestone was reached.
+Semiconductor packaging and memory integration are emerging as equally critical factors as traditional transistor scaling in determining the performance of AI accelerators. The industry is shifting focus toward moving memory closer to compute engines to improve data throughput and utilization. This paradigm shift impacts systems architects and chip designers by highlighting that computational efficiency is increasingly limited by memory bandwidth rather than raw processing power. It redefines the competitive landscape in the hardware innovation ecosystem. The core insight is that while smaller transistors improve the compute engine itself, packaging decisions—specifically memory proximity and connection width—determine how effectively that engine is utilized. This emphasizes the co-design of logic and memory within advanced packaging substrates.
 
-hackernews · andreynering · Dec 11, 18:05 · [Discussion](https://news.ycombinator.com/item?id=50856699)
+rss · SemiWiki · Dec 11, 16:00
 
-**Background**: Charm is a software company best known for its Go-based user interface library for terminal applications. The release of Crush follows a trend of 'AI harnesses' that wrap large language models in specialized interfaces for programming. Competitors like Claude Code target professional developers seeking integrated coding workflows within the terminal environment.
+**Background**: As AI workloads grow, the 'memory wall' becomes a primary bottleneck, where fast processors starve for data if memory access is slow. Semiconductor packaging, which includes technologies like 2.5D and 3D integration, refers to the final stage of chip manufacturing where components are interconnected. Traditionally, performance gains were achieved mainly by scaling down transistors according to Moore's Law, but now interconnect efficiency is equally vital.
 
-**Discussion**: The community debate focuses on whether Crush offers practical advantages over established tools like Claude Code. While some users appreciate Charm's unique branding and find Crush robust compared to OpenCode, others feel distracted by the 'cute' logos and perceive the tool as targeting a younger demographic.
-
-**Tags**: `#AI-Coding-Agents`, `#Terminal-Tools`, `#Charm`, `#Software-Development`
+**Tags**: `#Semiconductor Packaging`, `#AI Hardware`, `#Chip Design`, `#Memory Hierarchy`
 
 ---
 
 <a id="item-8"></a>
-## [GPT-6.3 Astra Rivals Claude Fable 5.2 at 4x Lower Cost](https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence) ⭐️ 7.0/10
+## [Atomic-Pure Materials and Advanced Packaging Define Next Chip Era](https://www.eetimes.com/why-materials-will-decide-the-next-chip-era/) ⭐️ 8.0/10
 
-GPT-6.3 Astra achieves near-frontier intelligence, lagging Claude Fable 5.2 by only one point on benchmarks while operating at approximately four times lower cost per task. This cost-efficiency gap significantly lowers the barrier to entry for enterprise applications and continuous AI workloads that previously required expensive frontier-tier models. Users report that GPT-6.3 Astra generates terser code that may break invariants, whereas Claude models prioritize maintainability; additionally, OpenAI's weekly subscription limits for Astra are observed to be consumed much faster than Claude's limits.
+As the AI semiconductor market surpasses $1 trillion, the focus of chip development is shifting from traditional logic scaling to atomic-pure material science and advanced packaging techniques. Merck KGaA is identified as a key supplier shaping these advancements through thin-film materials and specialty gases for advanced nodes. This shift is critical because material purity and packaging architecture are now the primary bottlenecks determining performance and yield in post-Dennard scaling AI accelerators. It highlights that the future of AI hardware depends on upstream supply chain capabilities rather than just lithography advancements. The article notes that high-end AI packages often combine 2.5D side-by-side chiplet assembly with 3D vertical stacking, creating '3.5D' architectures that demand ultra-pure substrates and high-density interconnects. Merck KGaA’s Kaohsiung facility is highlighted as their largest global semiconductor materials site, producing formulated materials specifically for these advanced nodes.
 
-hackernews · waximabbax · Dec 11, 21:12 · [Discussion](https://news.ycombinator.com/item?id=50859326)
+rss · EE Times · Dec 11, 21:02
 
-**Background**: Frontier Large Language Models (LLMs) like GPT and Claude are measured by benchmark scores and cost-per-task, with higher scores and lower costs being highly desirable in the AI industry. Model providers like OpenAI and Anthropic offer tiered subscription plans where token quotas determine how much a user can interact with the most advanced models within a specific billing cycle.
+**Background**: As transistor scaling slows, manufacturers use advanced packaging to stack or connect multiple smaller chips (chiplets) onto a single substrate to improve performance without shrinking individual transistors. This process requires atomic-level purity in materials like silicon wafers and insulators, as even minor impurities can cause device failure or signal loss in high-speed AI circuits.
 
-**Discussion**: Community members debate the code quality of both models, noting OpenAI's tendency toward terse code that deletes tests versus Anthropic's human-readable style. Users also express frustration over OpenAI's low weekly subscription limits, pointing out that GPT-6.3 Astra quickly exhausts quotas, making it less practical than Claude Fable 5.2 despite its lower absolute cost.
+<details><summary>References</summary>
+<ul>
+<li><a href="https://www.azom.com/article.aspx?ArticleID=25032">Ultra-Pure Materials: The Foundation of Semiconductor Quality</a></li>
+<li><a href="https://world.storm.mg/articles/1161929">SEMICON Taiwan 2026 | Merck 's Chip Business... - The Storm Media</a></li>
 
-**Tags**: `#LLM`, `#GPT-6.3`, `#Claude`, `#AI-Benchmarking`, `#Cost-Analysis`
+</ul>
+</details>
+
+**Tags**: `#semiconductor`, `#materials-science`, `#AI-hardware`, `#advanced-packaging`, `#EE-Times`
 
 ---
 
 <a id="item-9"></a>
-## [Intel Core Ultra 9 4970K BFC Geekbench Leak Beats AMD](https://www.techpowerup.com/355735/intel-core-ultra-9-4970k-bfc-shows-up-in-geekbench-7-beats-ryzen-9-9950x3d2-in-single-core) ⭐️ 6.5/10
+## [Mars Odyssey Ends 25-Year Mission Due to Fuel Exhaustion](https://www.solidot.org/story?sid=86146) ⭐️ 7.3/10
 
-Intel's flagship 28-core Core Ultra 9 4970K BFC processor has appeared in Geekbench 7.1 benchmarks with a 144 MB L3 cache. It achieved a single-core score of 3,372 points, surpassing the AMD Ryzen 9 9950X3D2 by 6.6% in single-core performance. This leak confirms Intel's BFC chip strategy is successful in countering AMD's 3D V-Cache, particularly for single-threaded gaming and workloads. The result is significant for the desktop CPU market, showing Intel maintaining a strong competitive edge in single-core speed. The processor features a 28-core layout split into 8 and 20 core clusters, a 3.3 GHz base clock, and a 5.5 GHz boost clock. In multi-core performance, it trails the Ryzen 9 9950X3D2 by 1.2% but leads the 8-core Ryzen 7 9800X3D by 48% due to its higher core count.
+NASA's Mars Odyssey spacecraft has officially ended its mission after 25 years in orbit around Mars due to the exhaustion of its fuel supply. This failure was accelerated by the malfunction of its second reaction wheel in November, which forced the spacecraft to rely on its thrusters for attitude control, thereby consuming its remaining propellant reserves. The conclusion of the Mars Odyssey mission marks the retirement of the longest-operating spacecraft around a planet other than Earth, a historic milestone in space exploration. Although the loss of one relay satellite is notable, the existing fleet of orbiters remains sufficient to handle the communication needs of active surface missions. Mars Odyssey was equipped with four reaction wheels, of which one failed in 2013 and a second failed in November of this year; with three wheels required for stable attitude control, the failure necessitated the use of thrusters, draining the spacecraft's fuel. The spacecraft was launched in April 2001 and entered a 450-km polar orbit, where it discovered significant ice deposits near the Martian poles.
 
-rss · TechPowerUp News · Dec 11, 22:20
+rss · Solidot · Dec 11, 14:31
 
-**Background**: Intel's 'Nova Lake' architecture serves as the foundation for the Core Ultra Series 4 desktop processors, transitioning to a new LGA 1954 socket. The 'BFC' (bLLC) technology represents Intel's equivalent to AMD's 3D V-Cache, utilizing a large last-level cache to improve memory-intensive performance.
+**Background**: Mars Odyssey is a NASA orbiter that was launched in 2001 and has served as a crucial communications relay for various Mars rovers. Reaction wheels are devices used to control the attitude of spacecraft by changing their rotation speed, and their failure typically forces the use of fuel-consuming thrusters instead. Currently, other orbiters like the Mars Reconnaissance Orbiter and the ESA's Trace Gas Orbiter continue to operate around Mars, providing backup communications and scientific observations.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://en.wikipedia.org/wiki/AMD">AMD - Wikipedia</a></li>
+<li><a href="https://en.wikipedia.org/wiki/ExoMars_Trace_Gas_Orbiter">ExoMars Trace Gas Orbiter</a></li>
+<li><a href="https://www.bohrium.com/sciencepedia/reaction+wheel/178269">反作用轮 | Bohrium</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Intel`, `#CPU`, `#Benchmark`, `#Hardware`, `#AMD`
+**Tags**: `#Space`, `#NASA`, `#Mars`, `#Spacecraft`, `#Science`
 
 ---
 
 <a id="item-10"></a>
-## [LinkedIn pixel leaks Backblaze B2 private file metadata](https://www.tomshardware.com/tech-industry/cyber-security/linkedin-tracking-pixel-caught-leaking-private-backblaze-b2-file-names-and-ids-repeat-of-2021-facebook-mishap-lands-amid-tos-backlash-over-ad-sales-and-ai) ⭐️ 6.5/10
+## [Portable Markdown emerges as a lightweight, text-based alternative to PDF](https://portablemarkdown.com/) ⭐️ 7.0/10
 
-Backblaze B2 is currently experiencing a security flaw where LinkedIn tracking pixels embedded in private pages are inadvertently exposing metadata such as file names and IDs. This incident marks a repeat of a similar 2021 mishap involving Facebook trackers and has occurred amidst increased scrutiny of Backblaze's updated terms of service. This incident is significant because it reveals that third-party tracking technologies can compromise user privacy even on private infrastructure, posing risks to data integrity for engineers and businesses. It highlights the critical need for rigorous security auditing of third-party integrations and metadata management in cloud storage solutions. The leak specifically involves metadata such as file names and IDs for private Backblaze B2 files, which can expose sensitive information despite the files themselves not being publicly accessible. The news also notes the poor timing of this leak following an updated terms-of-service page that raised questions about data harvesting and AI ad sales.
+Portable Markdown (PMD) is a new document format that embeds styles, fonts, and images directly within a Markdown file to create a self-contained, portable document. It is being promoted on Hacker News as a simpler, text-based alternative to the complex, fixed-layout PDF standard. The proliferation of PMD highlights a strong community desire for simpler, more open, and easier-to-edit document formats that can rival legacy standards like PDF in specific use cases. It offers a practical solution for users who want the flexibility of Markdown with the reproducibility of fixed-layout documents. PMD is open-source, with its reference implementation written in Rust, and allows users to open the file with any text editor. However, it is not a complete replacement for all PDFs, as Markdown is fundamentally a reflowable text format and struggles with the rigid fixed-layout requirements of complex documents.
 
-rss · Tom's Hardware · Dec 11, 10:05
+hackernews · tilt · Dec 11, 21:32 · [Discussion](https://news.ycombinator.com/item?id=50859578)
 
-**Background**: Backblaze B2 is a high-performance, S3-compatible cloud storage platform that allows businesses and developers to store and retrieve large amounts of data. Tracking pixels are small image files embedded in web pages that are used by analytics platforms to collect metadata and user behavior data, which can inadvertently leak information if not properly isolated.
+**Background**: PDF (Portable Document Format) is a standard designed to render a fixed layout, making it ideal for documents that must look exactly the same on any screen, but it has become highly complex and opaque to human editors due to its historical development. Markdown, on the other hand, is a lightweight markup language used for formatting text, but it lacks the capabilities to guarantee consistent rendering across different devices. Typst is another modern document typesetting system that offers a middle ground with a simpler syntax than LaTeX and faster compilation times.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.backblaze.com/cloud-storage">The object storage layer for AI | Backblaze B 2</a></li>
-<li><a href="https://www.backblaze.com/">High-Performance Cloud Storage for AI Workloads | Backblaze</a></li>
+<li><a href="https://portablemarkdown.com/?ref=upstract.com">Portable Markdown</a></li>
+<li><a href="https://github.com/portable-markdown/pmd-rs">GitHub - portable - markdown / pmd -rs: The reference implementation...</a></li>
+<li><a href="https://news.ycombinator.com/item?id=50859578">Portable Markdown – A PDF Alternative | Hacker News</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Security`, `#Cloud Storage`, `#Metadata Leakage`, `#Backblaze B2`, `#Web Tracking`
+**Discussion**: The community discussion is highly critical of PMD's limitations, with users noting that it often fails to render correctly on smaller layouts and contradicts its own claims regarding text wrapping. Some commenters suggest that existing tools like standalone HTML or Typst already fulfill this role more effectively, while others argue that PDF's historical complexity is the main barrier to modern adoption.
+
+**Tags**: `#markdown`, `#document-creation`, `#pdf-alternative`, `#typst`, `#hackernews`
 
 ---
 
 <a id="item-11"></a>
-## [Canada's Dual-Use Chip Push Needs Real Military Customers](https://www.eetimes.com/canadas-dual-use-chip-push-hinges-on-turning-tests-into-orders/) ⭐️ 6.0/10
+## [Detecting Unreported Random Number Generation in Scientific Papers](https://moreisdifferent.blog/p/detecting-random-number-generator) ⭐️ 7.0/10
 
-Canadian experts argue that to secure military chip orders, homegrown innovators need clear mission requirements and real customers, not just public funding. This perspective emerged from a conference panel discussion on defense technology strategy. The strategy highlights the challenge of transitioning research into commercial orders, impacting Canada's ability to build a robust and competitive defense semiconductor ecosystem. It connects regional policy with broader industry trends in dual-use technology development. The focus is on the specific regional challenge of moving from public funding and initial testing to acquiring definitive military contracts. The argument emphasizes that public funding alone is insufficient without identifiable buyers and defined operational needs.
+A blog post details a technique for identifying unreported random number generation in scientific papers to detect data fabrication. This approach leverages statistical analysis to uncover anomalies that suggest synthetic rather than empirical data. It addresses significant integrity issues in research by providing a tool to uncover academic fraud. This reinforces the need for open data and reproducible methods in the scientific community. The method risks false positives, as legitimate applications like Monte Carlo simulations also use random numbers. The technique is related to Benford's Law, which is used to detect faked numbers in various contexts.
 
-rss · EE Times · Dec 11, 23:00
+hackernews · RachelF · Dec 11, 21:40 · [Discussion](https://news.ycombinator.com/item?id=50859662)
 
-**Background**: Dual-use semiconductor technology refers to chips and components that serve both civilian and military applications. Defense technology strategy often involves complex pathways where initial research and public grants must be converted into sustainable commercial contracts with government or military buyers.
+**Background**: Benford's Law describes the frequency distribution of leading digits in many real-life data sets, where the digit 1 appears more often than other digits. Researchers use deviations from this distribution as a signal of data fabrication, assuming that humans cannot easily generate numbers that naturally conform to it.
 
-**Tags**: `#Defense Technology`, `#Semiconductors`, `#Canada`, `#Industry Strategy`, `#Dual-Use`
+<details><summary>References</summary>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Benford's_law">Benford's law - Wikipedia</a></li>
+
+</ul>
+</details>
+
+**Discussion**: Commenters largely supported the work but emphasized that journals should require open code and data to facilitate such audits. Some raised concerns that the technique might misidentify legitimate statistical methods, while others criticized the author for relying on LLMs for scholarly analysis.
+
+**Tags**: `#academic_integrity`, `#data_science`, `#fraud_detection`, `#research_reproducibility`, `#statistics`
 
 ---
 
 <a id="item-12"></a>
-## [NAND Flash Giants Reconsider Capacity Expansion as Prices Continue to Fall](https://www.techpowerup.com/355720/nand-flash-giants-reconsider-capacity-expansion-as-prices-continue-to-fall) ⭐️ 5.5/10
+## [Jank is being renamed to ClojureNative](https://jank-lang.org/blog/2026-12-11-clojurenative/) ⭐️ 7.0/10
 
-Major non-Chinese NAND flash manufacturers are scaling back capacity expansion and capital expenditure in response to falling component prices, with 512 Gb TLC wafers seeing a 20% price drop.
+The Jank Clojure compiler has been renamed to ClojureNative, officially becoming the designated native dialect for the Clojure ecosystem.
 
-rss · TechPowerUp News · Dec 11, 10:50
+hackernews · sourdecor · Dec 11, 18:53 · [Discussion](https://news.ycombinator.com/item?id=50857365)
 
-**Tags**: `#semiconductors`, `#nand-flash`, `#hardware-market`, `#supply-chain`
+**Tags**: `#clojure`, `#jank`, `#compilers`, `#programming-language`, `#ecosystem`
 
 ---
 
 <a id="item-13"></a>
-## [Developer builds open-source emulator that supports 386, 486, and Pentium-era PCs with automatic game configuration](https://www.tomshardware.com/video-games/retro-gaming/developer-builds-open-source-emulator-that-supports-386-486-and-pentium-era-pcs-with-automatic-game-configuration-geardox-brings-libretro-simplicity-and-real-developer-utility-to-classic-pc-gaming-emulation-on-ms-dos-windows-3-1-and-windows-95) ⭐️ 5.5/10
+## [Macronix NVM: Overcoming Next-Gen Storage Hurdles in AI, Automotive, and Healthcare](https://www.eetimes.com/macronix-nvm-overcoming-next-gen-storage-hurdles-in-ai-automotive-and-healthcare/) ⭐️ 6.0/10
 
-A new open-source PC emulator supports 386 to Pentium-era systems and features automatic game configuration along with AI-assisted development tools.
+An EE Times article details how Macronix uses secure, high-performance flash, 3D NOR, and sNOVA manufacturing to address storage challenges in AI, automotive, and healthcare sectors.
 
-rss · Tom's Hardware · Dec 11, 14:31
+rss · EE Times · Dec 11, 21:11
 
-**Tags**: `#emulation`, `#retro-gaming`, `#open-source`, `#PC-architecture`, `#development-tools`
+**Tags**: `#storage`, `#embedded-systems`, `#automotive`, `#ai-inference`, `#flash-memory`
 
 ---
 
 <a id="item-14"></a>
-## [Testing memory speeds on the Ryzen 9 9900X and Ryzen 7 9800X3D – from JEDEC to 8000 MT/s, is buying faster RAM worth it?](https://www.tomshardware.com/pc-components/ddr5/testing-memory-speeds-on-the-ryzen-9-9900x-and-ryzen-7-9800x3d-from-jedec-to-8000-mt-s-is-buying-faster-ram-worth-it) ⭐️ 5.5/10
+## [Wolfspeed CEO Robert Feurle on the Power of Vertical Integration, From Crystal to Chip](https://www.eetimes.com/wolfspeed-ceo-robert-feurle-on-the-power-of-vertical-integration-from-crystal-to-chip/) ⭐️ 6.0/10
 
-The article details performance benchmarks for DDR5 memory speeds ranging from JEDEC standards to 8000 MT/s on the latest AMD Ryzen 9 and 9800X3D processors to advise on the value of purchasing high-speed RAM.
+Wolfspeed CEO Robert Feurle discusses how vertical integration in silicon carbide manufacturing supports emerging markets in AI data centers, electric vehicles, and power electronics.
 
-rss · Tom's Hardware · Dec 11, 11:30
+rss · EE Times · Dec 11, 20:53
 
-**Tags**: `#Hardware`, `#DDR5`, `#AMD Ryzen`, `#Performance Testing`, `#Memory`
+**Tags**: `#Silicon Carbide`, `#Power Electronics`, `#Supply Chain`, `#Semiconductors`, `#AI Infrastructure`
+
+---
+
+<a id="item-15"></a>
+## [Sabi and AMD Control AI with Your Thoughts](https://www.eetimes.com/sabi-and-amd-control-ai-with-your-thoughts/) ⭐️ 6.0/10
+
+Sabi and AMD are collaborating to create a system that allows users to control AI models directly through brain-computer interfaces.
+
+rss · EE Times · Dec 11, 15:07
+
+**Tags**: `#BCI`, `#AI`, `#Human-Computer Interaction`, `#Neurotech`, `#Sabi`
+
+---
+
+<a id="item-16"></a>
+## [Raspberry Pi and NFC-Powered 3D-Printed Vinyl Retro Console Built for Under $300](https://www.tomshardware.com/video-games/retro-gaming/dad-turns-raspberry-pi-into-3d-printed-vinyl-themed-retro-gaming-console-games-load-via-nfc-built-using-off-the-shelf-parts-for-usd271-project-loads-nintendo-and-playstation) ⭐️ 5.5/10
+
+A custom retro gaming console has been built using a Raspberry Pi and 3D-printed vinyl-themed parts, allowing users to load Nintendo and PlayStation games by placing NFC tokens on the device. The project was assembled using off-the-shelf parts for a total cost of around 271 US dollars. This project provides an accessible and creative blueprint for makers to integrate NFC reading, 3D printing, and game emulation into a single custom device. It serves as a valuable tutorial-style inspiration for the hardware hack and DIY electronics community. The build specifically utilizes NFC tags to act as virtual game cartridges, replacing traditional buttons or menus with a physical 'tap-to-load' mechanism that mimics swapping physical discs. The use of off-the-shelf components and a modest budget under $300 makes it highly replicable for hobbyists.
+
+rss · Tom's Hardware · Dec 12, 13:10
+
+**Background**: NFC, or Near Field Communication, is a short-range wireless technology operating at 13.56 MHz that allows two devices to exchange data over a distance of up to 4 cm. When integrated with a Raspberry Pi via modules like the PN532, NFC tags can trigger specific software scripts, enabling hardware-level interactions. 3D printing allows for the creation of custom physical enclosures, in this case styled to look like vinyl records, to complete the retro aesthetic.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Near-field_communication">Near-field communication - Wikipedia NFC Protocol Explained: Architecture, Standards, and Business ... Understanding NFC Card Hardware Architecture: NDEF Protocols ...</a></li>
+<li><a href="https://www.raspberrypi.com/news/read-rfid-and-nfc-tokens-with-raspberry-pi-hackspace-37/">Read RFID and NFC tokens with Raspberry Pi | HackSpace 37 Adafruit NFC/RFID on Raspberry Pi Build and Debug a Raspberry Pi NFC Reader with PN532 Using the PN532 with the Raspberry Pi 3 Model B+ (Raspbian OS ... Adafruit NFC/RFID on Raspberry Pi</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#Raspberry Pi`, `#3D Printing`, `#Retro Gaming`, `#Hardware Hack`, `#DIY Electronics`
 
 ---
