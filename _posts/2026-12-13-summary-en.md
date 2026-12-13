@@ -5,255 +5,216 @@ date: 2026-12-13
 lang: en
 ---
 
-> From 48 items, 13 important content pieces were selected
+> From 46 items, 11 important content pieces were selected
 
 ---
 
-1. [OpenAI proof of Extended Riemann Hypothesis passes Lean verification](#item-1) ⭐️ 9.0/10
-2. [OpenAI releases formal proofs for abc and Riemann Hypotheses](#item-2) ⭐️ 9.0/10
-3. [Two-thirds of planned Texas data centers don’t have customers yet as 'phantom' AI projects increase](#item-3) ⭐️ 8.5/10
+1. [OpenAI Formalizes Proof of ABC Conjecture in Lean](#item-1) ⭐️ 10.0/10
+2. [Critical WPA2/WPA3 Auth Bypass in MediaTek mt_wifi AP Drivers](#item-2) ⭐️ 9.0/10
+3. [Seagate has sold out all of next year's HDD supply, keeps raising prices to test demand and still hasn't hit a price ceiling](#item-3) ⭐️ 8.5/10
 4. [U.S. confirms it is testing orbital weapons in major policy reversal days after China's Shiyan-33 missile-intercept trial](#item-4) ⭐️ 8.5/10
-5. [Elon Musk's TeraFab and TSMC move to poach chip engineers from Samsung's Texas operations](#item-5) ⭐️ 8.5/10
-6. [Zinc: An OCaml Bytecode CPU on FPGA](#item-6) ⭐️ 8.0/10
-7. [MediaTek Wi-Fi Driver Flaws Enable WPA2/WPA3 Bypass and SAE Key Recovery](#item-7) ⭐️ 8.0/10
-8. [Home Assistant 2026.12.2 fixes critical orjson security flaws](#item-8) ⭐️ 8.0/10
-9. [Seagate HDDs Sold Out for Next Year, Margins Jump to 60%](#item-9) ⭐️ 7.5/10
-10. [AI Detects Image Duplication in Alzheimer's Papers, Sparking Integrity Debate](#item-10) ⭐️ 7.0/10
-11. [Microsoft Enhances PWA Installation and Discovery on Windows and Edge](#item-11) ⭐️ 7.0/10
-12. [Intel Q970 "Nova Lake" Chipset Platform Map Leaked](#item-12) ⭐️ 6.5/10
-13. [TableTop-Beamer: Atmospheric projection mapping for tabletop board games](#item-13) ⭐️ 6.0/10
+5. [I found re-used images in Alzheimer's papers](#item-5) ⭐️ 8.0/10
+6. [The extended Riemann hypothesis](#item-6) ⭐️ 8.0/10
+7. [AI Hacking Agents Delayed by Video Game Traps in AWS Attacks](#item-7) ⭐️ 7.5/10
+8. [Two-Thirds of Texas Data Centers Lack Customers, Raising Utility Cost Fears](#item-8) ⭐️ 7.5/10
+9. [Safe-C Project Adds Compile-Time Memory Safety to Legacy C and C++ Codebases](#item-9) ⭐️ 7.0/10
+10. [GitHub Repository Demonstrates EMFI Firmware Extraction from Bosch Smart Home Devices](#item-10) ⭐️ 7.0/10
+11. [Microsoft Enhances PWA Discovery and Installation in Chromium Browsers](#item-11) ⭐️ 7.0/10
 
 ---
 
 <a id="item-1"></a>
-## [OpenAI proof of Extended Riemann Hypothesis passes Lean verification](https://math.mit.edu/~drew/erh/) ⭐️ 9.0/10
+## [OpenAI Formalizes Proof of ABC Conjecture in Lean](https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf) ⭐️ 10.0/10
 
-OpenAI generated a proof for the Extended Riemann Hypothesis that has successfully passed formal verification using the Lean proof assistant. This represents a major milestone in AI-assisted mathematics, suggesting that large language models can now produce machine-checked proofs for major unsolved conjectures, potentially revolutionizing mathematical discovery and verification. The proof was checked by the Lean kernel, a rigorous formal verification system, though some users noted it may contain 'sorry' placeholders that typically invalidate a complete proof in Lean.
-
-hackernews · pelican0 · Dec 12, 22:48 · [Discussion](https://news.ycombinator.com/item?id=50870672)
-
-**Background**: The Extended Riemann Hypothesis is a deep unsolved conjecture in analytic number theory, generalizing the classical Riemann Hypothesis about zeta function zeros to all number fields. Lean is an open-source functional programming language and proof assistant that allows users to write math proofs as code that can be formally and automatically checked for logical consistency by its kernel.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://en.wikipedia.org/wiki/Extended_Riemann_hypothesis">Extended Riemann hypothesis - Wikipedia</a></li>
-<li><a href="https://en.wikipedia.org/wiki/Lean_(proof_assistant)">Lean (proof assistant) - Wikipedia</a></li>
-
-</ul>
-</details>
-
-**Discussion**: The community discussed whether AI-generated proofs carry the same epistemic value as traditional human-led mathematics, while others drew parallels to 'vibe coding' where AI output became highly polished. There was also debate about the validity of the proof if it contained 'sorry' markers, and speculation about whether AI labs are converging on a shared foundation like mathlib.
-
-**Tags**: `#AI`, `#Mathematics`, `#Formal Verification`, `#Lean`, `#OpenAI`
-
----
-
-<a id="item-2"></a>
-## [OpenAI releases formal proofs for abc and Riemann Hypotheses](https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf) ⭐️ 9.0/10
-
-OpenAI released preprints in December 2026 claiming formal proofs of the abc conjecture and the Extended Riemann Hypothesis. These proofs are backed by Lean formal verification code and reveal connections between number theory and tensor Euclidean geometry. This event marks a potential paradigm shift in mathematics, demonstrating that AI can now tackle and resolve longstanding, deep conjectures in number theory. It significantly impacts the research landscape by validating formal verification methods and introducing AI-driven mathematical discoveries. The Lean formalization of these proofs totals approximately 100,000 lines of code, excluding the underlying mathlib dependencies. This release provides independent proofs of the Riemann Hypothesis, shortly following a separate announcement by Levent Alpöge.
+OpenAI released a paper proving the abc conjecture and the extended Riemann Hypothesis, accompanied by a formalized proof in the Lean programming language. This resolves one of the most famous unsolved problems in number theory and validates the use of formal proof assistants in frontier mathematics. The Lean proof totals approximately 100,000 lines of code, with 27,000 lines dedicated to the abc conjecture and 70,000 to transcendence results.
 
 hackernews · asdfologist · Dec 12, 18:11 · [Discussion](https://news.ycombinator.com/item?id=50867875)
 
-**Background**: The abc conjecture is a major unsolved problem in number theory stating that the product of the distinct prime factors of a plus b plus c cannot often be much smaller than c. The Extended Riemann Hypothesis generalizes the Riemann Hypothesis to a broader class of L-functions, and Lean is a proof assistant used for formal verification of mathematical proofs.
+**Background**: The abc conjecture, proposed by Oesterlé and Masser in 1985, is a fundamental conjecture in number theory that implies several other famous results. The extended Riemann Hypothesis generalizes the classical Riemann Hypothesis to all Dedekind zeta functions of algebraic number fields. Lean is a free, open-source proof assistant used to formalize mathematical theorems and verify their logical correctness.
 
 <details><summary>References</summary>
 <ul>
 <li><a href="https://en.wikipedia.org/wiki/Abc_conjecture">abc conjecture - Wikipedia</a></li>
-<li><a href="https://en.wikipedia.org/wiki/Extended_Riemann_hypothesis">Extended Riemann hypothesis - Wikipedia</a></li>
-<li><a href="https://en.wikipedia.org/wiki/Proof_assistant">Proof assistant - Wikipedia</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Lean_(proof_assistant)">Lean (proof assistant) - Wikipedia</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Riemann_hypothesis">Riemann hypothesis - Wikipedia</a></li>
 
 </ul>
 </details>
 
-**Discussion**: Commenters are excited by the rapid development of multiple independent proofs, noting that this specific OpenAI release complements earlier Claude-assisted work by Levent Alpöge. There is debate regarding why Alpöge pre-announced a solution without immediately releasing it, and users are analyzing the technical scope, such as the 27,000 lines of code specific to the abc conjecture.
+**Discussion**: The community noted the rapid timeline, as Levent Alpöge had announced independent Claude-assisted results three weeks prior. Users expressed frustration over Alpöge's pre-announcement without publication and highlighted the significant scale of the 100k LOC formalization.
 
-**Tags**: `#ai`, `#number-theory`, `#mathematical-proof`, `#openai`, `#formal-verification`
+**Tags**: `#Number Theory`, `#AI`, `#Proofs`, `#Lean`, `#Mathematics`
+
+---
+
+<a id="item-2"></a>
+## [Critical WPA2/WPA3 Auth Bypass in MediaTek mt_wifi AP Drivers](https://www.openwall.com/lists/oss-security/2026/12/12/5) ⭐️ 9.0/10
+
+Researchers disclosed multiple severe vulnerabilities in MediaTek's proprietary mt_wifi access point driver, enabling unauthenticated attackers within radio range to bypass WPA2 and WPA3 authentication, recover SAE keys, and trigger a pre-authentication denial of service that reboots the router. Because MediaTek's SoCs power the vast majority of global consumer routers, this flaw represents a critical risk to residential network infrastructure, allowing attackers to gain unauthorized network access without knowing the Wi-Fi password. The vulnerability specifically affects the proprietary mt_wifi driver rather than the open-source mt76 driver, and crucially, the authentication bypass works even when WPS is disabled in the router configuration.
+
+hackernews · throwaway887228 · Dec 12, 17:42 · [Discussion](https://news.ycombinator.com/item?id=50867581)
+
+**Background**: MediaTek (联发科) is a dominant supplier of System-on-Chips (SoCs) for consumer Wi-Fi access points and routers worldwide. The Simultaneous Authentication of Equals (SAE) protocol is a password-based key exchange mechanism introduced in WPA3 to protect against offline dictionary attacks. The mt_wifi driver is MediaTek's proprietary closed-source driver, distinct from the open-source mt76 driver used by communities like OpenWRT.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://blog.ostorlab.co/mediatek-mt-wifi-auth-bypass.html">MediaTek mt_wifi Wi-Fi Auth Bypass, No Known Fix | Ostorlab</a></li>
+<li><a href="https://forum.gl-inet.com/t/wifi-auth-bypass-and-other-vulnerabilities-in-the-mediatek-wifi-driver/73842">Wifi auth bypass and other vulnerabilities in the Mediatek ...</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Simultaneous_Authentication_of_Equals">Simultaneous Authentication of Equals - Wikipedia</a></li>
+
+</ul>
+</details>
+
+**Discussion**: Community members highlighted that this is not an isolated incident, drawing parallels to similar authentication bypass flaws previously found in Broadcom and WPS-disabled scenarios. Users expressed concern about the ubiquity of MediaTek chips in both consumer and prosumer devices, with some asking for clarification on whether professional gear like UniFi or Omada is affected, while others shared links to detailed technical write-ups and confirmed the vulnerability on specific routers like GL.iNet.
+
+**Tags**: `#security`, `#mediaTek`, `#wifi`, `#vulnerability`, `#network`
 
 ---
 
 <a id="item-3"></a>
-## [Two-thirds of planned Texas data centers don’t have customers yet as 'phantom' AI projects increase](https://www.tomshardware.com/tech-industry/data-centers/two-thirds-of-planned-texas-data-centers-dont-have-customers-yet-as-phantom-ai-projects-increase-power-requests-risk-driving-homeowners-utility-prices-much-higher) ⭐️ 8.5/10
+## [Seagate has sold out all of next year's HDD supply, keeps raising prices to test demand and still hasn't hit a price ceiling](https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage) ⭐️ 8.5/10
 
-An ERCOT audit indicates that a majority of planned large-scale data centers in Texas lack confirmed customers, raising concerns about inflated utility costs for homeowners due to speculative 'phantom' AI infrastructure projects.
+Seagate has sold out its HDD production capacity for the next four quarters while significantly raising prices and margins amid a prolonged 14-quarter supply shortage.
 
-rss · Tom's Hardware · Dec 12, 20:05
+rss · Tom's Hardware · Dec 12, 19:05
 
-**Tags**: `#AI Infrastructure`, `#Energy Policy`, `#Data Centers`, `#Economics`, `#ERCOT`
+**Tags**: `#Hardware`, `#Storage`, `#Supply Chain`, `#Economics`, `#Seagate`
 
 ---
 
 <a id="item-4"></a>
 ## [U.S. confirms it is testing orbital weapons in major policy reversal days after China's Shiyan-33 missile-intercept trial](https://www.tomshardware.com/tech-industry/space/us-confirms-its-testing-space-weapons-revelation-comes-days-after-the-pentagon-acknowledges-beijings-space-based-interceptor-demonstration) ⭐️ 8.5/10
 
-The United States has officially confirmed it is testing orbital weapons, a major policy reversal occurring shortly after acknowledging China's space-based missile-intercept trial.
+The United States has officially confirmed it is testing orbital weapons, a major policy reversal that follows closely after China's Shiyan-33 missile-intercept trial, signaling an intensifying space-based arms race.
 
 rss · Tom's Hardware · Dec 12, 11:35
 
-**Tags**: `#Space Policy`, `#Defense`, `#Geopolitics`, `#Orbital Weapons`, `#US-China Relations`
+**Tags**: `#Space Security`, `#Defense Policy`, `#Geopolitics`, `#Military Technology`, `#Arms Race`
 
 ---
 
 <a id="item-5"></a>
-## [Elon Musk's TeraFab and TSMC move to poach chip engineers from Samsung's Texas operations](https://www.tomshardware.com/tech-industry/manufacturing/elon-musks-terafab-and-tsmc-move-to-poach-chip-engineers-from-samsungs-texas-operations-usd200-000-pay-offers-and-stock-options-threaten-taylor-fabs-2027-2nm-ramp) ⭐️ 8.5/10
+## [I found re-used images in Alzheimer's papers](https://science.caseyhandmer.com/alzheimers/) ⭐️ 8.0/10
 
-TSMC and Elon Musk's TeraFab are aggressively recruiting Samsung's Texas-based chip engineers with high compensation packages, posing a potential threat to Samsung's 2027 2nm production ramp.
+An article by Casey Handmer demonstrates that automated tools can cheaply detect reused images in Alzheimer's research papers, sparking debate about why journals do not mandate such screening for all submissions.
 
-rss · Tom's Hardware · Dec 12, 11:05
+hackernews · momentmaker · Dec 12, 21:44 · [Discussion](https://news.ycombinator.com/item?id=50870018)
 
-**Tags**: `#semiconductors`, `#chip manufacturing`, `#TSMC`, `#Samsung`, `#talent war`
+**Tags**: `#scientific-integrity`, `#research-reproducibility`, `#computer-vision`, `#alzheimer's`, `#publication-ethics`
 
 ---
 
 <a id="item-6"></a>
-## [Zinc: An OCaml Bytecode CPU on FPGA](https://www.tunbury.org/2026/12/02/zinc-fpga/) ⭐️ 8.0/10
+## [The extended Riemann hypothesis](https://math.mit.edu/~drew/erh/) ⭐️ 8.0/10
 
-The post introduces ZINC, a custom FPGA implementation of the OCaml bytecode VM, which the community explores for its potential as a hardware-rooted bootstrap for compilers like GCC.
+A controversial but highly discussed article claims that AI has provided a proof for the Extended Riemann Hypothesis, sparking debate about the validity, structure, and future of automated mathematical discovery.
 
-hackernews · UncleOxidant · Dec 12, 21:13 · [Discussion](https://news.ycombinator.com/item?id=50869674)
+hackernews · pelican0 · Dec 12, 22:48 · [Discussion](https://news.ycombinator.com/item?id=50870672)
 
-**Tags**: `#OCaml`, `#FPGA`, `#Hardware Acceleration`, `#Compiler Theory`, `#Bytecode VM`
+**Tags**: `#AI`, `#Mathematics`, `#Riemann Hypothesis`, `#Large Language Models`, `#Research`
 
 ---
 
 <a id="item-7"></a>
-## [MediaTek Wi-Fi Driver Flaws Enable WPA2/WPA3 Bypass and SAE Key Recovery](https://www.openwall.com/lists/oss-security/2026/12/12/5) ⭐️ 8.0/10
+## [AI Hacking Agents Delayed by Video Game Traps in AWS Attacks](https://www.tomshardware.com/tech-industry/cyber-security/ai-hacking-agents-burn-hours-playing-tetris-pong-and-frogger-traps-during-aws-cyberattacks-giving-defenders-time-to-respond-fake-admin-keys-slow-attacks-2-5x-and-cut-success-by-21-percent) ⭐️ 7.5/10
 
-A security disclosure details multiple critical vulnerabilities in MediaTek Access Point drivers, enabling WPA2/WPA3 authentication bypass, Simultaneous Authentication of Equals (SAE) key recovery, and pre-authentication denial-of-service attacks. These flaws affect a wide range of consumer and prosumer routers utilizing MediaTek SoCs. Because MediaTek SoCs are widely embedded in global router infrastructure, these vulnerabilities expose a massive installed base of Wi-Fi networks to unauthorized access and key compromise. The flaws significantly elevate the security risk for network administrators and end users relying on affected hardware. The vulnerabilities allow an attacker to bypass authentication protocols and recover SAE keys, potentially enabling unauthenticated remote code execution similar to recent findings in Broadcom stacks. The attack does not require WPS to be enabled, highlighting that disabled security features may still leave the system vulnerable to underlying driver flaws.
+Researchers found that deploying classic video game decoys such as Tetris, Pong, and Frogger in AWS environments can delay autonomous AI hacking agents by over 45 minutes. These defensive traps reduced the success rate of the AI cyberattacks by 21%. This strategy provides a practical and measurable countermeasure against the rising threat of autonomous AI-driven cyberattacks. It allows human defenders to gain critical time to respond to rapid AI-led intrusion attempts in cloud infrastructure. The decoy tasks successfully engaged AI agents in non-critical activities, effectively slowing down their attack progression by approximately 2.5 times. This demonstrates that LLM-based agents can be susceptible to cognitive traps that burn their processing resources.
 
-hackernews · throwaway887228 · Dec 12, 17:42 · [Discussion](https://news.ycombinator.com/item?id=50867581)
+rss · Tom's Hardware · Dec 13, 11:05
 
-**Background**: MediaTek is a major supplier of system-on-chips for Wi-Fi routers, and their drivers are frequently used in OpenWRT and various consumer devices. WPA3 is the latest Wi-Fi security standard, and SAE is its core authentication mechanism that replaces the older PSK method. Similar recent vulnerabilities in Broadcom's Wi-Fi stack demonstrate that Wi-Fi authentication logic in hardware vendors' firmware remains a persistent attack surface.
+**Background**: AI-driven cyberattack agents are autonomous systems that can perform multi-step planning and execute complex hacking tasks with minimal human intervention. In cloud environments like AWS, these agents move rapidly, requiring novel defensive strategies such as agent-specific honeypots or decoy tasks to disrupt their workflows.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://subjective.work/blog/saenguine/en.html">SAEnguine: Wifi Auth Bypass (and more) on Mediatek Routers</a></li>
-<li><a href="https://community.cisco.com/t5/networking-blogs/security-vulnerabilities-disclosed-for-sae-handshake-no-update/ba-p/3836147">Security Vulnerabilities Disclosed for SAE Handshake – no ...</a></li>
+<li><a href="https://github.com/alizafarbati/agent-honeypot">GitHub - alizafarbati/ agent - honeypot : Defensive honeypot for LLM...</a></li>
+<li><a href="https://aws.amazon.com/blogs/security/inside-aws-security-agent-a-multi-agent-architecture-for-automated-penetration-testing/">Inside AWS Security Agent: A multi-agent architecture for ...</a></li>
 
 </ul>
 </details>
 
-**Discussion**: Community members expressed concern over the ubiquity of MediaTek chips in global routing hardware, noting that OpenWRT also relies heavily on their drivers. The discussion highlighted that these flaws are not isolated, referencing similar authentication bypass vulnerabilities recently found in Broadcom's eCos and Linux Wi-Fi stacks. Commentators also questioned whether the affected driver code impacts high-end prosumer systems like UniFi or Omada, or is limited to consumer-level gear.
-
-**Tags**: `#security`, `#wifi`, `#vulnerability`, `#networking`, `#mediatek`
+**Tags**: `#AI Security`, `#Cyber Defense`, `#Autonomous Agents`, `#AWS`, `#Honeypots`
 
 ---
 
 <a id="item-8"></a>
-## [Home Assistant 2026.12.2 fixes critical orjson security flaws](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/) ⭐️ 8.0/10
+## [Two-Thirds of Texas Data Centers Lack Customers, Raising Utility Cost Fears](https://www.tomshardware.com/tech-industry/data-centers/two-thirds-of-planned-texas-data-centers-dont-have-customers-yet-as-phantom-ai-projects-increase-power-requests-risk-driving-homeowners-utility-prices-much-higher) ⭐️ 7.5/10
 
-Home Assistant released version 2026.12.2 to fix critical unpatched vulnerabilities in the orjson library, a key Python dependency for JSON processing. As a highly popular open-source smart home hub running on user hardware, unpatched JSON vulnerabilities could potentially expose user data to remote attacks, making the swift update critical for the ecosystem's security. Security researchers at Trail of Bits disclosed the unpatched orjson vulnerabilities, prompting the immediate replacement of the library in Home Assistant Core 2026.12.2.
+An ERCOT audit revealed that 286 out of 429 large load applicants for Texas data centers have not yet secured an actual customer to use their facilities. This gap indicates that a majority of the planned AI infrastructure projects in the state are currently speculative, commonly referred to as 'phantom' projects. The proliferation of 'phantom' load requests risks artificially driving up residential utility rates across Texas, as grid operators must plan for and invest in capacity for power that may never be consumed. This discrepancy between planned infrastructure and actual demand poses a significant financial and reliability burden on the ERCOT grid. The audit found that only 143 of the 429 large load applicants have a confirmed customer, while the broader ERCOT grid is tracking over 438,000 MW of large load requests, nearly 89% of which are from data centers. These projects often request massive single points of connection, sometimes exceeding 1 GW, without redundant service, which complicates grid stability modeling.
 
-hackernews · coryalthoff · Dec 12, 17:04 · [Discussion](https://news.ycombinator.com/item?id=50867211)
+rss · Tom's Hardware · Dec 12, 20:05
 
-**Background**: Home Assistant is a free, open-source smart home platform that integrates devices from many brands into a single system running locally on user-owned hardware. It heavily relies on standard Python libraries for various operations, including orjson, which is used to process data formats like JSON securely and efficiently within the automation logic.
+**Background**: ERCOT (Electric Reliability Council of Texas) manages the electrical grid in most of Texas. A 'large load' application is a request to connect a facility that consumes a significant amount of power, typically over 50 MW, to the grid. 'Phantom' projects refer to data centers that have requested power capacity but have not yet signed lease agreements or secured tenants, meaning the requested electricity may never actually be used.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/">Critical security update in Home Assistant 2026.12.2</a></li>
-<li><a href="https://community.home-assistant.io/t/critical-security-update-in-home-assistant-2026-12-2/1039184">Critical security update in Home Assistant 2026.12.2</a></li>
-<li><a href="https://en.wikipedia.org/wiki/Home_Assistant">Home Assistant - Wikipedia</a></li>
+<li><a href="https://www.ercot.com/news/release/06182026-puct-approves-ercots">PUCT Approves ERCOT's Batch Zero Process for Connecting Large ...</a></li>
+<li><a href="https://crashtech.in/articles/ai-data-center-phantom-power-demand/">Two-Thirds of AI Data Center Power Demand Is Phantom ... | Crashtech</a></li>
+<li><a href="https://www.nerc.com/globalassets/who-we-are/standing-committees/rstc/lmwg/lmwg_meeting_presentations_september_17_2024.pdf">Large Loads in ERCOT – Observations and Risks to Reliability</a></li>
 
 </ul>
 </details>
 
-**Discussion**: Users appreciate Home Assistant's easy update process but raise questions about the platform's long-term relevance, suggesting that AI might eventually allow users to easily string together their own custom modules instead of relying on an all-in-one suite.
-
-**Tags**: `#security`, `#smart-home`, `#home-assistant`, `#vulnerability`, `#patch`
+**Tags**: `#AI Infrastructure`, `#Data Centers`, `#Energy`, `#ERCOT`, `#Tech Industry`
 
 ---
 
 <a id="item-9"></a>
-## [Seagate HDDs Sold Out for Next Year, Margins Jump to 60%](https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage) ⭐️ 7.5/10
+## [Safe-C Project Adds Compile-Time Memory Safety to Legacy C and C++ Codebases](https://safe-c-project.github.io/) ⭐️ 7.0/10
 
-Seagate has committed all its expected hard disk drive production capacity for the next four quarters, yet it continues to offer additional output at higher prices to test demand. The company's gross margins have surged from 20% to 60% during this 14-quarter shortage period. This sustained shortage significantly increases storage costs for enterprise data centers, cloud providers, and hardware manufacturers that rely on HDDs for bulk storage. The pricing dynamics signal a structural shift in the storage supply chain that could influence long-term technology adoption strategies. Seagate is using price hikes to gauge actual customer willingness to pay before finalizing production decisions for the next cycle. The 14-quarter timeframe indicates this is not a temporary spike but a prolonged industry-wide imbalance between supply and demand.
+The Safe-C Project is a compile-time checked library that enforces memory safety and bounds checking in C and C++. It allows developers to mix new safe code with legacy unsafe code without fully migrating to Rust. This project addresses a critical pain point in systems programming by providing a practical path to improve safety in existing C/C++ codebases. It reduces the overhead of maintaining dual toolchains when integrating Rust, offering a hybrid alternative for legacy systems. The tool enforces safety constraints at compile time, eliminating runtime overhead for bound checks. It is designed to be used alongside standard libraries, though questions remain about its interaction with unchecked operators like std::array's operator[].
 
-rss · Tom's Hardware · Dec 12, 19:05
+hackernews · rurban · Dec 13, 05:21 · [Discussion](https://news.ycombinator.com/item?id=50873078)
 
-**Background**: Hard disk drives (HDDs) are mechanical storage devices that rely on spinning magnetic platters to store data, and they are often used for large, cost-effective data archiving in enterprise environments. A 'quarter' in business typically refers to a three-month period, so a 14-quarter shortage spans over three years. Gross margin is the percentage of revenue that exceeds the direct costs of producing the product, and a jump from 20% to 60% represents an exceptional level of profitability for the hardware industry.
+**Background**: Memory safety errors, such as buffer overflows and use-after-free vulnerabilities, are among the most common causes of security flaws in C and C++ applications. While languages like Rust enforce memory safety by design, most legacy systems remain in C or C++, making full language migration difficult. Compile-time static analysis tools have existed for years but often lack the integration or performance benefits of a dedicated safety layer.
 
-<details><summary>References</summary>
-<ul>
-<li><a href="https://www.tomshardware.com/pc-components/hdds/seagate-hard-drive-controversy-persists-as-scammers-discover-methods-to-alter-reliability-metrics">Seagate hard drive controversy persists as... | Tom's Hardware</a></li>
+**Discussion**: Community opinions are mixed, with some viewing the tool as a valuable niche solution for interacting with legacy code, while others argue that writing new code in Rust is still superior despite the binding costs. Skeptics question the practicality of catching out-of-bounds errors without compiler changes and highlight the lack of a package manager compared to Rust's ecosystem.
 
-</ul>
-</details>
-
-**Tags**: `#HDD`, `#Seagate`, `#Supply Chain`, `#Storage`, `#Pricing`
+**Tags**: `#C`, `#C++`, `#MemorySafety`, `#Rust`, `#CompilerTools`
 
 ---
 
 <a id="item-10"></a>
-## [AI Detects Image Duplication in Alzheimer's Papers, Sparking Integrity Debate](https://science.caseyhandmer.com/alzheimers/) ⭐️ 7.0/10
+## [GitHub Repository Demonstrates EMFI Firmware Extraction from Bosch Smart Home Devices](https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md) ⭐️ 7.0/10
 
-A viral post by Casey Handmer revealed that AI tools detected reused images across multiple Alzheimer's disease research papers. This discovery triggered a broad discussion about scientific misconduct and the robustness of the amyloid hypothesis. It highlights the growing role of AI in safeguarding research integrity and challenges the public perception that isolated fraud invalidates decades of Alzheimer's research. The debate underscores the need to distinguish between individual misconduct and the broader scientific consensus. The detection method uses AI to compare image regions across papers, allowing for transformations like cropping, rotation, and color inversion. Experts caution that retracted papers often lose their figure files, making systematic verification difficult.
+A GitHub repository created by security researcher vegantransistor documents a method to extract firmware from Bosch Smart Home devices using Electromagnetic Fault Injection (EMFI). The project details how to bypass physical read-protection mechanisms, effectively 'glitching' the device to open a debug interface. This resource is significant because it demonstrates that traditional physical protections, such as read-out protection, can be bypassed without physical contact or specialized expensive equipment like ChipWhisperer. It highlights a persistent vulnerability in consumer IoT hardware and the importance of side-channel security during the design phase. The technique relies on EMFI to induce glitches in the chip, specifically targeting the debug interface or read protection status, a method similar to those used for bypassing RDP (Read-Out Protection) on STM32 microcontrollers. The repository also includes related work on rooting the controller and sniffing TLS traffic, indicating a broader attack surface.
 
-hackernews · momentmaker · Dec 12, 21:44 · [Discussion](https://news.ycombinator.com/item?id=50870018)
+hackernews · flotwig · Dec 13, 04:34 · [Discussion](https://news.ycombinator.com/item?id=50872883)
 
-**Background**: The amyloid hypothesis proposes that the accumulation of beta-amyloid peptides is a primary driver of Alzheimer's disease, a view supported by decades of replicated findings in medical research. Recently, AI-powered software has emerged to automatically detect image manipulation and duplication in scientific publications to enforce research standards.
+**Background**: Electromagnetic Fault Injection (EMFI) is a physical hardware attack that uses targeted electromagnetic pulses to create temporary glitches in a chip, bypassing security checks without physical contact. It differs from traditional side-channel attacks like glitching via voltage manipulation because it requires no electrical connection to the device, making it harder to detect with standard physical hardening. Tools like Faulty Cat make these attacks more accessible to hobbyists and researchers, lowering the barrier to entry for hardware security auditing.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://en.wikipedia.org/wiki/Amyloid_beta">Amyloid beta - Wikipedia</a></li>
-<li><a href="https://imagetwin.ai/">Research Image Integrity Software | Imagetwin</a></li>
-<li><a href="https://arxiv.org/pdf/2003.00878">Estimating a Null Model of Scientific Image Reuse to Support ...</a></li>
+<li><a href="https://github.com/vegantransistor/BoschSmartHome">GitHub - vegantransistor/BoschSmartHome: Bosch Smart Home ...</a></li>
+<li><a href="https://www.secwest.net/presentations-2024/glitching-in-3d-low-cost-emfi-attacks">Glitching in 3D: Low Cost EMFI Attacks — secwest.net - secure virtual...</a></li>
+<li><a href="https://www.newelectronics.co.uk/content/features/detecting-electromagnetic-and-laser-fault-injection-attacks">Anti-tamper sensors meet advanced security threats - New Electronics</a></li>
 
 </ul>
 </details>
 
-**Discussion**: Experts argued that isolated fraud does not invalidate the amyloid hypothesis, which remains a heavily replicated consensus in medicine. Commentators also speculated that AI will eventually expose all low-integrity researchers, while others felt the article's AI-assisted writing style was a drawback.
+**Discussion**: The discussion highlights the affordability of DIY EMFI setups, with users sharing experiences using high-voltage generators and coils to glitch arcade machines or microcontrollers. A key point raised is whether devices that physically sever the debug interface ('burn-through') are immune to these attacks, suggesting a debate on the efficacy of physical vs. digital protections.
 
-**Tags**: `#scientific-integrity`, `#alzheimer-disease`, `#research-methodology`, `#ai`, `#data-reuse`
+**Tags**: `#hardware-security`, `#emfi`, `#iot`, `#firmware`, `#physical-security`
 
 ---
 
 <a id="item-11"></a>
-## [Microsoft Enhances PWA Installation and Discovery on Windows and Edge](https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/) ⭐️ 7.0/10
+## [Microsoft Enhances PWA Discovery and Installation in Chromium Browsers](https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/) ⭐️ 7.0/10
 
-Microsoft has announced improvements to the installation and discovery of Progressive Web Apps (PWAs) on Windows and Microsoft Edge, making it easier for users to install web-based applications. This development blurs the line between native apps and web pages, allowing developers to offer a more native-like experience from a single web codebase.
-It also benefits users who value privacy by providing an alternative to native apps that require intrusive permissions and platform lock-in. The community has identified that the linked open-source example application uses an expiring HTML <install> element origin trial, which may limit the long-term availability of the demonstrated functionality.
-Additionally, there are unresolved cross-browser compatibility issues, as WebKit has expressed reservations about supporting this specific HTML element.
+Microsoft announced new features that simplify the installation of Progressive Web Apps (PWAs) in Chromium-based browsers, aiming to make the web a better place to discover and install apps. The update focuses on lowering the friction for users to install web applications as standalone apps. This improvement significantly benefits web developers by streamlining the adoption of PWA technologies, which can compete more effectively with native applications. It supports the broader industry trend of treating the Web as a first-class platform for app delivery. The implementation relies on the open-source project 'Yap' (yap.town), which includes features like an HTML <install> element via origin trials. However, cross-platform support remains a challenge, particularly with Apple's stance on WebKit standards regarding app store revenue.
 
 hackernews · sandromaglione · Dec 13, 00:21 · [Discussion](https://news.ycombinator.com/item?id=50871407)
 
-**Background**: Progressive Web Apps (PWAs) are web applications that offer an experience similar to native apps but run directly in the browser.
-Traditionally, installing a PWA on Windows required manual workarounds or separate desktop wrappers, but Microsoft's native support in Edge allows PWAs to be integrated directly into the Taskbar, Start menu, and Alt+Tab switching.
-
+**Background**: Progressive Web Apps are web-based applications that offer a native app-like experience while remaining accessible via the web. They require specific browser support to manifest installation prompts and function as standalone apps. WebKit standards positions are a document where Apple reviews and accepts or rejects Web Platform proposals, often influencing Safari's capabilities.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://learn.microsoft.com/en-us/microsoft-edge/progressive-web-apps/ux">Use Progressive Web Apps (PWAs) in Microsoft Edge</a></li>
-<li><a href="https://openpwa.net/reference/platforms/windows/">PWAs on Windows | OpenPWA</a></li>
+<li><a href="https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps/Guides/Making_PWAs_installable">Making PWAs installable - Progressive web apps | MDN</a></li>
 
 </ul>
 </details>
 
-**Discussion**: Developers noted that the official example application uses an expiring feature trial and that some browsers do not yet support the proposed HTML standard.
-Security-focused users questioned whether installed PWAs are properly sandboxed, while privacy advocates highlighted the advantage of web apps over native apps that demand invasive permissions.
+**Discussion**: Community members expressed concern that Apple is unlikely to implement PWA installation features due to revenue protection for the App Store, citing closed standard position issues. Some developers noted that the linked open-source example used by Microsoft in its blog did not fully implement the advertised functionality. Others highlighted the privacy benefits of web apps, particularly on operating systems where native apps may request excessive permissions.
 
-
-**Tags**: `#web-development`, `#pwa`, `#windows`, `#security`, `#privacy`
-
----
-
-<a id="item-12"></a>
-## [Intel Q970 "Nova Lake" Chipset Platform Map Leaked](https://www.techpowerup.com/355752/intel-q970-nova-lake-chipset-platform-map-leaked) ⭐️ 6.5/10
-
-A leaked platform map for the Intel Q970 chipset reveals connectivity and memory specifications for the upcoming Core Ultra Series 4 'Nova Lake-S' desktop processors.
-
-rss · TechPowerUp News · Dec 12, 15:48
-
-**Tags**: `#Intel`, `#Chipset`, `#Hardware`, `#DDR5`, `#PCIe`
-
----
-
-<a id="item-13"></a>
-## [TableTop-Beamer: Atmospheric projection mapping for tabletop board games](https://github.com/McFredward/TableTop-Beamer) ⭐️ 6.0/10
-
-TableTop-Beamer is an open-source system that uses a webcam and projector to create atmospheric, interactive overlays for tabletop board games.
-
-hackernews · coconutrandom · Dec 12, 17:02 · [Discussion](https://news.ycombinator.com/item?id=50867196)
-
-**Tags**: `#Computer Vision`, `#Augmented Reality`, `#Game Development`, `#Open Source`, `#Projection Mapping`
+**Tags**: `#PWA`, `#Web Development`, `#Chromium`, `#Browser Features`, `#Privacy`
 
 ---

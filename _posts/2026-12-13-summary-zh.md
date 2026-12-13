@@ -5,253 +5,216 @@ date: 2026-12-13
 lang: zh
 ---
 
-> 从 48 条内容中筛选出 13 条重要资讯。
+> 从 46 条内容中筛选出 11 条重要资讯。
 
 ---
 
-1. [OpenAI 扩展黎曼假设证明通过 Lean 验证](#item-1) ⭐️ 9.0/10
-2. [OpenAI 发布 abc 猜想和黎曼假设的形式化证明](#item-2) ⭐️ 9.0/10
-3. [Two-thirds of planned Texas data centers don’t have customers yet as 'phantom' AI projects increase](#item-3) ⭐️ 8.5/10
+1. [OpenAI 使用 Lean 形式化验证 ABC 猜想证明](#item-1) ⭐️ 10.0/10
+2. [联发科 mt_wifi AP 驱动中严重的 WPA2/WPA3 认证绕过漏洞](#item-2) ⭐️ 9.0/10
+3. [Seagate has sold out all of next year's HDD supply, keeps raising prices to test demand and still hasn't hit a price ceiling](#item-3) ⭐️ 8.5/10
 4. [U.S. confirms it is testing orbital weapons in major policy reversal days after China's Shiyan-33 missile-intercept trial](#item-4) ⭐️ 8.5/10
-5. [Elon Musk's TeraFab and TSMC move to poach chip engineers from Samsung's Texas operations](#item-5) ⭐️ 8.5/10
-6. [Zinc: An OCaml Bytecode CPU on FPGA](#item-6) ⭐️ 8.0/10
-7. [联发科 Wi-Fi 驱动漏洞实现 WPA2/WPA3 绕过及 SAE 密钥恢复](#item-7) ⭐️ 8.0/10
-8. [Home Assistant 2026.12.2 修复 orjson 关键安全漏洞](#item-8) ⭐️ 8.0/10
-9. [希捷 HDD 明年供货售罄，利润率飙升至 60%](#item-9) ⭐️ 7.5/10
-10. [AI 在阿尔茨海默病论文中发现图像重复，引发学术诚信讨论](#item-10) ⭐️ 7.0/10
-11. [微软增强 Windows 和 Edge 上的 PWA 安装与发现](#item-11) ⭐️ 7.0/10
-12. [Intel Q970 "Nova Lake" Chipset Platform Map Leaked](#item-12) ⭐️ 6.5/10
-13. [TableTop-Beamer: Atmospheric projection mapping for tabletop board games](#item-13) ⭐️ 6.0/10
+5. [I found re-used images in Alzheimer's papers](#item-5) ⭐️ 8.0/10
+6. [The extended Riemann hypothesis](#item-6) ⭐️ 8.0/10
+7. [AWS 网络攻击中 AI 黑客代理因视频游戏陷阱被延迟](#item-7) ⭐️ 7.5/10
+8. [德州三分之二数据中心无客户，引发电费上涨担忧](#item-8) ⭐️ 7.5/10
+9. [Safe-C 项目为传统 C 和 C++ 代码库增加编译时内存安全检查](#item-9) ⭐️ 7.0/10
+10. [GitHub 仓库展示利用电磁故障注入从博世智能家居设备提取固件的方法](#item-10) ⭐️ 7.0/10
+11. [微软增强 Chromium 浏览器中 PWA 的发现与安装体验](#item-11) ⭐️ 7.0/10
 
 ---
 
 <a id="item-1"></a>
-## [OpenAI 扩展黎曼假设证明通过 Lean 验证](https://math.mit.edu/~drew/erh/) ⭐️ 9.0/10
+## [OpenAI 使用 Lean 形式化验证 ABC 猜想证明](https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf) ⭐️ 10.0/10
 
-OpenAI 生成的扩展黎曼假设证明已成功通过基于 Lean 证明助手的形式化验证。 这标志着 AI 辅助数学领域的重大里程碑，表明大语言模型现在能够针对未解决的著名猜想生成可机器验证的证明，可能会彻底改变数学发现与验证的方式。 该证明通过了 Lean 内核这一严格的形式化验证系统检查，但有部分用户指出其中可能包含通常会使证明无效的'sorry'占位符。
-
-hackernews · pelican0 · 12月12日 22:48 · [社区讨论](https://news.ycombinator.com/item?id=50870672)
-
-**背景**: 扩展黎曼假设是解析数论中一个深刻的未解决猜想，将关于 Zeta 函数零点的经典黎曼假设推广到所有数域。Lean 是一种开源的函数式编程语言和证明助手，允许用户将数学证明写为代码，并通过其内核进行严格且自动的逻辑一致性形式化检查。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://en.wikipedia.org/wiki/Extended_Riemann_hypothesis">Extended Riemann hypothesis - Wikipedia</a></li>
-<li><a href="https://en.wikipedia.org/wiki/Lean_(proof_assistant)">Lean (proof assistant) - Wikipedia</a></li>
-
-</ul>
-</details>
-
-**社区讨论**: 社区探讨了 AI 生成的证明是否具备与传统人类主导数学同等的认知价值，部分人将其与输出变得高度精美的'氛围编程'进行了类比。此外，讨论中还涉及如果证明包含'sorry'标记则其有效性存疑的争论，以及 AI 实验室是否正在趋同于 mathlib 等共享基础库的猜测。
-
-**标签**: `#AI`, `#Mathematics`, `#Formal Verification`, `#Lean`, `#OpenAI`
-
----
-
-<a id="item-2"></a>
-## [OpenAI 发布 abc 猜想和黎曼假设的形式化证明](https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf) ⭐️ 9.0/10
-
-OpenAI 于 2026 年 12 月发布了预印本，宣称证明了 abc 猜想和广义黎曼假设。这些证明由 Lean 形式化验证代码支持，并揭示了数论与张量欧几里得几何之间的联系。 这一事件标志着数学研究的潜在范式转移，展示了人工智能如今能够解决数论中长期未解的深层猜想。它通过验证形式化验证方法并引入 AI 驱动的数学发现，对研究领域产生了重大影响。 这些证明的 Lean 形式化总代码量约为 10 万行，不包括底层的 mathlib 依赖。此次发布提供了黎曼假设的独立证明，紧随 Levent Alpöge 此前的单独宣布。
+OpenAI 发布了一篇论文，证明了 abc 猜想和广义黎曼猜想，并附带了在 Lean 编程语言中形式化的证明。 该成果解决了数论中最著名的未解难题之一，并验证了形式化证明助手在前沿数学中的应用价值。 Lean 证明的代码总量约为 100,000 行，其中 27,000 行专门用于 abc 猜想，70,000 行用于超越性结果。
 
 hackernews · asdfologist · 12月12日 18:11 · [社区讨论](https://news.ycombinator.com/item?id=50867875)
 
-**背景**: abc 猜想是数论中一个未解决的重大问题，它指出 a 加 b 加 c 的不同质因数之积很少会远小于 c。广义黎曼假设将黎曼假设推广到更广泛的 L 函数类，而 Lean 是一种用于数学证明形式化验证的定理证明辅助工具。
+**背景**: abc 猜想由 Oesterlé 和 Masser 于 1985 年提出，是数论中的一个基本猜想，其蕴含多个其他著名结论。广义黎曼猜想将经典黎曼猜想推广到代数数域的所有 Dedekind zeta 函数。Lean 是一款免费、开源的证明助手，用于形式化数学定理并验证其逻辑正确性。
 
 <details><summary>参考链接</summary>
 <ul>
 <li><a href="https://en.wikipedia.org/wiki/Abc_conjecture">abc conjecture - Wikipedia</a></li>
-<li><a href="https://en.wikipedia.org/wiki/Extended_Riemann_hypothesis">Extended Riemann hypothesis - Wikipedia</a></li>
-<li><a href="https://en.wikipedia.org/wiki/Proof_assistant">Proof assistant - Wikipedia</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Lean_(proof_assistant)">Lean (proof assistant) - Wikipedia</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Riemann_hypothesis">Riemann hypothesis - Wikipedia</a></li>
 
 </ul>
 </details>
 
-**社区讨论**: 评论者们对多个独立证明的快速进展感到兴奋，指出此次 OpenAI 发布的成果补充了 Levent Alpöge 此前借助 Claude 完成的工作。有人争论为何 Alpöge 预告了解题却未立即公布结果，同时用户正在分析技术范围，例如专门用于 abc 猜想的 2.7 万行代码。
+**社区讨论**: 社区指出了极快的时间线，因为 Levent Alpöge 在三周前已宣布独立的 Claude 辅助研究成果。用户对 Alpöge 预先宣布但未发表论文表示不满，并强调了 100k LOC 形式化验证的显著规模。
 
-**标签**: `#ai`, `#number-theory`, `#mathematical-proof`, `#openai`, `#formal-verification`
+**标签**: `#Number Theory`, `#AI`, `#Proofs`, `#Lean`, `#Mathematics`
+
+---
+
+<a id="item-2"></a>
+## [联发科 mt_wifi AP 驱动中严重的 WPA2/WPA3 认证绕过漏洞](https://www.openwall.com/lists/oss-security/2026/12/12/5) ⭐️ 9.0/10
+
+研究人员披露了联发科专有 mt_wifi 接入点驱动中的多个严重漏洞，使无线电范围内的未认证攻击者能够绕过 WPA2 和 WPA3 认证、恢复 SAE 密钥，并触发导致路由器重启的预认证拒绝服务攻击。 由于联发科的 SoC 驱动着全球绝大多数消费级路由器，该漏洞对家庭网络基础设施构成了严重风险，使攻击者能够在不知道 Wi-Fi 密码的情况下获得未经授权的访问权限。 该漏洞具体影响专有的 mt_wifi 驱动，而非开源的 mt76 驱动；关键在于，即使路由配置中已禁用 WPS，认证绕过攻击依然有效。
+
+hackernews · throwaway887228 · 12月12日 17:42 · [社区讨论](https://news.ycombinator.com/item?id=50867581)
+
+**背景**: 联发科是全球消费级 Wi-Fi 接入点和路由器系统级芯片 (SoC) 的主要供应商。SAE（对等同时认证）协议是 WPA3 中引入的基于密码的密钥交换机制，旨在防御离线字典攻击。mt_wifi 驱动是联发科专有的闭源驱动，与 OpenWRT 等社区使用的开源 mt76 驱动不同。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://blog.ostorlab.co/mediatek-mt-wifi-auth-bypass.html">MediaTek mt_wifi Wi-Fi Auth Bypass, No Known Fix | Ostorlab</a></li>
+<li><a href="https://forum.gl-inet.com/t/wifi-auth-bypass-and-other-vulnerabilities-in-the-mediatek-wifi-driver/73842">Wifi auth bypass and other vulnerabilities in the Mediatek ...</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Simultaneous_Authentication_of_Equals">Simultaneous Authentication of Equals - Wikipedia</a></li>
+
+</ul>
+</details>
+
+**社区讨论**: 社区成员指出这并非孤立事件，并类此前在博通 (Broadcom) 和 WPS 禁用场景中发现的类似认证绕过漏洞。用户对联发科芯片在消费级和准专业设备中的普及表示担忧，部分用户询问 UniFi 或 Omada 等专业设备是否受影响，另有用户分享了详细的技术分析报告并确认该漏洞在 GL.iNet 等特定路由器上存在。
+
+**标签**: `#security`, `#mediaTek`, `#wifi`, `#vulnerability`, `#network`
 
 ---
 
 <a id="item-3"></a>
-## [Two-thirds of planned Texas data centers don’t have customers yet as 'phantom' AI projects increase](https://www.tomshardware.com/tech-industry/data-centers/two-thirds-of-planned-texas-data-centers-dont-have-customers-yet-as-phantom-ai-projects-increase-power-requests-risk-driving-homeowners-utility-prices-much-higher) ⭐️ 8.5/10
+## [Seagate has sold out all of next year's HDD supply, keeps raising prices to test demand and still hasn't hit a price ceiling](https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage) ⭐️ 8.5/10
 
-An ERCOT audit indicates that a majority of planned large-scale data centers in Texas lack confirmed customers, raising concerns about inflated utility costs for homeowners due to speculative 'phantom' AI infrastructure projects.
+Seagate has sold out its HDD production capacity for the next four quarters while significantly raising prices and margins amid a prolonged 14-quarter supply shortage.
 
-rss · Tom's Hardware · 12月12日 20:05
+rss · Tom's Hardware · 12月12日 19:05
 
-**标签**: `#AI Infrastructure`, `#Energy Policy`, `#Data Centers`, `#Economics`, `#ERCOT`
+**标签**: `#Hardware`, `#Storage`, `#Supply Chain`, `#Economics`, `#Seagate`
 
 ---
 
 <a id="item-4"></a>
 ## [U.S. confirms it is testing orbital weapons in major policy reversal days after China's Shiyan-33 missile-intercept trial](https://www.tomshardware.com/tech-industry/space/us-confirms-its-testing-space-weapons-revelation-comes-days-after-the-pentagon-acknowledges-beijings-space-based-interceptor-demonstration) ⭐️ 8.5/10
 
-The United States has officially confirmed it is testing orbital weapons, a major policy reversal occurring shortly after acknowledging China's space-based missile-intercept trial.
+The United States has officially confirmed it is testing orbital weapons, a major policy reversal that follows closely after China's Shiyan-33 missile-intercept trial, signaling an intensifying space-based arms race.
 
 rss · Tom's Hardware · 12月12日 11:35
 
-**标签**: `#Space Policy`, `#Defense`, `#Geopolitics`, `#Orbital Weapons`, `#US-China Relations`
+**标签**: `#Space Security`, `#Defense Policy`, `#Geopolitics`, `#Military Technology`, `#Arms Race`
 
 ---
 
 <a id="item-5"></a>
-## [Elon Musk's TeraFab and TSMC move to poach chip engineers from Samsung's Texas operations](https://www.tomshardware.com/tech-industry/manufacturing/elon-musks-terafab-and-tsmc-move-to-poach-chip-engineers-from-samsungs-texas-operations-usd200-000-pay-offers-and-stock-options-threaten-taylor-fabs-2027-2nm-ramp) ⭐️ 8.5/10
+## [I found re-used images in Alzheimer's papers](https://science.caseyhandmer.com/alzheimers/) ⭐️ 8.0/10
 
-TSMC and Elon Musk's TeraFab are aggressively recruiting Samsung's Texas-based chip engineers with high compensation packages, posing a potential threat to Samsung's 2027 2nm production ramp.
+An article by Casey Handmer demonstrates that automated tools can cheaply detect reused images in Alzheimer's research papers, sparking debate about why journals do not mandate such screening for all submissions.
 
-rss · Tom's Hardware · 12月12日 11:05
+hackernews · momentmaker · 12月12日 21:44 · [社区讨论](https://news.ycombinator.com/item?id=50870018)
 
-**标签**: `#semiconductors`, `#chip manufacturing`, `#TSMC`, `#Samsung`, `#talent war`
+**标签**: `#scientific-integrity`, `#research-reproducibility`, `#computer-vision`, `#alzheimer's`, `#publication-ethics`
 
 ---
 
 <a id="item-6"></a>
-## [Zinc: An OCaml Bytecode CPU on FPGA](https://www.tunbury.org/2026/12/02/zinc-fpga/) ⭐️ 8.0/10
+## [The extended Riemann hypothesis](https://math.mit.edu/~drew/erh/) ⭐️ 8.0/10
 
-The post introduces ZINC, a custom FPGA implementation of the OCaml bytecode VM, which the community explores for its potential as a hardware-rooted bootstrap for compilers like GCC.
+A controversial but highly discussed article claims that AI has provided a proof for the Extended Riemann Hypothesis, sparking debate about the validity, structure, and future of automated mathematical discovery.
 
-hackernews · UncleOxidant · 12月12日 21:13 · [社区讨论](https://news.ycombinator.com/item?id=50869674)
+hackernews · pelican0 · 12月12日 22:48 · [社区讨论](https://news.ycombinator.com/item?id=50870672)
 
-**标签**: `#OCaml`, `#FPGA`, `#Hardware Acceleration`, `#Compiler Theory`, `#Bytecode VM`
+**标签**: `#AI`, `#Mathematics`, `#Riemann Hypothesis`, `#Large Language Models`, `#Research`
 
 ---
 
 <a id="item-7"></a>
-## [联发科 Wi-Fi 驱动漏洞实现 WPA2/WPA3 绕过及 SAE 密钥恢复](https://www.openwall.com/lists/oss-security/2026/12/12/5) ⭐️ 8.0/10
+## [AWS 网络攻击中 AI 黑客代理因视频游戏陷阱被延迟](https://www.tomshardware.com/tech-industry/cyber-security/ai-hacking-agents-burn-hours-playing-tetris-pong-and-frogger-traps-during-aws-cyberattacks-giving-defenders-time-to-respond-fake-admin-keys-slow-attacks-2-5x-and-cut-success-by-21-percent) ⭐️ 7.5/10
 
-安全披露详细说明了联发科接入点驱动程序中的多个严重漏洞，可实现 WPA2/WPA3 身份验证绕过、SAE 密钥恢复以及预身份验证拒绝服务攻击。这些缺陷影响了大量使用联发科 SoC 的家用和准专业级路由器。 由于联发科 SoC 广泛嵌入全球路由器基础设施，这些漏洞使庞大的 Wi-Fi 网络安装基数面临未授权访问和密钥泄露的风险。这些缺陷显著增加了依赖受影响硬件的网络管理员和最终用户的安全风险。 这些漏洞允许攻击者绕过身份验证协议并恢复 SAE 密钥，可能引发类似于近期在博通协议栈中发现的未授权远程代码执行问题。该攻击无需启用 WPS，突显出即使禁用了安全功能，系统仍可能因底层驱动缺陷而存在漏洞。
+研究人员发现，在 AWS 环境中部署经典视频游戏诱饵（如俄罗斯方块、Pong 和青蛙过河）可使自主 AI 黑客代理延迟超过 45 分钟。这些防御陷阱使 AI 网络攻击的成功率降低了 21%。 该策略为应对日益增长的自主 AI 驱动的网络攻击提供了实用且可量化的反制措施。它能让人类防御者获得关键时间，以响应云平台基础设施中快速的 AI 主导入侵尝试。 诱饵任务成功使 AI 代理参与非关键活动，有效将其攻击进程速度降低了约 2.5 倍。这表明基于大语言模型的代理容易受到消耗其处理资源的认知陷阱影响。
 
-hackernews · throwaway887228 · 12月12日 17:42 · [社区讨论](https://news.ycombinator.com/item?id=50867581)
+rss · Tom's Hardware · 12月13日 11:05
 
-**背景**: 联发科是 Wi-Fi 路由器片上系统（SoC）的主要供应商，其驱动程序常用于 OpenWRT 及各种消费级设备中。WPA3 是最新的 Wi-Fi 安全标准，SAE 是其核心身份验证机制，取代了旧的 PSK 方法。近期博通 Wi-Fi 协议栈中类似漏洞的发现表明，硬件供应商固件中的 Wi-Fi 身份验证逻辑仍然是持续的攻击面。
+**背景**: AI 驱动的网络攻击代理是能够进行多步骤规划并以极少人为干预执行复杂黑客任务的自主系统。在 AWS 等云环境中，这些代理行动迅速，需要代理专属的蜜罐或诱饵任务等新型防御策略来扰乱其工作流。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://subjective.work/blog/saenguine/en.html">SAEnguine: Wifi Auth Bypass (and more) on Mediatek Routers</a></li>
-<li><a href="https://community.cisco.com/t5/networking-blogs/security-vulnerabilities-disclosed-for-sae-handshake-no-update/ba-p/3836147">Security Vulnerabilities Disclosed for SAE Handshake – no ...</a></li>
+<li><a href="https://github.com/alizafarbati/agent-honeypot">GitHub - alizafarbati/ agent - honeypot : Defensive honeypot for LLM...</a></li>
+<li><a href="https://aws.amazon.com/blogs/security/inside-aws-security-agent-a-multi-agent-architecture-for-automated-penetration-testing/">Inside AWS Security Agent: A multi-agent architecture for ...</a></li>
 
 </ul>
 </details>
 
-**社区讨论**: 社区成员对联发科芯片在全球路由硬件中的普及程度表示担忧，指出 OpenWRT 也高度依赖其驱动程序。讨论指出这些缺陷并非孤立事件，并引用了近期在博通 eCos 和 Linux Wi-Fi 协议栈中发现的类似身份验证绕过漏洞。评论者还询问受影响的驱动代码是否涉及 UniFi 或 Omada 等高端准专业级系统，还是仅限于消费级设备。
-
-**标签**: `#security`, `#wifi`, `#vulnerability`, `#networking`, `#mediatek`
+**标签**: `#AI Security`, `#Cyber Defense`, `#Autonomous Agents`, `#AWS`, `#Honeypots`
 
 ---
 
 <a id="item-8"></a>
-## [Home Assistant 2026.12.2 修复 orjson 关键安全漏洞](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/) ⭐️ 8.0/10
+## [德州三分之二数据中心无客户，引发电费上涨担忧](https://www.tomshardware.com/tech-industry/data-centers/two-thirds-of-planned-texas-data-centers-dont-have-customers-yet-as-phantom-ai-projects-increase-power-requests-risk-driving-homeowners-utility-prices-much-higher) ⭐️ 7.5/10
 
-Home Assistant 发布 2026.12.2 版本以修复 orjson 库中未打补丁的关键漏洞，该库是用于 JSON 处理的核心 Python 依赖。 作为一个运行在用户硬件上且极受欢迎的开源智能家居中心，未打补丁的 JSON 漏洞可能导致用户数据遭受远程攻击，因此快速更新对生态系统安全至关重要。 Trail of Bits 的安全研究人员披露了 orjson 未打补丁的漏洞，促使 Home Assistant Core 2026.12.2 立即替换该库。
+ERCOT 的审计显示，在 429 个大型负荷申请者中，有 286 个德州数据中心尚未锁定实际客户来使用其设施。这一缺口表明，该州大部分已规划的 AI 基础设施项目目前仍处于投机状态，通常被称为“幽灵”项目。 “幽灵”负荷请求的泛滥可能会人为推高德州的居民公用事业费率，因为电网运营商必须为可能永远无法消耗的电力规划并投资容量。这种已规划基础设施与实际需求之间的差距，给 ERCOT 电网带来了重大的财务和可靠性负担。 审计发现，429 个大型负荷申请者中仅有 143 个拥有已确认的客户，而 ERCOT 电网整体正在追踪超过 438,000 兆瓦的大型负荷请求，其中近 89%来自数据中心。这些项目通常申请巨大的单点连接，有时超过 1 吉瓦，且缺乏冗余服务，这使电网稳定性建模变得复杂。
 
-hackernews · coryalthoff · 12月12日 17:04 · [社区讨论](https://news.ycombinator.com/item?id=50867211)
+rss · Tom's Hardware · 12月12日 20:05
 
-**背景**: Home Assistant 是一个免费、开源的智能家居平台，可将众多品牌的设备整合到运行在用户自有硬件上的本地系统中。它严重依赖标准 Python 库执行各种操作，包括用于在自动化逻辑中安全高效处理 JSON 等数据格式的 orjson。
+**背景**: ERCOT（得州电网可靠委员会）负责管理得克萨斯州大部分地区的电力网格。“大型负荷”申请是指消耗大量电力的设施（通常超过 50 兆瓦）接入电网的请求。“幽灵”项目指的是那些已申请电力容量但尚未签订租赁协议或锁定租户的数据中心，这意味着所请求的电力可能永远不会被实际使用。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/">Critical security update in Home Assistant 2026.12.2</a></li>
-<li><a href="https://community.home-assistant.io/t/critical-security-update-in-home-assistant-2026-12-2/1039184">Critical security update in Home Assistant 2026.12.2</a></li>
-<li><a href="https://en.wikipedia.org/wiki/Home_Assistant">Home Assistant - Wikipedia</a></li>
+<li><a href="https://www.ercot.com/news/release/06182026-puct-approves-ercots">PUCT Approves ERCOT's Batch Zero Process for Connecting Large ...</a></li>
+<li><a href="https://crashtech.in/articles/ai-data-center-phantom-power-demand/">Two-Thirds of AI Data Center Power Demand Is Phantom ... | Crashtech</a></li>
+<li><a href="https://www.nerc.com/globalassets/who-we-are/standing-committees/rstc/lmwg/lmwg_meeting_presentations_september_17_2024.pdf">Large Loads in ERCOT – Observations and Risks to Reliability</a></li>
 
 </ul>
 </details>
 
-**社区讨论**: 用户称赞 Home Assistant 便捷的更新流程，但对其长期重要性提出了质疑，认为随着 AI 的发展，未来用户可能会更容易自行拼接定制模块，而不必依赖这种全能套件。
-
-**标签**: `#security`, `#smart-home`, `#home-assistant`, `#vulnerability`, `#patch`
+**标签**: `#AI Infrastructure`, `#Data Centers`, `#Energy`, `#ERCOT`, `#Tech Industry`
 
 ---
 
 <a id="item-9"></a>
-## [希捷 HDD 明年供货售罄，利润率飙升至 60%](https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage) ⭐️ 7.5/10
+## [Safe-C 项目为传统 C 和 C++ 代码库增加编译时内存安全检查](https://safe-c-project.github.io/) ⭐️ 7.0/10
 
-希捷已将其未来四个季度的预计硬盘产能全部售出，但仍继续以更高价格提供额外产能以试探市场需求。在为期 14 个季度的短缺期间，该公司的毛利率已从 20%飙升至 60%。 这种持续的短缺显著增加了依赖 HDD 进行大容量存储的企业数据中心、云服务商和硬件制造商的成本。定价动态表明存储供应链正发生结构性转变，可能影响长期的技术采用策略。 希捷通过提高价格来衡量客户在最终确定下一个周期生产决策前的实际支付意愿。14 个季度的时间范围表明，这不是暂时的激增，而是供需之间长期的行业失衡。
+Safe-C 项目是一个经过编译时检查的库，用于在 C 和 C++ 中强制实施内存安全和边界检查。它允许开发者将新的安全代码与传统的非安全代码混合使用，而无需完全迁移到 Rust。 该项目通过为现有的 C/C++ 代码库提供改进安全性的实用途径，解决了系统编程中的关键痛点。它在集成 Rust 时减少了维护双工具链的开销，为传统系统提供了一种混合替代方案。 该工具在编译时强制执行安全约束，从而消除边界检查的运行时开销。它旨在与标准库配合使用，尽管其与安全库中未经检查的运算符（如 std::array 的 operator[]）的交互仍存疑。
 
-rss · Tom's Hardware · 12月12日 19:05
+hackernews · rurban · 12月13日 05:21 · [社区讨论](https://news.ycombinator.com/item?id=50873078)
 
-**背景**: 硬盘驱动器（HDD）是一种机械存储设备，依靠旋转的磁性盘片来存储数据，通常用于企业环境中大规模、高性价比的数据归档。“季度”在商业上通常指一个三个月的时期，因此为期 14 个季度的短缺跨越了三年以上。毛利率是指超过产品直接生产成本的收入百分比，从 20%跃升至 60%代表着硬件行业中异常高水平的盈利能力。
+**背景**: 内存安全错误（如缓冲区溢出和释放后重用漏洞）是 C 和 C++ 应用程序中最常见的安全缺陷原因之一。虽然 Rust 等语言在设计上强制执行内存安全，但大多数传统系统仍使用 C 或 C++，这使得完全的语言迁移变得困难。编译时静态分析工具已存在多年，但往往缺乏专用安全层所具备的集成优势或性能效益。
 
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://www.tomshardware.com/pc-components/hdds/seagate-hard-drive-controversy-persists-as-scammers-discover-methods-to-alter-reliability-metrics">Seagate hard drive controversy persists as... | Tom's Hardware</a></li>
+**社区讨论**: 社区观点褒贬不一，一些人认为该工具是与遗留代码交互的有价值利基方案，而另一些人则辩称尽管存在绑定成本，用 Rust 编写新代码仍然更优。怀疑论者质疑在没有编译器变动的情况下捕获越界错误的实用性，并指出与 Rust 生态系统相比缺乏包管理器的支持。
 
-</ul>
-</details>
-
-**标签**: `#HDD`, `#Seagate`, `#Supply Chain`, `#Storage`, `#Pricing`
+**标签**: `#C`, `#C++`, `#MemorySafety`, `#Rust`, `#CompilerTools`
 
 ---
 
 <a id="item-10"></a>
-## [AI 在阿尔茨海默病论文中发现图像重复，引发学术诚信讨论](https://science.caseyhandmer.com/alzheimers/) ⭐️ 7.0/10
+## [GitHub 仓库展示利用电磁故障注入从博世智能家居设备提取固件的方法](https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md) ⭐️ 7.0/10
 
-凯西·汉默尔发布的一篇病毒式文章揭示，AI 工具在多篇阿尔茨海默病研究论文中检测到了重复使用的图像。这一发现引发了关于学术不端行为以及淀粉样蛋白假说稳健性的广泛讨论。 它凸显了 AI 在维护科研诚信方面日益重要的作用，并挑战了公众认为个别学术不端行为会否定数十年的阿尔茨海默病研究的看法。这场辩论强调必须将个人不当行为与更广泛的科学共识区分开来。 该检测技术利用 AI 跨论文比较图像区域，允许对图像进行裁剪、旋转和颜色反转等变换。专家提醒，被撤稿的论文通常会丢失其图像文件，这给系统性验证带来了困难。
+安全研究员 vegantransistor 创建了一个 GitHub 仓库，记录了利用电磁故障注入（EMFI）从博世智能家居设备提取固件的方法。该项目详细说明了如何通过绕过物理读取保护机制，对设备进行“故障注入”以打开调试接口。 此资源的重要性在于，它证明了传统的物理保护（如读取保护）可以在不使用物理接触或昂贵设备（如 ChipWhisperer）的情况下被绕过。它突显了消费级物联网硬件中持续存在的漏洞，以及在设计阶段考虑侧信道安全的重要性。 该技术依赖于 EMFI 在芯片中诱导故障，专门针对调试接口或读取保护状态，这与绕过 STM32 微控制器上 RDP（读取保护）的方法类似。该仓库还包含有关获取控制器 root 权限和嗅探 TLS 流量的相关研究，表明其攻击面更广。
 
-hackernews · momentmaker · 12月12日 21:44 · [社区讨论](https://news.ycombinator.com/item?id=50870018)
+hackernews · flotwig · 12月13日 04:34 · [社区讨论](https://news.ycombinator.com/item?id=50872883)
 
-**背景**: 淀粉样蛋白假说认为，β-淀粉样蛋白的积聚是阿尔茨海默病的主要驱动因素，这一观点得到了数十年医学研究重复结果的有力支持。近年来，人工智能驱动的软件应运而生，用于自动检测科学出版物中的图像操纵和重复现象，以维护科研标准。
+**背景**: 电磁故障注入（EMFI）是一种物理硬件攻击，使用定向电磁脉冲在芯片中制造临时故障，从而在不进行物理接触的情况下绕过安全检查。与通过电压操纵进行的传统故障注入相比，它不需要与设备建立电气连接，因此更难通过标准的物理强化手段检测。Faulty Cat 等工具使得这类攻击对爱好者和研究员更易获取，降低了硬件安全审计的门槛。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://en.wikipedia.org/wiki/Amyloid_beta">Amyloid beta - Wikipedia</a></li>
-<li><a href="https://imagetwin.ai/">Research Image Integrity Software | Imagetwin</a></li>
-<li><a href="https://arxiv.org/pdf/2003.00878">Estimating a Null Model of Scientific Image Reuse to Support ...</a></li>
+<li><a href="https://github.com/vegantransistor/BoschSmartHome">GitHub - vegantransistor/BoschSmartHome: Bosch Smart Home ...</a></li>
+<li><a href="https://www.secwest.net/presentations-2024/glitching-in-3d-low-cost-emfi-attacks">Glitching in 3D: Low Cost EMFI Attacks — secwest.net - secure virtual...</a></li>
+<li><a href="https://www.newelectronics.co.uk/content/features/detecting-electromagnetic-and-laser-fault-injection-attacks">Anti-tamper sensors meet advanced security threats - New Electronics</a></li>
 
 </ul>
 </details>
 
-**社区讨论**: 专家指出，个别的学术不端行为并不能否定淀粉样蛋白假说，该假说在医学界依然是重复验证极高的共识。评论者还推测，AI 最终将揭露所有缺乏诚信的研究人员，而另一些人则认为该文章依赖 AI 辅助撰写的风格是一个缺点。
+**社区讨论**: 讨论强调了低成本自制 EMFI 装置的可行性，用户分享了使用高压发生器和线圈对街机或微控制器进行故障注入的经验。一个关键观点是，物理切断调试接口（“烧断”）的设备是否对此类攻击免疫，引发了关于物理保护与数字保护有效性的讨论。
 
-**标签**: `#scientific-integrity`, `#alzheimer-disease`, `#research-methodology`, `#ai`, `#data-reuse`
+**标签**: `#hardware-security`, `#emfi`, `#iot`, `#firmware`, `#physical-security`
 
 ---
 
 <a id="item-11"></a>
-## [微软增强 Windows 和 Edge 上的 PWA 安装与发现](https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/) ⭐️ 7.0/10
+## [微软增强 Chromium 浏览器中 PWA 的发现与安装体验](https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/) ⭐️ 7.0/10
 
-微软宣布在 Windows 和 Microsoft Edge 上优化了渐进式 Web 应用（PWA）的安装与发现功能，使用户更易于安装基于 Web 的应用。 此进展模糊了原生应用与网页之间的界限，允许开发者从单一 Web 代码库提供类原生的体验。
-同时，它为重视隐私的用户提供了替代方案，避免使用需要侵入性权限或存在平台锁定问题的原生应用。 社区发现，相关开源示例应用使用的是一个带有期限的 HTML <install> 元素实验性特性（origin trial），这可能限制了所展示功能的长期可用性。
-此外，目前还存在跨浏览器兼容性问题，因为 WebKit 表示对支持该特定 HTML 元素持保留态度。
+微软宣布在 Chromium 浏览器中简化渐进式 Web 应用（PWA）安装体验的新功能，旨在将 Web 打造为更佳的 App 发现与安装场所。此次更新的重点在于降低用户将 Web 应用安装为独立应用的门槛。 此改进通过简化 PWA 技术的采用过程，极大地惠及 Web 开发者，使其能更有效地与原生应用竞争。这也顺应了将 Web 视为应用交付一等平台的行业趋势。 该实现依赖于开源项目“Yap”（yap.town），其中包含通过源尝试（origin trials）实施的 HTML <install> 元素等功能。然而，跨平台支持仍面临挑战，尤其是 Apple 在 WebKit 标准上关于应用商店收入的立场。
 
 hackernews · sandromaglione · 12月13日 00:21 · [社区讨论](https://news.ycombinator.com/item?id=50871407)
 
-**背景**: 渐进式 Web 应用（PWA）是提供类似原生应用体验、但直接运行在浏览器中的 Web 应用。
-传统上，在 Windows 上安装 PWA 需要手动变通方法或独立的桌面包装器，但微软在 Edge 中的原生支持允许将 PWA 直接集成到任务栏、开始菜单和 Alt+Tab 切换中。
+**背景**: 渐进式 Web 应用（PWA）是提供类原生应用体验但同时可通过 Web 访问的 Web 应用程序。它们需要特定的浏览器支持才能触发安装提示并作为独立应用运行。WebKit 标准立场文档是 Apple 审阅并接受或拒绝 Web 平台提案的地方，通常会影响 Safari 的功能支持。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://learn.microsoft.com/en-us/microsoft-edge/progressive-web-apps/ux">Use Progressive Web Apps (PWAs) in Microsoft Edge</a></li>
-<li><a href="https://openpwa.net/reference/platforms/windows/">PWAs on Windows | OpenPWA</a></li>
+<li><a href="https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps/Guides/Making_PWAs_installable">Making PWAs installable - Progressive web apps | MDN</a></li>
 
 </ul>
 </details>
 
-**社区讨论**: 开发者指出，官方示例应用使用了带有期限的实验特性，且部分浏览器尚未支持所提议的 HTML 标准。
-注重安全性的用户质疑已安装的 PWA 是否得到了恰当的沙盒隔离，而隐私倡导者则强调了 Web 应用相对于那些索要侵入性权限的原生应用的优势。
+**社区讨论**: 社区成员表示，由于保护 App Store 收入的考量，Apple 不太可能实现 PWA 安装功能，并引用了已关闭的标准立场问题作为证据。一些开发者指出，微软在其博客中引用的开源示例并未完全实现所宣传的功能。还有人强调了 Web 应用的隐私优势，特别是在原生应用可能索取过多权限的操作系统上。
 
-**标签**: `#web-development`, `#pwa`, `#windows`, `#security`, `#privacy`
-
----
-
-<a id="item-12"></a>
-## [Intel Q970 "Nova Lake" Chipset Platform Map Leaked](https://www.techpowerup.com/355752/intel-q970-nova-lake-chipset-platform-map-leaked) ⭐️ 6.5/10
-
-A leaked platform map for the Intel Q970 chipset reveals connectivity and memory specifications for the upcoming Core Ultra Series 4 'Nova Lake-S' desktop processors.
-
-rss · TechPowerUp News · 12月12日 15:48
-
-**标签**: `#Intel`, `#Chipset`, `#Hardware`, `#DDR5`, `#PCIe`
-
----
-
-<a id="item-13"></a>
-## [TableTop-Beamer: Atmospheric projection mapping for tabletop board games](https://github.com/McFredward/TableTop-Beamer) ⭐️ 6.0/10
-
-TableTop-Beamer is an open-source system that uses a webcam and projector to create atmospheric, interactive overlays for tabletop board games.
-
-hackernews · coconutrandom · 12月12日 17:02 · [社区讨论](https://news.ycombinator.com/item?id=50867196)
-
-**标签**: `#Computer Vision`, `#Augmented Reality`, `#Game Development`, `#Open Source`, `#Projection Mapping`
+**标签**: `#PWA`, `#Web Development`, `#Chromium`, `#Browser Features`, `#Privacy`
 
 ---
