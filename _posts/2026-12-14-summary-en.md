@@ -5,150 +5,174 @@ date: 2026-12-14
 lang: en
 ---
 
-> From 42 items, 8 important content pieces were selected
+> From 61 items, 10 important content pieces were selected
 
 ---
 
-1. [Gravity Linux brings M4 Macs support with Vulkan 1.4](#item-1) ⭐️ 8.0/10
-2. [Dropbear SSH vulnerability allows timing-based ECDSA private key extraction](#item-2) ⭐️ 7.5/10
-3. [China Demonstrates 1,010-Drone Swarm Defense at Airshow 2026](#item-3) ⭐️ 7.5/10
-4. [Report: Young Viewers Rapidly Losing Interest in AI-Generated Content](#item-4) ⭐️ 7.0/10
-5. [Developer Transforms Hometown into Playable 3D Open World Using AI and Echo Dot](#item-5) ⭐️ 7.0/10
-6. [Rust Governance Debate Sparks Discussion on Decentralization](#item-6) ⭐️ 7.0/10
-7. [CEO Interview with Margot Blouin of Cadstrom](#item-7) ⭐️ 6.0/10
-8. [Ukrainian dev builds 1:1 Kyiv air defense game in under 25 days using Claude Code](#item-8) ⭐️ 5.5/10
+1. [Huawei to detail new 64-channel, 4,096-bit custom HBM at trade show](#item-1) ⭐️ 9.5/10
+2. [Deleted GitHub bug report posts suggest Baidu trained AI models on 6,144 banned Nvidia B300 GPUs](#item-2) ⭐️ 9.5/10
+3. [U.S. imposes export curbs on backside power delivery EDA tools](#item-3) ⭐️ 8.5/10
+4. [Open-source VRAMShare lets mixed Nvidia and AMD GPUs share video memory directly](#item-4) ⭐️ 8.5/10
+5. [Gravity Linux M4 Mac Port Features Vulkan 1.4 Support](#item-5) ⭐️ 8.0/10
+6. [Community Ports Native macOS to OnePlus Pad 2 Pro ARM Tablet](#item-6) ⭐️ 8.0/10
+7. [Volkswagen to Design In-house Chips to Bolster AI, SDV Platforms](#item-7) ⭐️ 8.0/10
+8. [Micron sampling auto LPDDR6](#item-8) ⭐️ 8.0/10
+9. [Co-founder of China's leading chipmaker says the country is now five or six years behind TSMC](#item-9) ⭐️ 7.5/10
+10. [Google Fi adds Verizon as a second 5G network](#item-10) ⭐️ 6.0/10
 
 ---
 
 <a id="item-1"></a>
-## [Gravity Linux brings M4 Macs support with Vulkan 1.4](https://gravitylinux.org/blog/m4-release/) ⭐️ 8.0/10
+## [Huawei to detail new 64-channel, 4,096-bit custom HBM at trade show](https://www.tomshardware.com/pc-components/dram/huawei-to-detail-new-64-channel-4-096-bit-custom-hbm-at-trade-show-5-layer-hybrid-bonded-design-doubles-hbm4-width-to-bypass-chinas-process-limits) ⭐️ 9.5/10
 
-Gravity Linux has released a version supporting Apple M4 Macs with Vulkan 1.4 graphics acceleration. The release features a fully rewritten GPU kernel driver that was optimized using LLMs, achieving over double the performance of previously shipped drivers. This release significantly improves the viability of running Linux on Apple Silicon by resolving major GPU performance bottlenecks. It demonstrates how LLMs can accelerate reverse engineering and driver development for closed-source hardware. The new driver leverages LLM-assisted understanding of the GPU to remove performance bottlenecks, specifically resulting in a faster kernel module. The release also notes that an M5 Mac launch is imminent, keeping the platform's relevance current.
+Huawei is scheduled to present a custom HBM4 design at ISSCC 2027 that features a 4,096-bit interface and 5-layer hybrid bonding to overcome regional process restrictions.
 
-hackernews · ADevWithAnIdea · Dec 13, 19:39 · [Discussion](https://news.ycombinator.com/item?id=50880229)
+rss · Tom's Hardware · Dec 13, 13:05
 
-**Background**: Apple has historically not provided official support for Linux on its proprietary hardware, leading to community efforts like Asahi Linux to create drivers and patches for open-source integration. Vulkan is a cross-platform 3D graphics and compute API, and M4 refers to Apple's latest generation of custom silicon chips used in Macs.
-
-**Discussion**: Community members praised the LLM-assisted driver development and noted that Gravity's audio path design is superior to Asahi's by processing inline rather than just monitoring. There was a consensus that these efforts rely on upstreaming patches, with hopes that all Mac Linux distributions eventually support any hardware configuration.
-
-**Tags**: `#Apple Silicon`, `#Linux`, `#Vulkan`, `#Open Hardware`, `#Driver Development`
+**Tags**: `#Semiconductors`, `#HBM4`, `#Huawei`, `#AI Hardware`, `#Memory Architecture`
 
 ---
 
 <a id="item-2"></a>
-## [Dropbear SSH vulnerability allows timing-based ECDSA private key extraction](https://nvd.nist.gov/vuln/detail/cve-2026-146431) ⭐️ 7.5/10
+## [Deleted GitHub bug report posts suggest Baidu trained AI models on 6,144 banned Nvidia B300 GPUs](https://www.tomshardware.com/tech-industry/artificial-intelligence/deleted-github-bug-report-posts-suggest-baidu-trained-ai-models-on-6-144-banned-nvidia-b300-gpus-disguised-b30z-cluster-packs-3x-the-chips-deepseek-used-for-v3) ⭐️ 9.5/10
 
-A new vulnerability, CVE-2026-146431, has been identified in Dropbear SSH that permits attackers to extract ECDSA private keys using timing side-channel attacks. This is significant because Dropbear is widely used in embedded systems and IoT devices that infrequently receive security updates, potentially exposing them to impersonation risks. Mitigations may not be effective for devices trapped in default configurations without firmware support. In OpenWrt environments, ECDSA has been disabled by default in stable releases, mitigating the risk, though recent snapshots have enabled P-384. The attack specifically targets host private key extraction, which could enable server impersonation rather than direct unauthorized user access.
+Deleted GitHub posts allegedly reveal that Baidu trained its ERNIE-5.5 model on a cluster of 6,144 banned Nvidia B300 GPUs disguised as B30Z units, representing a significant circumvention of US export restrictions.
 
-hackernews · cyphar · Dec 14, 00:31 · [Discussion](https://news.ycombinator.com/item?id=50883369)
+rss · Tom's Hardware · Dec 13, 12:05
 
-**Background**: Dropbear is a lightweight SSH server commonly deployed in resource-constrained environments like routers and IoT devices. Timing side-channel attacks exploit subtle variations in execution time to infer cryptographic secret information. A private key allows an attacker to impersonate a host and intercept or redirect connections.
-
-**Discussion**: Users note that the risk is minimized in OpenWrt since ECDSA is disabled by default, but worry that many embedded devices receiving updates will remain vulnerable. Some users suggest using VPNs like WireGuard as a layer of protection against public network exposure.
-
-**Tags**: `#security`, `#ssh`, `#embedded-systems`, `#vulnerability`, `#dropbear`
+**Tags**: `#AI Hardware`, `#Geopolitics`, `#Nvidia`, `#Export Controls`, `#Baidu`
 
 ---
 
 <a id="item-3"></a>
-## [China Demonstrates 1,010-Drone Swarm Defense at Airshow 2026](https://www.tomshardware.com/tech-industry/drones/china-showcases-1-010-drone-swarm-warfare-drill-at-airshow-china-2026-610-ai-driven-interceptors-use-nets-blasts-and-collisions-to-finish-off-400-uav-assault-with-triple-layer-defense) ⭐️ 7.5/10
+## [U.S. imposes export curbs on backside power delivery EDA tools](https://www.tomshardware.com/tech-industry/semiconductors/u-s-imposes-worldwide-export-curbs-on-backside-power-delivery-eda-tools-and-process-node-recipes-rules-hit-intels-overseas-fabs-and-tsmc-a16-customers) ⭐️ 8.5/10
 
-At Airshow China 2026, a video captured a simulation where 610 AI-driven interceptor drones successfully countered a 400-UAV assault using a triple-layer defense strategy. The demonstration showcased the use of nets, blasts, and collisions to neutralize the incoming drone swarm. This large-scale demonstration highlights a significant advancement in autonomous multi-agent systems and real-time coordination, signaling a shift in strategic defense capabilities against massed UAV threats. It reflects the intensifying US-China competition in AI and military robotics, where swarming technology is becoming a critical domain for national security. The simulation involved a total of 1,010 drones (400 attackers and 610 interceptors) operating in a coordinated swarm. The interceptors utilized AI algorithms to execute a multi-layered response, combining physical nets, explosive blasts, and collision tactics to ensure the destruction of the hostile drones.
+The U.S. government has introduced worldwide export controls specifically targeting EDA tools and process node recipes related to backside power delivery. These regulations directly impact major semiconductor manufacturers like Intel's overseas fabs and TSMC's advanced-node customers. This move significantly constrains the global semiconductor supply chain by limiting access to critical design and manufacturing technologies for advanced chips. It represents a major geopolitical shift that forces companies to reconsider their international manufacturing strategies and technology adoption timelines. The controls focus on backside power delivery, a key technology for improving power efficiency in advanced integrated circuits. The restrictions specifically target the design tools and manufacturing recipes required to implement this technology on specific process nodes.
 
-rss · Tom's Hardware · Dec 13, 14:00
+rss · Tom's Hardware · Dec 14, 11:35
 
-**Background**: Drone swarms refer to large groups of unmanned aerial vehicles that operate autonomously or semi-autonomously, coordinating their movements through communication links or onboard AI algorithms. In military contexts, these systems are increasingly used for both offensive attacks and layered air defense, challenging traditional single-target interception methods.
+**Background**: Backside power delivery relocates power lines to the back of the silicon wafer to improve chip performance and flexibility. EDA tools are software used for chip design, while process node recipes are the specific manufacturing instructions for creating chips at certain technology generations.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.cnn.com/2026/12/10/china/airshow-drones-tech-intl-hnk">China showcases swarm drones and networked warfare in ... - CNN</a></li>
-<li><a href="https://thedefensewatch.com/aerospace-aviation/china-zhuhai-air-show-2026-military-drones-stealth-fighters/">China Zhuhai Air Show 2026: Drones, Stealth Fighters and AI ...</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Backside_Power_Delivery">Backside power delivery - Wikipedia</a></li>
+<li><a href="https://educationpals.ai/articles/semiconductors-process_nodes">What are semiconductor process nodes, and why do process ...</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Drone Swarms`, `#AI`, `#Defense Technology`, `#Autonomous Systems`, `#Robotics`
+**Tags**: `#semiconductors`, `#export-control`, `#EDA`, `#geopolitics`, `#manufacturing`
 
 ---
 
 <a id="item-4"></a>
-## [Report: Young Viewers Rapidly Losing Interest in AI-Generated Content](https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/) ⭐️ 7.0/10
+## [Open-source VRAMShare lets mixed Nvidia and AMD GPUs share video memory directly](https://www.tomshardware.com/pc-components/gpus/devs-open-source-program-lets-nvidia-and-amd-gpus-share-vram-directly-in-one-pc-rtx-3080-and-radeon-rx-6800-xt-train-an-ai-model-20-percent-faster-by-skipping-system-ram-using-vramshare) ⭐️ 8.5/10
 
-A recent report indicates that young viewers are rapidly losing interest in AI-made content due to perceived low quality and an artificial aesthetic. This trend is supported by widespread community sentiment that attributes the decline to the 'slop' nature of mass-produced AI media. This shift in consumer perception is significant for the media industry, as it suggests that audiences are increasingly discriminating between human-crafted and synthetic media. The preference for high-quality, human-created content over generic AI output could impact the business models of platforms relying on automated content generation. Critics argue that the issue is not the use of AI tools per se, but rather the quality gap created by users who do not refine their AI-generated outputs. The aesthetic is often described as 'too rich in detail' or 'plasticky,' leading to cognitive overload and viewer disengagement.
+Developer Kamil Skowron released an open-source Linux tool called VRAMShare that allows Nvidia and AMD GPUs to share video memory directly on a single machine. By bypassing system RAM, it accelerates AI model training, achieving a 20% performance gain in a tested setup. This tool significantly lowers the barrier to high-performance local AI training by eliminating a known system memory bottleneck for mixed-architecture GPU configurations. It enables hobbyists and data scientists to build more efficient and cost-effective AI workstations. VRAMShare integrates as an opt-in feature in the nvidia-drm module, adding 110 to 144 lines of code to three files. It is compatible with standard NVIDIA drivers (versions 580, 595, and 615) and does not require patched driver or libcuda components.
 
-hackernews · randycupertino · Dec 14, 01:37 · [Discussion](https://news.ycombinator.com/item?id=50883914)
+rss · Tom's Hardware · Dec 14, 11:05
 
-**Background**: AI slop refers to mass-produced, low-effort AI-generated media that lacks original creative perspective. Unlike high-end generative workflows, slop content is typically created with minimal human intervention to game social media algorithms, resulting in a homogenized and often uncanny visual or textual style that audiences have begun to actively reject.
+**Background**: In standard multi-GPU systems, data transfer between different graphics cards usually routes through the system's main memory, which acts as a speed bottleneck. PCIe peer-to-peer communication allows devices to share memory directly, but mixed-architecture vendor support for this is typically limited. This tool bridges that gap specifically for AI workloads.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://fliki.ai/features/ai-video-generator">Free AI Video Generator: Veo 3.1, Kling, MiniMax H3 | Fliki</a></li>
+<li><a href="https://github.com/Cinderella-Man/vramshare/tree/main">GitHub - Cinderella-Man/vramshare: Share video memory between ...</a></li>
+<li><a href="https://www.gate.com/news/detail/vramshare-enables-nvidia-and-amd-gpus-to-share-vram-directly-in-one-pc-20-26267864">VRAMShare Enables Nvidia and AMD GPUs to Share VRAM Directly ...</a></li>
+<li><a href="https://xilinx.github.io/XRT/2018.3/html/p2p.html">PCIe Peer - to - Peer Support — Xilinx Runtime 2018.3 documentation</a></li>
 
 </ul>
 </details>
 
-**Discussion**: Community members overwhelmingly agree that the decline in interest is driven by quality rather than origin, noting that most consumers care about high quality, not the method of creation. Some users describe AI content as causing 'cognitive overload' due to its 'plasticy' aesthetic, while others point out that young children are even developing specific slang terms to mock the distinct look of AI-generated images. There is also a strong sentiment against non-fiction YouTube content that simply regurgitates AI answers with generic footage.
-
-**Tags**: `#AI Ethics`, `#Content Creation`, `#User Perception`, `#Generative AI`, `#Media Industry`
+**Tags**: `#GPUs`, `#Open-Source`, `#Linux`, `#AI-Training`, `#Hardware`
 
 ---
 
 <a id="item-5"></a>
-## [Developer Transforms Hometown into Playable 3D Open World Using AI and Echo Dot](https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/) ⭐️ 7.0/10
+## [Gravity Linux M4 Mac Port Features Vulkan 1.4 Support](https://gravitylinux.org/blog/m4-release/) ⭐️ 8.0/10
 
-A developer successfully converted their 144 km² hometown into an interactive open-world video game by leveraging an old Echo Dot and AI LLMs to process and generate 3D content. This project demonstrates a novel application of large language models for transforming real-world geographic data into playable 3D environments at a surprisingly low cost of $100/month. This project is significant because it highlights the rapidly decreasing costs of generative AI in 3D media, showing that individual developers can create large-scale interactive environments without expensive proprietary software. It serves as a practical case study for the creative coding community, bridging the gap between geographic data and game development through accessible LLM applications. The project's feasibility is tied to specific LLM capabilities; while the developer achieved results on a $100/month plan, other users report that higher-end models like Claude Opus cost up to $10 per building, making large-scale generation prohibitively expensive on premium tiers. The project also relies on voice interfaces, raising questions about self-hosting options and the limitations of current AI-generated 3D visual quality compared to traditional methods.
+Gravity Linux released a fully supported port for M4-class Macs that includes Vulkan 1.4 graphics support and external monitor connectivity over USB-C. The release also features a completely overhauled audio stack and optimization for power and performance characteristics on Apple Silicon hardware. This release provides a high-performance, open-source alternative to macOS on the latest Apple hardware, enabling AAA gaming via Vulkan 1.4 and reducing dependency on proprietary operating systems. It signals a maturing ecosystem where Linux can effectively drive modern Apple GPUs and audio subsystems. The implementation utilizes an inline DSP approach for audio processing, which the community notes is superior to Asahi Linux's out-of-band monitor design. The project openly credits AI coding tools in its commit history, reflecting a modern development workflow for hardware abstraction layers.
 
-hackernews · kotrys_bartas · Dec 13, 14:14 · [Discussion](https://news.ycombinator.com/item?id=50876644)
+hackernews · ADevWithAnIdea · Dec 13, 19:39 · [Discussion](https://news.ycombinator.com/item?id=50880229)
 
-**Background**: Open-world video games traditionally require massive teams of artists and developers to create detailed environments, a process that is both time-consuming and expensive. Neural Radiance Fields (NeRF) and recent LLM-based tools are emerging technologies that allow for the reconstruction or generation of 3D scenes from 2D data or text prompts, though they often struggle with consistency and scale. This project represents a shift toward democratizing 3D world-building by using conversational AI interfaces to streamline the pipeline from satellite imagery to interactive game assets.
+**Background**: Apple Silicon Macs use ARM-based processors that have historically lacked native support for open-source graphics APIs like Vulkan and comprehensive audio drivers in the mainline Linux kernel. Projects like Asahi Linux and Gravity Linux work to port these subsystems, often relying on reverse-engineering proprietary firmware blobs to enable full hardware functionality.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://benchlm.ai/">LLM Leaderboard & AI Model Benchmarks — Dec 2026 | BenchLM</a></li>
-<li><a href="https://www.ultralytics.com/glossary/neural-radiance-fields-nerf">Neural Radiance Fields (NeRF): 3 D From Photos | Ultralytics</a></li>
+<li><a href="https://gravitylinux.org/blog/m4-release/">Support for M4 Class Macs with Vulkan ... — Gravity Linux</a></li>
+<li><a href="https://www.phoronix.com/news/Gravity-Linux-M4-Mac-Mini-Alpha">Gravity Linux Aims To Provide A Nice Experience For... - Phoronix</a></li>
 
 </ul>
 </details>
 
-**Discussion**: Community sentiment is largely positive regarding the accessibility of the project, with users emphasizing that real neighbor enjoyment validates the work despite mixed opinions on visual quality. A key discussion point centers on cost efficiency, with comparisons showing that the author's $100/month approach is far more economical than using premium LLMs like Claude Opus, which can cost hundreds of dollars weekly for similar tasks. Several users also suggested self-hosting alternatives and debated the challenge of moderating user contributions if the project were opened up to the community.
+**Discussion**: Commenters praise Gravity's superior audio architecture over Asahi's while emphasizing the critical need for upstreaming these efforts to the mainline kernel. Many users express enthusiasm for the potential to run fully FOSS systems on Apple hardware, though some note the challenge of completely removing macOS dependencies.
 
-**Tags**: `#Generative-AI`, `#3D-Graphics`, `#Interactive-Media`, `#LLM-Applications`, `#Creative-Coding`
+**Tags**: `#Linux`, `#Apple Silicon`, `#Vulkan`, `#Open Source`, `#Hacker News`
 
 ---
 
 <a id="item-6"></a>
-## [Rust Governance Debate Sparks Discussion on Decentralization](https://jyn.dev/rust-needs-to-decentralize/) ⭐️ 7.0/10
+## [Community Ports Native macOS to OnePlus Pad 2 Pro ARM Tablet](https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md) ⭐️ 8.0/10
 
-An article titled "Rust Needs to Decentralize" argued that the Rust language must decentralize its governance to prevent stagnation. This publication triggered a heated debate in the community regarding the balance between a unified ecosystem and the need for structural change. As a major technology stack, the stability of Rust's language design process significantly impacts the broader software industry. The ongoing debate highlights critical trade-offs between the consistency of a monoculture and the innovation driven by decentralized development. The controversy is not merely about technical features, but about the structural integrity of the ecosystem. Critics emphasize that decentralization would lead to forks, effectively eroding the "monoculture" that is currently considered one of Rust's greatest strengths.
+A community-driven project on GitHub has successfully ported macOS to the OnePlus Pad 2 Pro, an ARM-based Linux tablet, demonstrating that Apple's desktop operating system can run natively on non-Apple hardware. This achievement highlights the shrinking boundaries between operating systems and hardware ecosystems, challenging the assumption that proprietary OSes are inextricably linked to their manufacturer's devices. It also underscores the emerging role of AI agents in complex technical tasks like OS bring-up, as noted by community members observing new development paradigms. Notable context indicates that the project's installation interface has shifted from traditional shell commands to agent prompts, reflecting a tangible change in how developers interact with complex system-level tasks. The practical utility of running a heavy desktop OS on a tablet interface remains a subject of debate among the community.
 
-hackernews · emschwartz · Dec 13, 15:46 · [Discussion](https://news.ycombinator.com/item?id=50877748)
+hackernews · subtlemuffins · Dec 13, 21:00 · [Discussion](https://news.ycombinator.com/item?id=50881180)
 
-**Background**: Rust is a systems programming language known for memory safety and performance. Like other major languages, it is governed by a centralized team that manages Requests for Comments (RFCs) to standardize features. Developers often rely on a single compiler and the standard package manager, Cargo, to maintain compatibility across the ecosystem.
+**Background**: Porting an operating system typically involves adapting the kernel and drivers to support different hardware architectures. While Apple restricts macOS to its own devices, the community has historically used tools like QEMU or Kakehashi to emulate or run macOS binaries on other systems. AI agents are increasingly being used to automate these complex debugging and integration processes.
 
-**Discussion**: Hacker News users presented diverse viewpoints: some argued that Rust is already 'done' and does not need to be forced to progress, while others maintained that its unified ecosystem (monoculture) is its greatest strength. Additional comments pointed out that other languages like Go or Swift might be more agile not because of decentralization, but simply due to different governance structures.
+<details><summary>References</summary>
+<ul>
+<li><a href="https://runbaremetal.com/guides/kakehashi-macos-binaries-linux-arm/">Run macOS Binaries on Linux ARM with Kakehashi</a></li>
+<li><a href="https://www.analyticsinsight.net/artificial-intelligence/ai-agents-are-the-next-os-what-developers-should-prepare-for">Will AI Agents Become the Next Operating System?</a></li>
 
-**Tags**: `#Rust`, `#Language Design`, `#Governance`, `#Community`, `#Software Engineering`
+</ul>
+</details>
+
+**Discussion**: Community reactions highlight a mix of nostalgia for hands-on technical tinkering and curiosity about the new AI-driven development workflow. Some users question the practicality of desktop OSes on tablets, while others are intrigued by the shift where installation instructions are now provided as prompts for AI agents rather than traditional shell scripts.
+
+**Tags**: `#macOS`, `#Linux`, `#Operating Systems`, `#ARM Architecture`, `#AI Engineering`
 
 ---
 
 <a id="item-7"></a>
-## [CEO Interview with Margot Blouin of Cadstrom](https://semiwiki.com/ceo-interviews/377305-ceo-interview-with-margot-blouin-of-cadstrom/) ⭐️ 6.0/10
+## [Volkswagen to Design In-house Chips to Bolster AI, SDV Platforms](https://www.eetimes.com/volkswagen-to-design-in-house-chips-to-bolster-ai-sdv-platforms/) ⭐️ 8.0/10
 
-An interview with Margot Blouin, CEO of Cadstrom, discussing her company's continuous AI validation platform for PCB design and her background in quantum computing and gaming services.
+Volkswagen plans to develop in-house 'Lambda 51°' chips for assisted driving, infotainment, and physical AI at its Transparent Factory in Dresden.
 
-rss · SemiWiki · Dec 13, 18:00
+rss · EE Times · Dec 14, 06:59
 
-**Tags**: `#Hardware`, `#AI-in-Engineering`, `#PCB-Design`, `#Startups`, `#Interview`
+**Tags**: `#Automotive Chips`, `#Software Defined Vehicles`, `#AI Hardware`, `#Semiconductor Strategy`, `#Volkswagen`
 
 ---
 
 <a id="item-8"></a>
-## [Ukrainian dev builds 1:1 Kyiv air defense game in under 25 days using Claude Code](https://www.tomshardware.com/video-games/pc-gaming/ukrainian-dev-builds-1-1-kyiv-air-defense-game-in-under-25-days-using-claude-code-dev-says-game-offers-an-illusion-of-control-to-cope-with-real-life-attacks-200-000-lines-of-code-would-have-taken-eight-years-to-write-manually) ⭐️ 5.5/10
+## [Micron sampling auto LPDDR6](https://www.electronicsweekly.com/news/business/micron-sampling-auto-lpddr6-2026-12/) ⭐️ 8.0/10
 
-A Ukrainian developer used Claude Code to build a 1:1 Kyiv air defense game in under 25 days, claiming it would have taken eight years manually.
+Micron is the first to sample automotive-grade LPDDR6 DRAM built on its 1-gamma node, aiming to provide the bandwidth and reliability needed for advanced vehicle systems.
 
-rss · Tom's Hardware · Dec 13, 14:25
+rss · Electronics Weekly · Dec 14, 06:12
 
-**Tags**: `#AI-Generated Code`, `#Game Development`, `#Claude Code`, `#Productivity`, `#Independent Development`
+**Tags**: `#LPDDR6`, `#Automotive`, `#Micron`, `#Semiconductors`, `#DRAM`
+
+---
+
+<a id="item-9"></a>
+## [Co-founder of China's leading chipmaker says the country is now five or six years behind TSMC](https://www.tomshardware.com/tech-industry/semiconductors/co-founder-of-chinas-leading-chipmaker-says-country-is-now-five-or-six-years-behind-tsmc-collapsing-from-one-year-at-its-best-smic-blames-us-restrictions-on-chipmaking-equipment) ⭐️ 7.5/10
+
+SMIC co-founder states that China's chipmaking capabilities have regressed from being one year behind TSMC to five or six years behind, attributing the decline to US restrictions on equipment.
+
+rss · Tom's Hardware · Dec 13, 13:30
+
+**Tags**: `#semiconductors`, `#geopolitics`, `#SMIC`, `#TSMC`, `#manufacturing`
+
+---
+
+<a id="item-10"></a>
+## [Google Fi adds Verizon as a second 5G network](https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/) ⭐️ 6.0/10
+
+Google Fi expands its 'Super Network' by adding Verizon as a second 5G partner to improve coverage and allow automatic network switching.
+
+hackernews · pcvetkovski · Dec 13, 18:56 · [Discussion](https://news.ycombinator.com/item?id=50879762)
+
+**Tags**: `#google-fi`, `#5g`, `#mobile-networking`, `#consumer-tech`, `#verizon`
 
 ---
