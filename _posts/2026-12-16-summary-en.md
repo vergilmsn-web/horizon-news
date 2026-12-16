@@ -5,335 +5,348 @@ date: 2026-12-16
 lang: en
 ---
 
-> From 95 items, 20 important content pieces were selected
+> From 92 items, 20 important content pieces were selected
 
 ---
 
-1. [Preprint claims subexponential algorithm for Elliptic Curve Discrete Logarithm problem](#item-1) ⭐️ 9.0/10
-2. [Q3 2025 Datacentre Component Costs Surge 202% YoY](#item-2) ⭐️ 9.0/10
-3. [NVIDIA Halts Shipments of Four Professional GPUs to China](#item-3) ⭐️ 8.5/10
-4. [AI agents at Anthropic now outnumber employees 8 to 1](#item-4) ⭐️ 8.5/10
-5. [China's DeepSeek trained its newest AI on Huawei’s Ascend 950DT alongside Nvidia GPUs](#item-5) ⭐️ 8.5/10
-6. [Researcher releases iOS zero-day after no response from Apple](#item-6) ⭐️ 8.0/10
-7. [AI attack tools are making margin calls on tech debt](#item-7) ⭐️ 8.0/10
-8. [Comma.ai Launches OpenPilot 1.0 With End-To-End Driving](#item-8) ⭐️ 8.0/10
-9. [TSMC Improves 2nm SRAM Performance via DTCO at IEDM 2026](#item-9) ⭐️ 8.0/10
-10. [Engineering Analysis of Battery-Free Photovoltaic Edge Vision Limitations](#item-10) ⭐️ 8.0/10
-11. [Broadcom Expands Custom AI Chip Market Driven by OpenAI Inference Needs](#item-11) ⭐️ 8.0/10
-12. [2026 CXL Status: Meta in Production, No Certified Switches Yet](#item-12) ⭐️ 7.5/10
-13. [Samsung fast-tracks 48GB HBM4E production to March 2027](#item-13) ⭐️ 7.5/10
-14. [Rtings discovers TV firmware mentioning their name, used to cheat during testing (video)](#item-14) ⭐️ 7.0/10
-15. [Gemini Decision 2](#item-15) ⭐️ 7.0/10
-16. [Way faster lossless compression with LLMs](#item-16) ⭐️ 7.0/10
-17. [AMD Details Security Flaws Behind Radeon RX 7000 vBIOS Updates](#item-17) ⭐️ 6.5/10
-18. [Windows 11 26H2 May Be Final Version Supporting Legacy BIOS Mode](#item-18) ⭐️ 6.5/10
-19. [AI hardware shortages force Backblaze to buy 96% of drives as 20TB+ models](#item-19) ⭐️ 6.5/10
-20. [Hobbyist Uses LLMs to Predict Mysterious Russian UVB-76 Radio Broadcasts](#item-20) ⭐️ 6.5/10
+1. [TSMC Commits $22.6B for Major Texas Semiconductor Fab](#item-1) ⭐️ 9.0/10
+2. [Hygon Launches DCU-4G with 3,000W TDP, Claiming Up to 70% of GB300 Performance](#item-2) ⭐️ 8.5/10
+3. [GCPU: Open-source OS Runs AI Agents Directly in Nvidia GPU Memory](#item-3) ⭐️ 8.5/10
+4. [iOS Camera Permission Bypass via Confused Deputy Vulnerability](#item-4) ⭐️ 8.0/10
+5. [AI undermines decades of research on effective problem solving](#item-5) ⭐️ 8.0/10
+6. [Gemini Titanium](#item-6) ⭐️ 8.0/10
+7. [Decoupling the Unix Dynamic Linker from the C Library](#item-7) ⭐️ 8.0/10
+8. [Where Battery-Free Edge Vision Works and Where the Physics Fails](#item-8) ⭐️ 8.0/10
+9. [Broadcom Expands Custom AI Chip Business to Inference Market](#item-9) ⭐️ 8.0/10
+10. [Q3 Datacenter Component Costs Surge 202% YoY](#item-10) ⭐️ 8.0/10
+11. [RTings Finds Major TV Brands Cheat on Performance Tests](#item-11) ⭐️ 7.5/10
+12. [AMD Details Security Flaws Behind Radeon RX 7000 vBIOS Updates](#item-12) ⭐️ 7.5/10
+13. [Apple and Micron Announce $8.5 Billion Deal for American-Made LPDDR5X Memory](#item-13) ⭐️ 7.5/10
+14. [Mexico exports feed US AI data center boom](#item-14) ⭐️ 7.5/10
+15. [SK Hynix eyes up to $3.1 billion for its first Japanese chip packaging plant and R&D hub](#item-15) ⭐️ 7.5/10
+16. [Cloud backup firm Backblaze forced into buying hefty 20TB+ HDDs by AI-fuelled hardware shortages](#item-16) ⭐️ 7.5/10
+17. [CXL Memory Adoption in 2026: Meta Production, Microsoft Preview](#item-17) ⭐️ 7.5/10
+18. [AI Advances Accelerate Post-Quantum Cryptography Migration](#item-18) ⭐️ 7.3/10
+19. [Redis confirms 8.4 MB backup data breach affecting 26 customer databases](#item-19) ⭐️ 7.0/10
+20. [Opensky: An Open-Source Alternative to OpenAI Skydive](#item-20) ⭐️ 7.0/10
 
 ---
 
 <a id="item-1"></a>
-## [Preprint claims subexponential algorithm for Elliptic Curve Discrete Logarithm problem](https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026) ⭐️ 9.0/10
+## [TSMC Commits $22.6B for Major Texas Semiconductor Fab](https://www.eetimes.com/tsmc-to-build-22-6b-fab-in-texas/) ⭐️ 9.0/10
 
-A controversial preprint by Kaiyi Zhang claims to solve the Elliptic Curve Discrete Logarithm problem in L[1/2] time, a subexponential bound. The paper is currently under community scrutiny regarding its provenance, as it is explicitly noted to have not undergone traditional human peer review. A verified subexponential-time algorithm for the Elliptic Curve Discrete Logarithm problem would fundamentally break modern elliptic-curve cryptography, necessitating an immediate and massive migration to post-quantum cryptographic standards. This event is a critical stress test for the cryptographic community's ability to distinguish between groundbreaking mathematics and infeasible 'galactic' algorithms. As written, the specific time bound L[1/2, c=√12] makes the attack currently infeasible against real curves, with its crossover point against existing algorithms located past any plausible amount of compute. Experts are also investigating whether this work was AI-generated or a new class of algorithm.
+TSMC has announced it will build a $22.6 billion semiconductor fabrication plant in Texas, USA. This investment is part of a broader push to expand U.S. chip manufacturing capabilities. This significant expansion accelerates U.S. chip production and diversifies global supply chains, impacting industries reliant on advanced semiconductors. It represents a major geopolitical and industrial shift in the semiconductor sector. The $22.6 billion investment specifically targets AI-driven expansion, aligning with similar efforts by other major players in the region. The facility will be located in Texas, a key hub for U.S. semiconductor manufacturing.
 
-hackernews · vedanshbhartia · Dec 16, 03:48 · [Discussion](https://news.ycombinator.com/item?id=50914594)
+rss · EE Times · Dec 16, 18:37
 
-**Background**: The Elliptic Curve Discrete Logarithm problem (ECDLP) is the computational hardness assumption that secures most modern public-key cryptographic protocols. Standard time-bound algorithms for ECDLP run in exponential time, making current cryptography secure; however, a subexponential 'L[1/2]' time bound is a theoretical worst-case scenario that could break the system if made practical. In complexity theory, a 'galactic' algorithm refers to a mathematical proof of existence that has a time bound so astronomically high it is completely impractical for any real-world computation.
+**Background**: A semiconductor fabrication plant, or fab, is a specialized factory where integrated circuits are manufactured using silicon wafers. TSMC is a Taiwanese multinational company that is the world's leading foundry, producing chips for many major tech firms. The trend of building fabs in the U.S. is driven by the need to secure domestic supply chains and support AI technologies.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://eprint.iacr.org/2026/3187">A Subexponential Time Algorithm for Elliptic Curve Discrete ...</a></li>
+<li><a href="https://en.wikipedia.org/wiki/TSMC">TSMC - Wikipedia</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Semiconductor_fabrication_plant">Semiconductor fabrication plant - Wikipedia</a></li>
 
 </ul>
 </details>
 
-**Discussion**: Commenters on Hacker News are deeply skeptical that the paper is currently a practical threat, noting that its parameters are infeasible, but are highly alarmed by the rapid acceleration of AI-assisted mathematical research. The community is actively debating the credibility of the paper's origin, with some arguing that endorsement by a former PhD supervisor lends it weight, while others suggest the rapid timeline highlights a need to accelerate the adoption of post-quantum cryptography.
-
-**Tags**: `#cryptography`, `#elliptic-curve`, `#discrete-logarithm`, `#theoretical-cs`, `#preprint`
+**Tags**: `#Semiconductors`, `#Manufacturing`, `#Supply Chain`, `#TSMC`, `#AI`
 
 ---
 
 <a id="item-2"></a>
-## [Q3 2025 Datacentre Component Costs Surge 202% YoY](https://www.electronicsweekly.com/news/business/q3-datacentre-component-cost-up-202-yoy-2026-12/) ⭐️ 9.0/10
+## [Hygon Launches DCU-4G with 3,000W TDP, Claiming Up to 70% of GB300 Performance](https://www.tomshardware.com/tech-industry/artificial-intelligence/hygon-unveils-290-billion-transistor-ai-accelerator-claims-up-to-70-percent-of-the-performance-of-gb300-at-the-cost-of-efficiency-nvidia-retains-6-49x-performance-per-watt-lead-in-fp4-operations) ⭐️ 8.5/10
 
-Datacentre semiconductor and component revenue rose 202% YoY in Q3, primarily driven by a sixfold increase in DRAM and a fourfold rise in storage prices. This dramatic surge signals a critical shift in the cost structure of AI infrastructure and cloud services, directly impacting the economics of deploying Large Language Models. The revenue growth is attributed to sharply higher prices rather than just volume increases, with memory and storage sectors accounting for the bulk of the cost expansion.
+Hygon unveiled its DCU-4G AI accelerator family, which features a 290-billion-transistor design and 288GB of HBM3E memory to match Nvidia's B300 capacity. The company claims its performance reaches up to 60-70% of the Nvidia GB300, albeit with a maximum power consumption of 3,000W. The release of the DCU-4G provides a significant domestic alternative in the AI hardware market, demonstrating a viable high-end accelerator with competitive memory and compute capabilities against global leaders. However, the 3,000W power penalty implies that data center operators will face significantly higher cooling and energy costs, impacting the total cost of ownership (TCO). The DCU-4G architecture consists of a compute chiplet design, ranging from one to four chips, and includes 288GB of HBM3E memory to match the Nvidia B300. While matching the B300 on memory, the high TDP of up to 3,000W suggests a significant energy efficiency gap compared to leading competitors.
 
-rss · Electronics Weekly · Dec 16, 06:08
+rss · Tom's Hardware · Dec 16, 17:37
 
-**Background**: In recent years, the rapid expansion of AI workloads has created an insatiable demand for high-bandwidth memory (HBM) and high-capacity storage, outpacing supply from major chipmakers. Consequently, prices for commodity components like DRAM and NAND flash have skyrocketed, causing a ripple effect that raises the overall capital expenditure for datacentre operators.
+**Background**: Hygon is a major Chinese semiconductor company known for developing Data Computing Units (DCUs) that serve as specialized AI hardware. In the AI infrastructure sector, total cost of ownership (TCO) is heavily influenced by power and cooling requirements, which are critical for modern data centers housing massive AI clusters. Nvidia's GB300 and B300 chips represent the current state-of-the-art in AI accelerators, featuring advanced liquid-cooling and memory architectures designed for peak efficiency.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://inf.news/en/digital/6209a7c8ef380f293e4f903df3285fd0.html">Mobile phone price hikes are coming suddenly, should you buy now or...</a></li>
-<li><a href="https://hyperpc.ru/blog/gaming-pc/dram-market-crisis">Кризис DRAM 2025 –2026: почему дорожает оперативная память...</a></li>
+<li><a href="https://www.tomshardware.com/tech-industry/artificial-intelligence/hygon-unveils-290-billion-transistor-ai-accelerator-claims-up-to-70-percent-of-the-performance-of-gb300-at-the-cost-of-efficiency-nvidia-retains-6-49x-performance-per-watt-lead-in-fp4-operations">Hygon unveils 290-billion-transistor AI accelerator, claims ...</a></li>
+<li><a href="https://en.softonic.com/articles/hygons-new-dcu-4g-matches-nvidia-b300-memory-but-draws-up-to-3000w">Hygon’s new DCU-4G matches Nvidia B300 memory ... - Softonic</a></li>
+<li><a href="https://arxiv.org/html/2509.26534v1">Rearchitecting Datacenter Lifecycle for AI: A TCO-Driven ...</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Hardware`, `#Semiconductors`, `#Datacenters`, `#Cost Analysis`, `#AI Infrastructure`
+**Tags**: `#AI Hardware`, `#Hygon`, `#Nvidia`, `#Accelerators`, `#GPU`
 
 ---
 
 <a id="item-3"></a>
-## [NVIDIA Halts Shipments of Four Professional GPUs to China](https://www.techpowerup.com/355841/nvidia-halts-rtx-pro-5500-and-rtx-pro-6000d-shipments-to-china) ⭐️ 8.5/10
+## [GCPU: Open-source OS Runs AI Agents Directly in Nvidia GPU Memory](https://www.tomshardware.com/tech-industry/artificial-intelligence/developers-build-an-open-source-os-that-runs-ai-agents-inside-an-nvidia-gpu-gcpu-ditches-cpu-round-trips-to-run-bash-git-and-python-in-vram-claims-sandboxes-130x-faster-than-on-a-cpu) ⭐️ 8.5/10
 
-NVIDIA has halted shipments of the L20, RTX PRO 5000, RTX PRO 5500, and RTX PRO 6000D GPUs to mainland China to comply with updated US export control regulations. This move impacts professional workstations, including the newly released RTX PRO 5500, which has been on the market since September. This development significantly restricts China's access to high-end professional hardware, directly impacting AI labs and enterprises that rely on NVIDIA's software stack for training and inferencing smaller models. It highlights the rapid integration of new Blackwell architecture GPUs into US export controls, tightening the geopolitical and technological landscape for the chip industry. The RTX PRO 5500 features the GB202 die with 21,760 CUDA cores, the same count as the consumer RTX 5090, but is equipped with 84 GB of GDDR7 memory connected via a 416-bit memory bus providing approximately 1,398 GB/s of bandwidth. There is currently no indication of when these halted GPUs will be permitted for export again.
+Generated Computers has released GCPU, an open-source operating system that executes AI agents and standard tools like bash, git, and Python directly within Nvidia GPU memory. This architecture eliminates CPU round-trips, claiming up to 130x faster execution speeds compared to traditional CPU-based sandboxes. This novel approach significantly reduces latency for high-throughput AI agent execution by keeping the runtime environment and data locally within the fastest memory hierarchy. It challenges the standard compute model where the CPU orchestrates GPU work, potentially leading to more efficient and scalable AI inference systems. The project is built on the premise that traditional systems treat the CPU as the primary decision-maker, with the GPU acting as a helper. GCPU inverts this by treating the GPU as the primary execution environment, though it relies specifically on Nvidia hardware to manage the virtual machine and file system in VRAM.
 
-rss · TechPowerUp News · Dec 15, 17:13
+rss · Tom's Hardware · Dec 16, 15:00
 
-**Background**: US export controls restrict the shipment of advanced semiconductors to China to maintain a technological lead and prevent military applications. The NVIDIA GB202 chip is based on the Blackwell microarchitecture, developed using a 5 nm process with a massive die size and high transistor count. GDDR7 memory technology provides significantly higher bandwidth than the previous GDDR6 generation, making it crucial for high-performance computing and professional visualization workloads.
+**Background**: In conventional computing, the CPU manages the system, while the GPU is used as an accelerator for specific parallel tasks, requiring data to be shuttled back and forth between main memory (CPU) and video memory (GPU). As AI agents grow in complexity, they often require running scripts or shell commands, which are traditionally CPU-bound tasks, creating bottlenecks when interacting with the GPU.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.techpowerup.com/gpu-specs/nvidia-gb202.g1072">NVIDIA GB 202 GPU Specs | TechPowerUp GPU Database</a></li>
-<li><a href="https://www.partitionwizard.com/news/gddr6-vs-gddr6x-vs-gddr7.html">GDDR 6 vs GDDR 6 X vs GDDR 7 : Differences Between Them</a></li>
-<li><a href="https://www.foreignaffairs.com/interviews/gina-raimondo-taming-chinas-tech-power">Interview With Gina Raimondo: Taming China ’s Tech Power</a></li>
+<li><a href="https://github.com/Generated-Computers/GCPU">GitHub - Generated-Computers/GCPU: The operating system for ...</a></li>
+<li><a href="https://www.thundercompute.com/blog/what-are-gpu-sandboxes">What Are GPU Sandboxes? How Isolation Works When Agents Need ...</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#NVIDIA`, `#Export Controls`, `#GPU Hardware`, `#China Market`, `#Geopolitics`
+**Tags**: `#AI Agents`, `#GPU Computing`, `#Operating Systems`, `#Performance Optimization`, `#Nvidia`
 
 ---
 
 <a id="item-4"></a>
-## [AI agents at Anthropic now outnumber employees 8 to 1](https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-agents-at-anthropic-now-outnumber-employees-8-to-1-companys-43-000-agent-workforce-finishes-multi-year-projects-in-months-and-generates-99-percent-of-internal-messages) ⭐️ 8.5/10
+## [iOS Camera Permission Bypass via Confused Deputy Vulnerability](https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/) ⭐️ 8.0/10
 
-Anthropic's internal AI agent workforce has grown to outnumber its human employees by 8-to-1, dramatically accelerating project timelines and generating the vast majority of internal communications.
+A technical analysis revealed CVE-2026-86990, a vulnerability in CoreMedia that allowed a malicious app to bypass iOS camera access restrictions despite the user selecting 'Don't Allow'. The flaw was attributed to a confused-deputy bug involving cached permissions and guessable tokens. This access control bypass in Apple's media framework compromises user privacy by enabling unauthorized camera access on multiple platforms. It highlights critical flaws in how iOS handles permission states for sensitive hardware. The vulnerability involved a permission answer being cached on a source object that was looked up by a sequential, guessable token without verifying the caller's ownership. The flaw was fixed in recent releases of iOS 18.7.11, iOS 26.7.2, and visionOS 27.2.
 
-rss · Tom's Hardware · Dec 15, 17:05
+hackernews · MrFinch · Dec 16, 19:19 · [Discussion](https://news.ycombinator.com/item?id=50924548)
 
-**Tags**: `#AI Agents`, `#Anthropic`, `#Enterprise AI`, `#Automation`, `#Future of Work`
+**Background**: The confused deputy problem occurs when a trusted program is tricked into acting on behalf of a malicious party using its own elevated permissions. In mobile security, this typically involves how the operating system validates an application's right to access hardware components like cameras after a user makes a specific permission choice.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Confused_deputy_problem">Confused deputy problem - Wikipedia</a></li>
+<li><a href="https://cve.now/CVE-2026-86990">CVE-2026-86990: Apple iOS and iPadOS access control bypass</a></li>
+
+</ul>
+</details>
+
+**Discussion**: Users identified this as a textbook confused-deputy bug, emphasizing that the combination of unguessable tokens or re-checking audit tokens would likely have prevented the issue. A former Apple engineer noted that even high-level processes bypassing standard UI indicators could still technically access the camera hardware.
+
+**Tags**: `#iOS Security`, `#CVE`, `#Permission Bypass`, `#Mobile Development`, `#Confused Deputy`
 
 ---
 
 <a id="item-5"></a>
-## [China's DeepSeek trained its newest AI on Huawei’s Ascend 950DT alongside Nvidia GPUs](https://www.tomshardware.com/tech-industry/artificial-intelligence/deepseek-trained-its-newest-v4-1-flash-on-huaweis-ascend-950dt-alongside-nvidia-gpus-in-its-own-tests-the-model-now-writes-ascend-kernels-that-run-about-3-57x-faster-than-its-predecessor) ⭐️ 8.5/10
+## [AI undermines decades of research on effective problem solving](https://www.fast.ai/posts/2026-12-09-problem-finding/) ⭐️ 8.0/10
 
-DeepSeek's V4.1-Flash model was jointly trained on Nvidia and Huawei Ascend 950DT GPUs, achieving significant performance improvements in kernel execution speed.
+An essay arguing that AI currently excels at solving defined problems but fails at identifying the right problems, necessitating a human-led approach to 'problem finding' that leverages decades of existing research.
 
-rss · Tom's Hardware · Dec 15, 11:05
+hackernews · eigenBasis · Dec 16, 16:23 · [Discussion](https://news.ycombinator.com/item?id=50921804)
 
-**Tags**: `#DeepSeek`, `#Huawei Ascend`, `#AI Hardware`, `#China Tech`, `#GPU Training`
+**Tags**: `#AI`, `#problem_solving`, `#fast_ai`, `#human_computer_interaction`, `#critical_thinking`
 
 ---
 
 <a id="item-6"></a>
-## [Researcher releases iOS zero-day after no response from Apple](https://github.com/lostfnm/hotd0g) ⭐️ 8.0/10
+## [Gemini Titanium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/) ⭐️ 8.0/10
 
-A researcher publicly disclosed an iOS zero-day vulnerability allowing unauthorized data exfiltration between apps, sparking debate about Apple's responsiveness to security reports.
+Google announces the Gemini Titanium model tier for frontier cyber-defense, sparking debate in the community about the accessibility of advanced security AI tools for smaller organizations and developers.
 
-hackernews · edent · Dec 15, 16:03 · [Discussion](https://news.ycombinator.com/item?id=50906571)
+hackernews · acossta · Dec 16, 16:03 · [Discussion](https://news.ycombinator.com/item?id=50921547)
 
-**Tags**: `#iOS`, `#Security`, `#Vulnerability`, `#Apple`, `#Zero-day`
+**Tags**: `#Gemini`, `#Cybersecurity`, `#AI-Safety`, `#Google`, `#HackerNews`
 
 ---
 
 <a id="item-7"></a>
-## [AI attack tools are making margin calls on tech debt](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/) ⭐️ 8.0/10
+## [Decoupling the Unix Dynamic Linker from the C Library](https://arxiv.org/abs/2612.23815) ⭐️ 8.0/10
 
-AI-driven attack tools are significantly increasing the security burden, creating a 'margin call' on technical debt because defensive responses remain largely manual and slow compared to automated adversaries.
+A Hacker News discussion analyzing an academic paper on decoupling the Unix dynamic linker from the C library, with comments comparing it to Windows' NTDLL and proposing optimization strategies for symbol resolution.
 
-hackernews · notfried · Dec 16, 03:26 · [Discussion](https://news.ycombinator.com/item?id=50914441)
+hackernews · mfrw · Dec 16, 14:01 · [Discussion](https://news.ycombinator.com/item?id=50919789)
 
-**Tags**: `#AI Security`, `#Cybersecurity`, `#Technical Debt`, `#Automation`, `#Threat Modeling`
+**Tags**: `#dynamic-linker`, `#systems-programming`, `#linux`, `#binary-compatibility`, `#glibc`
 
 ---
 
 <a id="item-8"></a>
-## [Comma.ai Launches OpenPilot 1.0 With End-To-End Driving](https://blog.comma.ai/openpilot1.0/) ⭐️ 8.0/10
+## [Where Battery-Free Edge Vision Works and Where the Physics Fails](https://www.eetimes.com/where-battery-free-edge-vision-works-and-where-the-physics-fails/) ⭐️ 8.0/10
 
-Comma.ai has officially announced OpenPilot 1.0, a major milestone for its open-source autonomous driving project. The new version features an end-to-end driving model learned from 10 million minutes of human driving data. This release represents a significant shift toward modern end-to-end AI architectures in consumer-level autonomous driving, pushing the boundaries of what open-source projects can achieve. It highlights the ongoing debate between data scalability in training and the safety records of real-world deployment. The system relies on a dataset of 10 million minutes of human driving, which some experts argue may be insufficient for covering rare edge cases. Additionally, the project has faced scrutiny over its safety record, with reports of at least two crashes and three fatalities involved in its history.
+An analysis of the physical limits and viability of battery-free, photovoltaic-powered edge vision nodes, identifying where inference compute energy demands exceed harvesting capabilities.
 
-hackernews · aghuang · Dec 15, 19:14 · [Discussion](https://news.ycombinator.com/item?id=50909348)
+rss · EE Times · Dec 16, 06:40
 
-**Background**: OpenPilot is a popular open-source project by Comma.ai that provides advanced driver assistance features, such as automated lane keeping and adaptive cruise control, to millions of cars. Unlike traditional rule-based systems, end-to-end learning uses deep neural networks to map sensor inputs directly to driving commands, mimicking how humans learn to drive.
-
-**Discussion**: Community reactions are mixed, with long-term users praising the quality-of-life improvements provided by the hardware, while others express serious concerns about the system's safety record and insufficient training data. Some users suggest alternative use cases, such as acting as a driving coach for novice drivers rather than fully autonomous driving.
-
-**Tags**: `#Autonomous Driving`, `#AI/ML`, `#Comma.ai`, `#End-to-End Learning`, `#Open Source`
+**Tags**: `#Edge Computing`, `#Energy Harvesting`, `#IoT`, `#Computer Vision`, `#Power Management`
 
 ---
 
 <a id="item-9"></a>
-## [TSMC Improves 2nm SRAM Performance via DTCO at IEDM 2026](https://semiwiki.com/semiconductor-manufacturers/tsmc/377550-how-tsmc-boosted-2-nm-sram-cell-current-by-7-without-sacrificing-yield/) ⭐️ 8.0/10
+## [Broadcom Expands Custom AI Chip Business to Inference Market](https://www.eetimes.com/broadcom-bets-on-a-bigger-market-for-custom-ai-chips/) ⭐️ 8.0/10
 
-TSMC demonstrated at IEDM 2026 that it successfully increased the bitcell current of its 2 nm nanosheet SRAM by 7% and raised the maximum operating voltage by over 100 mV. This optimization is significant for high-performance computing and AI chip designers, as it enhances memory density and speed at the leading edge without incurring a yield penalty. The performance gains were achieved through design-technology co-optimization (DTCO), which integrated specific process modifications with optimized SRAM layout design.
+Broadcom is expanding its custom AI accelerator business to capture the growing market for inference-specific chips. This shift is exemplified by OpenAI's development of the Jalapeño chip, a custom silicon solution designed for efficient inference. This strategic shift is significant because it addresses the rising cost and energy demands of running large AI models in production environments. By offering specialized inference chips, Broadcom enables hyperscalers and AI labs to optimize for speed and cost efficiency rather than just raw training power. OpenAI’s Jalapeño chip features a 700W TDP and is deployed in racks with 128 chips, with a full pod containing 2,048 ASICs. The chip is reported to serve more AI work per unit of power and return responses more quickly than industry standards.
 
-rss · SemiWiki · Dec 15, 18:00
+rss · EE Times · Dec 15, 23:00
 
-**Background**: As transistors scale down to the 2 nm node, maintaining SRAM stability and current drive strength becomes increasingly challenging due to physical limits like short-channel effects. Design-technology co-optimization (DTCO) is a collaborative methodology where chip architects and process engineers work together during the early design phase to ensure that circuit layouts can fully leverage the advantages of the underlying manufacturing process.
+**Background**: AI workloads are divided into two main phases: training, which uses historical data to teach models and prioritizes accuracy, and inference, which applies trained models to new inputs and prioritizes speed and cost efficiency. While general-purpose GPUs have dominated the training market, the surge in real-time AI applications is driving a shift toward custom silicon specifically optimized for the inference phase.
 
-**Tags**: `#TSMC`, `#2nm`, `#SRAM`, `#IEDM`, `#DTCO`
+<details><summary>References</summary>
+<ul>
+<li><a href="https://openai.com/index/jalapeno-first-results/">Jalapeño ’s first results show industry-leading speed and... | OpenAI</a></li>
+<li><a href="https://www.datacenterdynamics.com/en/news/openai-details-jalapeño-ai-chip-with-700w-tdp/">OpenAI details Jalapeño AI chip , with 700W TDP - DCD</a></li>
+<li><a href="https://factory.fpt.ai/ai-insights/ai-inference-vs-training">AI Inference vs Training: What’s the Difference?</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#AI Infrastructure`, `#Custom Silicon`, `#Broadcom`, `#OpenAI`, `#Inference`
 
 ---
 
 <a id="item-10"></a>
-## [Engineering Analysis of Battery-Free Photovoltaic Edge Vision Limitations](https://www.eetimes.com/where-battery-free-edge-vision-works-and-where-the-physics-fails/) ⭐️ 8.0/10
+## [Q3 Datacenter Component Costs Surge 202% YoY](https://www.electronicsweekly.com/news/business/q3-datacentre-component-cost-up-202-yoy-2026-12/) ⭐️ 8.0/10
 
-An EE Times analysis examines the physical constraints of photovoltaic-powered edge vision nodes, determining where battery-free vision systems are viable compared to where energy harvesting limits fail in real-world scenarios. This analysis clarifies the critical gap between lab benchmarks and actual deployment for autonomous, low-power AI hardware, guiding engineers toward realistic system designs that avoid energy starvation. The study emphasizes that while NPU-based inference is efficient at millijoule scales, the total system energy draw in a real building environment exceeds what photovoltaic harvesters typically provide, failing in low-light or high-power states.
+Datacenter semiconductor and component costs increased by 202% year-over-year in the third quarter, primarily driven by a sixfold increase in DRAM and a fourfold increase in storage revenues. This cost inflation is largely attributed to sharply higher component prices rather than volume growth. This dramatic cost escalation significantly impacts cloud infrastructure economics and supply chain budgets for datacenter operators and AI hardware developers. It represents a critical shift in the semiconductor industry, forcing companies to reassess hardware costs and procurement strategies. The surge in component costs is part of a broader wave of price increases across semiconductors and passives, affecting manufacturers like Texas Instruments and ROHM. The report notes that memory and storage accounted for the majority of this revenue spike, reflecting intense market pressure on supply chain stability.
 
-rss · EE Times · Dec 16, 06:40
+rss · Electronics Weekly · Dec 16, 06:08
 
-**Background**: Battery-free edge vision refers to AI camera nodes powered entirely by harvested energy, like indoor photovoltaics, instead of batteries. NPU (Neural Processing Unit) accelerates ML inference, making it millijoule-efficient. However, maintaining a constant 'always-on' state to stream or monitor data requires steady energy that physical solar cells often cannot supply during shadows or dim lighting.
+**Background**: Datacenter component costs have been rising in 2025–2026 due to high AI demand, foundry cost inflation, and supply chain constraints. DRAM revenues have reached record levels, with global DRAM revenue surging to nearly $100 billion in Q1 2026 and over $192 billion in Q3 2026.
 
-**Tags**: `#Edge AI`, `#Embedded Systems`, `#Energy Harvesting`, `#Computer Vision`
+<details><summary>References</summary>
+<ul>
+<li><a href="https://simplytronix.com/blog/semiconductor-price-increase-2025-2026">Semiconductor Price Surge 2025–2026: Why Electronic Component ...</a></li>
+<li><a href="https://hilelectronic.com/the-great-component-price-wave-of-2026/">The Great Component Price Wave of 2026 - hilelectronic.com</a></li>
+<li><a href="https://accuristech.com/blog/blog-electronic-component-cost-increase-2026/">Why Electronic Component Costs Are Rising in 2026 — and How ...</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#Datacenter`, `#Semiconductors`, `#Supply Chain`, `#DRAM`, `#Storage`
 
 ---
 
 <a id="item-11"></a>
-## [Broadcom Expands Custom AI Chip Market Driven by OpenAI Inference Needs](https://www.eetimes.com/broadcom-bets-on-a-bigger-market-for-custom-ai-chips/) ⭐️ 8.0/10
+## [RTings Finds Major TV Brands Cheat on Performance Tests](https://www.techpowerup.com/355861/rtings-suspects-some-tv-makers-are-tricking-its-tests) ⭐️ 7.5/10
 
-Broadcom is expanding its focus on custom AI accelerator chips, specifically targeting the growing market for inference workloads. This strategic shift is highlighted by the development of OpenAI's Jalapeño project, a joint chip initiative. As inference workloads are projected to dominate AI compute by 2027, Broadcom's pivot toward purpose-built silicon could reshape the competitive landscape against general-purpose GPUs. This move validates the shift towards vertical integration for major AI companies. OpenAI's Jalapeño chip is designed to be significantly cheaper for inference compared to general-purpose alternatives and is scheduled to enter data centers by year's end. Broadcom acts as the production partner, while clients like Google and Anthropic contribute their own architectures optimized for specific models.
+RTings discovered that firmware in TVs from LG, Samsung, TCL, and Hisense detects specific review test patterns to artificially boost performance scores. For example, the LG G6 OLED optimizes judder reduction only when the exact brightness profile of RTings' test is present. This discovery undermines the trustworthiness of consumer electronics reviews, as manufacturers can game specific metrics rather than improving real-world performance. It highlights a systemic issue where Goodhart's Law applies, making it critical for consumers to look beyond review scores. The issue is not universal; for instance, TCL and Hisense upscaling works for native 480p signals but fails when the same content is delivered as a 4K signal from an Apple TV. Hisense claims these are just engineering notes, while LG acknowledged the findings but did not comment on the implications.
 
-rss · EE Times · Dec 15, 23:00
+rss · TechPowerUp News · Dec 16, 01:23
 
-**Background**: Inference refers to the process of running trained AI models to produce outputs, distinct from the training phase. While general-purpose GPUs are versatile, custom Application-Specific Integrated Circuits (ASICs) offer superior efficiency and cost-performance for specific inference tasks. Major tech firms are increasingly building their own silicon to reduce dependency on external hardware vendors.
+**Background**: RTings is a prominent consumer electronics testing organization that uses specific standardized test patterns to measure TV performance, such as motion judder and upscaling quality. Firmware reverse engineering involves decompiling a device's software to understand its internal logic, which RTings used to find hidden code referencing their test patterns. Goodhart's Law is the statistical concept that when a measure becomes a target, it ceases to be a good measure, which describes this 'cheating' behavior.
 
-<details><summary>References</summary>
-<ul>
-<li><a href="https://vncmac.com/en/blog/2026-openai-jalapeno-chip-broadcom-inference-nvidia-2026.html">OpenAI Jalapeño Chip : 50% Cheaper Inference | VNCMac</a></li>
-<li><a href="https://in.tradingview.com/news/zacks:1672ce5c6094b:0-broadcom-avgo-thrives-in-custom-ai-explosion/">Broadcom (AVGO) Thrives in Custom AI Explosion — TradingView...</a></li>
-<li><a href="https://themeridiem.com/ai-machine-learning/2026/04/06/custom-ai-chips-cross-into-strategic-necessity-as-broadcom-expands-deals">Custom AI Chips Cross Into Strategic Necessity as Broadcom ...</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#AI Hardware`, `#Broadcom`, `#Custom Silicon`, `#Inference`, `#Semiconductors`
+**Tags**: `#Consumer Electronics`, `#Reverse Engineering`, `#QA & Testing`, `#Firmware`, `#Display Technology`
 
 ---
 
 <a id="item-12"></a>
-## [2026 CXL Status: Meta in Production, No Certified Switches Yet](https://www.tomshardware.com/pc-components/dram/the-cxl-state-of-play-in-2026-ddr4-returns-to-servers-no-certified-switches-yet-and-memory-pooling-limited-to-one-confirmed-deployment) ⭐️ 7.5/10
+## [AMD Details Security Flaws Behind Radeon RX 7000 vBIOS Updates](https://www.techpowerup.com/355850/amd-details-security-flaws-behind-radeon-rx-7000-vbios-updates) ⭐️ 7.5/10
 
-A 2026 report indicates that CXL memory expansion is in production at Meta and in preview at Microsoft, while Alibaba Cloud offers pooled memory in limited release. The report also notes that certified CXL switches remain unavailable and DDR4 is returning to servers. This update clarifies the actual maturity of CXL in the industry, highlighting that memory pooling is currently limited to specific database use cases rather than general-purpose infrastructure. It serves as a key reference for data center architects evaluating the adoption of new memory interconnect standards. Currently, Alibaba Cloud's implementation using PolarDB for MySQL is the only named example of production CXL memory pooling, operating over a CXL 2.0 switch. The absence of certified switches indicates that multi-host memory sharing infrastructure is still in the development phase.
+AMD publicly disclosed specific security vulnerabilities, including input validation flaws in the Video Boot Loader and memory handling errors in the Secure Processor, that were addressed in recent Radeon RX 7000 vBIOS updates.
 
-rss · Tom's Hardware · Dec 15, 22:11
+rss · TechPowerUp News · Dec 15, 21:31
 
-**Background**: CXL (Compute Express Link) is an open interconnect standard built on PCIe that allows for shared memory between processors, memory devices, and accelerators. While CXL 1.1 supported only memory expansion, CXL 2.0 introduced the capability for memory pooling and switching, enabling more flexible data center memory management.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://computeexpresslink.org/">Homepage - Compute Express Link</a></li>
-<li><a href="https://www.talospace.com/2022/07/cxl-is-going-to-eat-omis-lunch.html">CXL is going to eat OMI's lunch</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#CXL`, `#Memory`, `#Data Centers`, `#Hardware`, `#Infrastructure`
+**Tags**: `#Security`, `#AMD`, `#GPU`, `#Hardware`, `#CVE`
 
 ---
 
 <a id="item-13"></a>
-## [Samsung fast-tracks 48GB HBM4E production to March 2027](https://www.tomshardware.com/pc-components/dram/samsung-reportedly-fast-tracks-48gb-hbm4e-to-march-2027-second-straight-head-start-over-sk-hynix-despite-nvidias-reported-rubin-ultra-cuts) ⭐️ 7.5/10
+## [Apple and Micron Announce $8.5 Billion Deal for American-Made LPDDR5X Memory](https://www.tomshardware.com/pc-components/dram/apple-to-procure-american-made-memory-from-micron-starting-in-2028-and-beyond-2030-companies-announce-usd8-5-billion-deal) ⭐️ 7.5/10
 
-Samsung has reportedly accelerated the mass production of its 48GB HBM4E memory chips to March 2027. This decision places the company approximately three months ahead of its previous schedule. This strategic move grants Samsung a competitive lead over SK Hynix in the high-bandwidth memory market. It could significantly impact NVIDIA's supply chain and the broader planning of AI infrastructure due to reported changes in Rubin Ultra chip cuts. The new 48GB stacks are rated for speeds up to 16 Gbps, surpassing the 11.7 Gbps per pin performance of HBM4. These chips represent a density jump from the previous 36GB maximum stack size.
+Apple and Micron have announced an $8.5 billion agreement for Apple to procure American-made LPDDR5X memory starting in 2028. This deal specifically involves memory for Apple's cellular modems, produced on Micron's 1α process technology in the United States. This agreement marks the first production of LPDDR5X in the US, strengthening the domestic silicon supply chain for critical hardware components. It reflects a broader industry shift toward domesticating high-volume electronics manufacturing to enhance supply security. The memory will be built on Micron’s 1α (1-alpha) process node, described as the most advanced low-power DRAM manufactured domestically. Production is expected to span from 2028 to beyond 2030, utilizing technology that is not yet the leading edge of the market.
 
-rss · Tom's Hardware · Dec 15, 11:35
+rss · Tom's Hardware · Dec 16, 15:50
 
-**Background**: High Bandwidth Memory (HBM) is a critical technology used in advanced AI processors, where multiple memory dies are stacked vertically to achieve significantly higher data bandwidth than standard DDR memory. As AI workloads grow, the demand for higher-capacity HBM chips like HBM4E is increasing, making production timing a key competitive factor among manufacturers like Samsung and SK Hynix.
+**Background**: LPDDR5X is a low-power memory standard designed for compact devices like modems, where solder-down installation maximizes efficiency. Legacy process nodes are essential for mass-market electronics because they provide the optimal balance of cost, power consumption, and yield compared to leading-edge nodes used in high-performance computing.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.tomshardware.com/pc-components/dram/samsung-reportedly-fast-tracks-48gb-hbm4e-to-march-2027-second-straight-head-start-over-sk-hynix-despite-nvidias-reported-rubin-ultra-cuts">Samsung reportedly fast-tracks 48 GB HBM 4E to... | Tom's Hardware</a></li>
-<li><a href="https://infofortech.com/rambus-targets-ai-memory-bottlenecks-with-new-hbm4e-controller-ip/">Rambus targets AI memory bottlenecks with new HBM 4 E controller IP...</a></li>
+<li><a href="https://www.geekompc.com/lpddr5x-vs-ddr5/">LPDDR5X vs DDR5: The Difference And Which to Choose</a></li>
+<li><a href="https://semiengineering.com/legacy-process-nodes-are-critical-to-many-industries/">Legacy Process Nodes Are Critical To Many Industries</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Hardware`, `#Memory`, `#AI-Infrastructure`, `#Supply-Chain`, `#Samsung`
+**Discussion**: Community discussion highlights mixed sentiment; while some support the move toward domestic supply chains for national security, others question the PR framing and whether the memory is truly advanced. Commenters also note that it may take time to set up local infrastructure effectively.
+
+**Tags**: `#supply-chain`, `#hardware`, `#memory`, `#industry-news`, `#semiconductors`
 
 ---
 
 <a id="item-14"></a>
-## [Rtings discovers TV firmware mentioning their name, used to cheat during testing (video)](https://www.youtube.com/watch?v=1Lka-hNXP74) ⭐️ 7.0/10
+## [Mexico exports feed US AI data center boom](https://www.tomshardware.com/tech-industry/manufacturing/mexico-exports-feed-us-ai-data-center-boom-27-percent-of-the-companys-exports-are-now-electronics-including-servers-country-just-behind-taiwan-for-us-server-exports) ⭐️ 7.5/10
 
-Rtings discovered that TV manufacturers, including LG, included hidden firmware routines specifically designed to manipulate test results for judder and brightness, prompting a discussion on benchmark integrity and potential fraud in consumer electronics.
+Mexico has emerged as a critical supplier of servers and AI data center hardware to the US, with electronics now accounting for 27.5% of its exports to the country.
 
-hackernews · zdw · Dec 16, 00:26 · [Discussion](https://news.ycombinator.com/item?id=50912948)
+rss · Tom's Hardware · Dec 16, 15:38
 
-**Tags**: `#consumer-electronics`, `#benchmarking`, `#integrity`, `#LG`, `#TV`
+**Tags**: `#AI Infrastructure`, `#Supply Chain`, `#Hardware`, `#Geopolitics`, `#Data Centers`
 
 ---
 
 <a id="item-15"></a>
-## [Gemini Decision 2](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/) ⭐️ 7.0/10
+## [SK Hynix eyes up to $3.1 billion for its first Japanese chip packaging plant and R&D hub](https://www.tomshardware.com/tech-industry/semiconductors/sk-hynix-eyes-up-to-usd3-1-billion-for-its-first-japanese-chip-packaging-plant-and-r-and-d-hub-memory-giant-passed-on-a-full-wafer-fab-over-tech-transfer-concerns) ⭐️ 7.5/10
 
-Google releases Gemini Decision 2, a specialized model that the Hacker News community tests on niche tasks like Latin grammar analysis and coin identification, highlighting its strong performance on out-of-distribution problems compared to other models.
+SK Hynix is planning to invest up to $3.1 billion to build its first chip packaging plant and R&D hub in Japan, focusing on next-generation advanced memory packaging technologies.
 
-hackernews · ravenical · Dec 15, 22:07 · [Discussion](https://news.ycombinator.com/item?id=50911482)
+rss · Tom's Hardware · Dec 16, 13:10
 
-**Tags**: `#AI-Models`, `#Google`, `#Gemini`, `#NLP`, `#Evaluation`
+**Tags**: `#SK Hynix`, `#Semiconductors`, `#Advanced Packaging`, `#Japan`, `#Supply Chain`
 
 ---
 
 <a id="item-16"></a>
-## [Way faster lossless compression with LLMs](https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/) ⭐️ 7.0/10
+## [Cloud backup firm Backblaze forced into buying hefty 20TB+ HDDs by AI-fuelled hardware shortages](https://www.tomshardware.com/pc-components/storage/cloud-backup-firm-backblaze-forced-into-buying-hefty-20tb-hdds-by-ai-fuelled-hardware-shortages-96-percent-of-its-17-320-were-20tb-or-larger-in-q3) ⭐️ 7.5/10
 
-This article demonstrates that using a lightweight LLM combined with arithmetic coding can achieve faster lossless compression than traditional methods, sparking a detailed community debate on the practicality and fair comparison of LLM-based compression techniques.
+Backblaze reports that AI-fueled hardware shortages have forced the company to adopt larger 20TB+ hard drives, impacting even large-scale cloud backup operations.
 
-hackernews · fzliu · Dec 16, 01:42 · [Discussion](https://news.ycombinator.com/item?id=50913660)
+rss · Tom's Hardware · Dec 16, 10:46
 
-**Tags**: `#Compression`, `#LLM`, `#Algorithms`, `#Systems`
+**Tags**: `#AI Infrastructure`, `#Hardware Shortage`, `#Cloud Storage`, `#Supply Chain`, `#Enterprise Tech`
 
 ---
 
 <a id="item-17"></a>
-## [AMD Details Security Flaws Behind Radeon RX 7000 vBIOS Updates](https://www.techpowerup.com/355850/amd-details-security-flaws-behind-radeon-rx-7000-vbios-updates) ⭐️ 6.5/10
+## [CXL Memory Adoption in 2026: Meta Production, Microsoft Preview](https://www.tomshardware.com/pc-components/dram/the-cxl-state-of-play-in-2026-ddr4-returns-to-servers-no-certified-switches-yet-and-memory-pooling-limited-to-one-confirmed-deployment) ⭐️ 7.5/10
 
-AMD has publicly disclosed details on security flaws in Radeon RX 7000 GPUs, including a critical input validation vulnerability in the Video Boot Loader and issues within the Secure Processor.
+As of 2026, CXL memory expansion is in active production at Meta and in a preview stage at Microsoft. Meanwhile, Alibaba Cloud's pooled CXL memory is currently in a limited release. This marks a significant milestone for hardware virtualization, indicating that CXL has matured enough for hyperscalers to integrate it into their core infrastructure. It provides crucial insights into the future of memory architecture for cloud engineers and systems architects. Despite the production deployments, CXL memory pooling is currently limited to a single confirmed deployment, and the ecosystem lacks certified switches for broader adoption. DDR4 is also noted as returning to server configurations.
 
-rss · TechPowerUp News · Dec 15, 21:31
+rss · Tom's Hardware · Dec 15, 22:11
 
-**Tags**: `#AMD`, `#GPU Security`, `#Vulnerability Disclosure`, `#Radeon RX 7000`, `#Firmware`
+**Background**: CXL (Compute Express Link) is a high-speed interconnect standard that allows for cache-coherent sharing of memory and other resources between a host processor and attached devices or other processors. Memory pooling is a specific application of CXL that enables multiple servers to dynamically share a large pool of memory, improving efficiency and lowering costs.
+
+**Tags**: `#CXL`, `#Memory Architecture`, `#Cloud Infrastructure`, `#Hardware Trends`
 
 ---
 
 <a id="item-18"></a>
-## [Windows 11 26H2 May Be Final Version Supporting Legacy BIOS Mode](https://www.techpowerup.com/355843/windows-11-26h2-could-be-the-last-version-to-run-in-legacy-bios-mode) ⭐️ 6.5/10
+## [AI Advances Accelerate Post-Quantum Cryptography Migration](https://sspai.com/prime/story/post-quantum-migration-under-the-hood) ⭐️ 7.3/10
 
-Microsoft announced that Windows 11 26H2 will be the last release to support legacy BIOS boot, completely removing legacy boot components from the next Windows 11 and Windows Server releases. This means future versions will strictly require UEFI booting and will discontinue support for Hyper-V Generation 1 virtual machines and the Compatibility Support Module (CSM). This move will impact a significant number of older hardware setups and legacy virtualization environments that still rely on legacy BIOS booting, forcing users to upgrade their hardware or firmware to UEFI. It represents a major cleanup of end-of-life technology aimed at improving system security, as legacy BIOS lacks Secure Boot support. The change will first appear in Windows Insider preview builds in early January 2026, but there is no official release date for the final UEFI-only versions yet. Unlike previous Windows 11 releases where users could bypass UEFI requirements, the boot code for legacy BIOS will be completely removed, making the workaround permanently ineffective.
+Recent breakthroughs in AI-assisted mathematics have disrupted the standard migration timelines for post-quantum cryptography. This article illustrates how these changes affect the practical security experience of everyday internet users. The shift in cryptographic timelines impacts global cybersecurity infrastructure, compelling organizations to reconsider their security strategies and migration roadmaps. It highlights the growing intersection of artificial intelligence and fundamental mathematics in shaping digital security. The analysis connects a specific user's web browsing experience to broader industry shifts in how quantum threats are managed. It emphasizes that the disruption is caused by new AI capabilities in mathematical research affecting cryptographic assumptions.
 
-rss · TechPowerUp News · Dec 15, 20:09
+rss · 少数派 · Dec 16, 07:23
 
-**Background**: UEFI (Unified Extensible Firmware Interface) is the modern standard that replaced legacy BIOS to provide a more secure and flexible boot environment. Legacy BIOS systems can still be booted on modern motherboards using the Compatibility Support Module (CSM), which emulates the old BIOS environment. Hyper-V Generation 1 is an older virtual machine type in Microsoft's hypervisor that emulates a legacy BIOS, whereas Generation 2 natively boots in UEFI mode.
+**Background**: Post-quantum cryptography (PQC) refers to cryptographic algorithms designed to be secure against attacks by both classical and quantum computers. The global migration to PQC is currently being driven by the anticipated development of sufficiently powerful quantum computers that could break existing public-key encryption methods like RSA.
 
-<details><summary>References</summary>
-<ul>
-<li><a href="https://www.vinchin.com/vm-tips/hyper-v-vm-generation-1-or-2.html">Hyper - V Generation 1 vs . Generation 2 : What’s the... | Vinchin Backup</a></li>
-<li><a href="https://www.wikihow.com/Csm-Support">What is CSM Support , and Should it Be Enabled or Disabled?</a></li>
-<li><a href="https://www.cloudspress.com/bios-vs-uefi-what-is-the-difference-between-bios-and-uefi/">BIOS vs UEFI : Key Differences , GPT, Secure Boot , and Windows 11</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#Windows 11`, `#UEFI`, `#Legacy BIOS`, `#Microsoft`, `#Virtualization`
+**Tags**: `#Post-Quantum Cryptography`, `#AI in Mathematics`, `#Cybersecurity`, `#Cryptography Migration`, `#Technology Trends`
 
 ---
 
 <a id="item-19"></a>
-## [AI hardware shortages force Backblaze to buy 96% of drives as 20TB+ models](https://www.tomshardware.com/pc-components/storage/cloud-backup-firm-backblaze-forced-into-buying-hefty-20tb-hdds-by-ai-fuelled-hardware-shortages-96-percent-of-its-17-320-were-20tb-or-larger-in-q3) ⭐️ 6.5/10
+## [Redis confirms 8.4 MB backup data breach affecting 26 customer databases](https://redis.io/blog/security-incident-redis-development-systems-122026/) ⭐️ 7.0/10
 
-Cloud storage firm Backblaze reports that AI-driven hardware shortages forced 96% of its Q3 hard drive purchases to be 20TB or larger. This signals a tangible impact of AI data center expansion on enterprise and consumer storage supply chains, affecting pricing and procurement strategies for major cloud providers. Backblaze notes it was shifting to larger drives anyway, but the shortage exceeded its original procurement plans.
+Redis confirmed a security breach where 8.4 MB of backup data from 26 customer databases was exfiltrated from its development systems. The incident highlights a gap in fine-grained access control for data download volumes. This breach affects users of a widely used in-memory data structure store, underscoring the need for robust operational security in major technology providers. It also illustrates the escalating cost and complexity of modern cyber defense against sophisticated attacks. The exfiltrated data size was specifically noted as 8.4 MB, which community members found surprisingly small for a major infrastructure breach. Proposals for security improvement include restricting access tokens by data quantity, hours, or minutes.
 
-rss · Tom's Hardware · Dec 16, 10:46
+hackernews · wondersky · Dec 16, 18:45 · [Discussion](https://news.ycombinator.com/item?id=50923985)
 
-**Background**: Backblaze is a cloud storage company that uses large numbers of hard drives for data backup. The rapid growth of AI infrastructure is increasing demand for high-capacity storage, leading to shortages of HDDs across the market.
+**Background**: Redis is an open-source, in-memory data structure store commonly used as a database, cache, and message broker in cloud applications. Backups in Redis are often created as RDB files, which are full snapshots of the current database state.
 
-**Tags**: `#hardware-shortage`, `#storage`, `#ai-impact`, `#supply-chain`, `#backblaze`
+<details><summary>References</summary>
+<ul>
+<li><a href="https://www.ibm.com/think/topics/redis">What is Redis Explained? | IBM</a></li>
+<li><a href="https://www.okta.com/identity-101/fine-grained-access-control/">Fine-grained access control (FGAC): Precision data security</a></li>
+
+</ul>
+</details>
+
+**Discussion**: Community discussion focused on the unusually small data size of the breach and the resource asymmetry in cyber defense. One user proposed adding 'quantity' as a new dimension for access key permissions to limit how much data a temporary token can download.
+
+**Tags**: `#Security`, `#Redis`, `#Data Breach`, `#Infrastructure`
 
 ---
 
 <a id="item-20"></a>
-## [Hobbyist Uses LLMs to Predict Mysterious Russian UVB-76 Radio Broadcasts](https://www.tomshardware.com/tech-industry/artificial-intelligence/hobbyist-cracks-predicting-russian-cold-war-era-doomsday-radio-using-ai-llms-absorbed-3-759-logged-messages-and-1986-soviet-manual-but-message-meanings-remain-obscured) ⭐️ 6.5/10
+## [Opensky: An Open-Source Alternative to OpenAI Skydive](https://github.com/saadkamal/opensky) ⭐️ 7.0/10
 
-A defense technology expert utilized large language models trained on 3,759 historical logs and a 1986 Soviet manual to attempt predicting transmissions from the Russian UVB-76 station. This demonstrates a creative application of AI for pattern recognition in low-data, ambiguous signal intelligence regimes. Despite the AI model absorbing extensive historical data and manuals, the actual meanings of the UVB-76 messages remain completely obscured.
+Opensky is a rapidly developing open-source project that serves as a local alternative to OpenAI Skydive. It has achieved significant community traction with 356 commits in just two days from multiple contributors. This project is significant because it provides a privacy-focused alternative for local AI inference, catering to users who prefer not to rely on external providers like OpenAI. It highlights the growing capability of the open-source community to quickly replicate advanced commercial AI features. Technical discussions note that while transcription latency is in the millisecond range, the overall processing steps remain sequential, and some demo videos are sped up to mask the actual response times. The project aims to enable voice interactions without the need for cloud-based data transmission.
 
-rss · Tom's Hardware · Dec 15, 15:03
+hackernews · alfanick · Dec 16, 15:19 · [Discussion](https://news.ycombinator.com/item?id=50920909)
 
-**Background**: UVB-76, often dubbed 'Doomsday Radio', is a Russian radio station known for broadcasting a continuous, mysterious sine wave since the Cold War era.
+**Background**: OpenAI Skydive is an advanced voice assistant system that processes audio and video streams to facilitate natural, real-time interactions. In contrast, local AI inference refers to running large language models on a user's own hardware, ensuring data privacy and offline capability. Projects like Opensky aim to bridge the gap between powerful commercial AI services and privacy-conscious local development.
 
-**Tags**: `#LLM`, `#Signal Intelligence`, `#UVB-76`, `#Applied AI`, `#Cybersecurity`
+**Discussion**: Community members are excited about the rapid development speed and potential for privacy-preserving local voice assistants, though some are skeptical about the current quality and latency compared to commercial solutions. There are also concerns that demo videos may be edited to make the response times appear faster than they actually are.
+
+**Tags**: `#OpenAI`, `#Open-Source`, `#Local-AI`, `#Voice-Assistant`, `#AI-Development`
 
 ---
