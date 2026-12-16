@@ -5,371 +5,335 @@ date: 2026-12-16
 lang: zh
 ---
 
-> 从 90 条内容中筛选出 20 条重要资讯。
+> 从 95 条内容中筛选出 20 条重要资讯。
 
 ---
 
-1. [研究员因苹果无响应而公开发布未修补的 iOS 零日漏洞](#item-1) ⭐️ 9.0/10
-2. [博通扩展定制 AI 芯片业务，瞄准高效推理工作负载](#item-2) ⭐️ 9.0/10
-3. [Anthropic 43000 个人工智能体以 8 比 1 超过 5300 名员工](#item-3) ⭐️ 8.5/10
-4. [DeepSeek V4.1-Flash 基于华为昇腾 950DT 与英伟达 GPU 联合训练](#item-4) ⭐️ 8.5/10
-5. [OpenPilot 1.0](#item-5) ⭐️ 8.0/10
-6. [AI attack tools are making margin calls on tech debt](#item-6) ⭐️ 8.0/10
-7. [谷歌推出针对特定决策任务的 Gemini Decision 2 模型](#item-7) ⭐️ 8.0/10
-8. [公开信呼吁国会保护开放权重人工智能模型](#item-8) ⭐️ 8.0/10
-9. [Go 项目要求开发者完全理解 LLM 辅助贡献](#item-9) ⭐️ 8.0/10
-10. [台积电 2nm SRAM 电流通过 DTCO 和更高电压提升 7%](#item-10) ⭐️ 8.0/10
-11. [AMD 披露 Radeon RX 7000 vBIOS 中的安全漏洞](#item-11) ⭐️ 7.5/10
-12. [Windows 11 26H2 将是最后一个支持传统 BIOS 模式的版本](#item-12) ⭐️ 7.5/10
-13. [AI 如何影响哈佛的 Math 55 课](#item-13) ⭐️ 7.3/10
-14. [The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB](#item-14) ⭐️ 7.0/10
-15. [英伟达因出口管制停止向中国运送高端显卡](#item-15) ⭐️ 6.5/10
-16. [瑞萨 850 亿日元收购夏普龟山二号工厂](#item-16) ⭐️ 6.5/10
-17. [2026 年主要云服务商 CXL 内存池化的现状](#item-17) ⭐️ 6.5/10
-18. [美国核实验室在五角大楼禁令前使用中国 3D 打印机](#item-18) ⭐️ 6.5/10
-19. [Samsung reportedly fast-tracks 48GB HBM4E to March 2027](#item-19) ⭐️ 6.5/10
-20. [Show HN: Dedalus Machines – Putting the E back in EC2](#item-20) ⭐️ 6.0/10
+1. [预印本声称椭圆曲线离散对数问题存在亚指数时间算法](#item-1) ⭐️ 9.0/10
+2. [2025 年 Q3 数据中心组件成本同比暴涨 202%](#item-2) ⭐️ 9.0/10
+3. [英伟达暂停向中国大陆出口四款专业显卡](#item-3) ⭐️ 8.5/10
+4. [AI agents at Anthropic now outnumber employees 8 to 1](#item-4) ⭐️ 8.5/10
+5. [China's DeepSeek trained its newest AI on Huawei’s Ascend 950DT alongside Nvidia GPUs](#item-5) ⭐️ 8.5/10
+6. [Researcher releases iOS zero-day after no response from Apple](#item-6) ⭐️ 8.0/10
+7. [AI attack tools are making margin calls on tech debt](#item-7) ⭐️ 8.0/10
+8. [Comma.ai 发布 OpenPilot 1.0，采用端到端驾驶系统](#item-8) ⭐️ 8.0/10
+9. [TSMC 在 IEDM 2026 上通过设计工艺协同优化提升 2nm SRAM 性能](#item-9) ⭐️ 8.0/10
+10. [无电池光伏边缘视觉限制的工程分析](#item-10) ⭐️ 8.0/10
+11. [博通因 OpenAI 推理需求扩展定制 AI 芯片市场](#item-11) ⭐️ 8.0/10
+12. [2026 CXL 现状：Meta 投产，无认证交换机](#item-12) ⭐️ 7.5/10
+13. [三星提前 48GB HBM4E 量产至 2027 年 3 月](#item-13) ⭐️ 7.5/10
+14. [Rtings discovers TV firmware mentioning their name, used to cheat during testing (video)](#item-14) ⭐️ 7.0/10
+15. [Gemini Decision 2](#item-15) ⭐️ 7.0/10
+16. [Way faster lossless compression with LLMs](#item-16) ⭐️ 7.0/10
+17. [AMD 详述 Radeon RX 7000 vBIOS 更新背后的安全漏洞](#item-17) ⭐️ 6.5/10
+18. [Windows 11 26H2 可能是最后一个支持传统 BIOS 模式的版本](#item-18) ⭐️ 6.5/10
+19. [受 AI 硬件短缺影响，Backblaze 被迫采购 96%的 20TB 以上硬盘](#item-19) ⭐️ 6.5/10
+20. [爱好者使用大语言模型预测神秘的俄罗斯 UVB-76 广播](#item-20) ⭐️ 6.5/10
 
 ---
 
 <a id="item-1"></a>
-## [研究员因苹果无响应而公开发布未修补的 iOS 零日漏洞](https://github.com/lostfnm/hotd0g) ⭐️ 9.0/10
+## [预印本声称椭圆曲线离散对数问题存在亚指数时间算法](https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026) ⭐️ 9.0/10
 
-一位安全研究员在苹果未能在预期时间内回应其报告后，在 GitHub 上公开发布了一个 iOS 零日漏洞。此次发布凸显了负责任漏洞披露机制的失效，并引发了严重的移动安全担忧。 漏洞的公开化意味着任何恶意行动者都可以无需等待苹果修补程序即可针对用户，显著增加了 iOS 用户的风险。此事件质疑了主要科技公司拥有充足资源和流程来优先处理关键漏洞响应的假设。 该漏洞允许在恶意应用无需权限的情况下在应用之间窃取数据，且诸如“锁定模式”或卸载特定应用等标准缓解措施无法阻止此特定攻击途径。目前尚不清楚此类恶意更新是否会被 App Store 发布检查所捕捉，这增加了用户保护的复杂性。
+Kaiyi Zhang 的一份争议性预印本声称能以 L[1/2]时间（即亚指数时间）解决椭圆曲线离散对数问题。目前该论文正面临社区对其来源的审查，因为其明确标注未经历传统的人工同行评审。 如果椭圆曲线离散对数问题的亚指数时间算法得到证实，将彻底破坏现代椭圆曲线密码学，迫使行业立即且大规模迁移至后量子密码标准。此事件是对密码学社区区分具有革命性的数学与不可行的'银河系级'算法能力的重大考验。 按照现有表述，特定的时间界 L[1/2, c=√12]使该攻击在现实曲线中目前不可行，其与现有算法的交叉点位于任何可计算能力的极限之外。专家们还在调查这项工作究竟是 AI 生成的，还是属于一类全新的算法。
 
-hackernews · edent · 12月15日 16:03 · [社区讨论](https://news.ycombinator.com/item?id=50906571)
+hackernews · vedanshbhartia · 12月16日 03:48 · [社区讨论](https://news.ycombinator.com/item?id=50914594)
 
-**背景**: 协调漏洞披露是一项标准政策，研究人员将缺陷报告给供应商，允许在公开发布前有时间进行修复，以防止大规模利用。“零日”漏洞指的是软件供应商未知的安全漏洞，意味着没有可用的补丁。在移动安全领域，这些漏洞至关重要，因为它们可以绕过操作系统保护，损害用户隐私和数据。
+**背景**: 椭圆曲线离散对数问题（ECDLP）是保护大多数现代公钥密码协议的密码学假设。针对 ECDLP 的标准时间复杂度算法通常需要指数级时间，这使得当前的密码系统安全；然而，亚指数的 L[1/2]时间复杂度在理论上是打破系统的潜在威胁。在计算复杂性理论中，'银河系级算法'指那些时间复杂度极其庞大、在现实中完全无法执行但理论上存在的算法。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://en.wikipedia.org/wiki/Responsible_disclosure">Vulnerability disclosure - Wikipedia</a></li>
-<li><a href="https://projectzero.google/2026/11/disclosure-policy.html">Policy and Disclosure: 2026 Edition - Project Zero</a></li>
+<li><a href="https://eprint.iacr.org/2026/3187">A Subexponential Time Algorithm for Elliptic Curve Discrete ...</a></li>
 
 </ul>
 </details>
 
-**社区讨论**: 社区成员意见不一，一些人支持公开发布，认为这是迫使修复的必要措施，并引用了历史先例；而另一些人则批评苹果缺乏像市值万亿美元的公司应有的响应速度。一名评论者强烈表示，该漏洞的机制允许在无需任何特殊权限的情况下窃取数据，且无法通过标准安全设置缓解。
+**社区讨论**: Hacker News 上的评论者对该论文当前构成实际威胁持高度怀疑态度，指出其参数在现实中不可行，但同时对 AI 辅助数学研究的快速加速感到警惕。社区正在积极辩论该论文来源的可信度，有人认为其博士导师的背书增加了可信度，而另一些人则指出如此快的进度凸显了加速采用后量子密码技术的必要性。
 
-**标签**: `#ios-security`, `#zero-day`, `#vulnerability-disclosure`, `#mobile-security`, `#apple`
+**标签**: `#cryptography`, `#elliptic-curve`, `#discrete-logarithm`, `#theoretical-cs`, `#preprint`
 
 ---
 
 <a id="item-2"></a>
-## [博通扩展定制 AI 芯片业务，瞄准高效推理工作负载](https://www.eetimes.com/broadcom-bets-on-a-bigger-market-for-custom-ai-chips/) ⭐️ 9.0/10
+## [2025 年 Q3 数据中心组件成本同比暴涨 202%](https://www.electronicsweekly.com/news/business/q3-datacentre-component-cost-up-202-yoy-2026-12/) ⭐️ 9.0/10
 
-博通正在扩展其定制 AI 芯片业务，以应对日益增长的推理效率需求。这一趋势以 OpenAI 的定制 Jalapeño 芯片为例，该芯片在单位功耗下实现了更高的吞吐量和更低的延迟。 这一战略转变意义重大，因为预计推理工作负载将占 2026 年所有 AI 算力需求的三分之二，这使得高效的定制 ASIC 对于行业内大语言模型的成本效益扩展至关重要。 Jalapeño 采用新型架构以提升性能和效率，据报道，其芯片设计过程得到了 OpenAI 的 o3 大语言模型的协助。
+第三季度数据中心半导体和组件收入同比上升 202%，主要驱动力是 DRAM 价格上涨六倍和存储价格上涨四倍。 这种剧烈的飙升标志着 AI 基础设施和云服务成本结构的重大转变，直接影响部署大语言模型（LLM）的经济性。 收入增长主要归因于价格的急剧上涨，而非仅仅是销量的增加，内存和存储部门占成本增长的大部分。
 
-rss · EE Times · 12月15日 23:00
+rss · Electronics Weekly · 12月16日 06:08
 
-**背景**: 定制 AI ASIC 是专为特定机器学习任务构建的芯片，在推理任务的功耗和成本方面优于通用 GPU。博通多年来一直是谷歌 TPU 开发的关键合作伙伴，目前正将其业务扩展到包括 OpenAI 在内的其他重要客户。
+**背景**: 近年来，AI 工作负载的迅速扩展对高带宽内存（HBM）和大容量存储产生了不可满足的需求，其速度超过了主要芯片制造商的供应能力。因此，DRAM 和 NAND 闪存等通用组件的价格飙升，导致数据中心运营商的总体资本支出随之上升。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://openai.com/index/jalapeno-first-results/">Jalapeño’s first results show industry-leading ... - OpenAI</a></li>
-<li><a href="https://www.tomshardware.com/tech-industry/semiconductors/custom-ai-asics-examined-from-broadcom-to-mtia">The custom AI ASIC state of play (May 2026) — Broadcom deals ...</a></li>
-<li><a href="https://spectrum.ieee.org/llms-for-chip-design">Jalapeño Shows Power of LLMs for Chip Design - IEEE Spectrum</a></li>
+<li><a href="https://inf.news/en/digital/6209a7c8ef380f293e4f903df3285fd0.html">Mobile phone price hikes are coming suddenly, should you buy now or...</a></li>
+<li><a href="https://hyperpc.ru/blog/gaming-pc/dram-market-crisis">Кризис DRAM 2025 –2026: почему дорожает оперативная память...</a></li>
 
 </ul>
 </details>
 
-**标签**: `#AI Hardware`, `#Custom ASICs`, `#Broadcom`, `#Inference`, `#Semiconductors`
+**标签**: `#Hardware`, `#Semiconductors`, `#Datacenters`, `#Cost Analysis`, `#AI Infrastructure`
 
 ---
 
 <a id="item-3"></a>
-## [Anthropic 43000 个人工智能体以 8 比 1 超过 5300 名员工](https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-agents-at-anthropic-now-outnumber-employees-8-to-1-companys-43-000-agent-workforce-finishes-multi-year-projects-in-months-and-generates-99-percent-of-internal-messages) ⭐️ 8.5/10
+## [英伟达暂停向中国大陆出口四款专业显卡](https://www.techpowerup.com/355841/nvidia-halts-rtx-pro-5500-and-rtx-pro-6000d-shipments-to-china) ⭐️ 8.5/10
 
-Anthropic 内部 AI 智能体团队已扩展至 43,000 个活跃智能体，其数量是 5,300 名员工的 8 倍。这些智能体展现出极高的效能，能在数月内完成原本需要数年的项目，并生成了公司 99% 的内部信息。 这一进展是一个高影响力的信号，表明大语言模型正在实际、高频的企业工作流中走向成熟。它通过展示智能体系统如何根本性地重塑企业生产力和劳动力需求，对 AI/ML 工程领域产生了深远影响。 到 2026 年 10 月，涉及长期任务（耗时较长）的智能体输出占比已从 3 月的 4% 激增至 70%，且四分之三的智能体在 10 个或以上的团队中协同工作。在此期间，Claude 还撰写了合并到 Anthropic 主代码库中 90% 以上的代码变更。
+英伟达为遵守最新的美国出口管制规定，已暂停向中国大陆出口 L20、RTX PRO 5000、RTX PRO 5500 以及 RTX PRO 6000D 四款 GPU。此举影响了专业工作站领域，其中包括 9 月才刚刚上市的 RTX PRO 5500。 这一进展极大地限制了中国获取高端专业硬件的渠道，直接影响了依赖英伟达软件栈进行小型模型训练和推理的 AI 实验室及企业。这凸显了美国出口管制快速纳入了基于 Blackwell 架构的新 GPU，使芯片行业的地缘政治和技术格局更加紧张。 RTX PRO 5500 采用 GB202 芯片，拥有 21,760 个 CUDA 核心，数量与消费级 RTX 5090 相同，但配备了 84 GB 的 GDDR7 显存，通过 416 位内存总线提供约 1,398 GB/s 的带宽。目前尚无迹象表明这些被禁运的 GPU 何时能恢复出口。
 
-rss · Tom's Hardware · 12月15日 17:05
+rss · TechPowerUp News · 12月15日 17:13
 
-**背景**: AI 智能体是一种高级系统，人工智能被赋予指令后能自主执行多步骤工作流。智能体工作流代表了从简单聊天机器人向企业级持续后台操作的重大转变。
+**背景**: 美国出口管制限制先进半导体向中国出口，旨在维持技术领先优势并防止其用于军事目的。英伟达 GB202 芯片基于 Blackwell 微架构，采用 5 纳米工艺制造，具有巨大的芯片面积和极高的晶体管数量。GDDR7 内存技术相比上一代 GDDR6 提供更高的带宽，对于高性能计算和专业可视化工作负载至关重要。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://aiweekly.co/alerts/anthropic-43000-internal-agents-outnumber-5300-employees">Anthropic: 43,000 internal agents outnumber 5,300 employees</a></li>
-<li><a href="https://www.anthropic.com/institute/scaling-agents">Evidence from scaling agents at Anthropic \ Anthropic</a></li>
+<li><a href="https://www.techpowerup.com/gpu-specs/nvidia-gb202.g1072">NVIDIA GB 202 GPU Specs | TechPowerUp GPU Database</a></li>
+<li><a href="https://www.partitionwizard.com/news/gddr6-vs-gddr6x-vs-gddr7.html">GDDR 6 vs GDDR 6 X vs GDDR 7 : Differences Between Them</a></li>
+<li><a href="https://www.foreignaffairs.com/interviews/gina-raimondo-taming-chinas-tech-power">Interview With Gina Raimondo: Taming China ’s Tech Power</a></li>
 
 </ul>
 </details>
 
-**标签**: `#AI Agents`, `#Anthropic`, `#LLM Operations`, `#Agentic Workflows`, `#Corporate AI`
+**标签**: `#NVIDIA`, `#Export Controls`, `#GPU Hardware`, `#China Market`, `#Geopolitics`
 
 ---
 
 <a id="item-4"></a>
-## [DeepSeek V4.1-Flash 基于华为昇腾 950DT 与英伟达 GPU 联合训练](https://www.tomshardware.com/tech-industry/artificial-intelligence/deepseek-trained-its-newest-v4-1-flash-on-huaweis-ascend-950dt-alongside-nvidia-gpus-in-its-own-tests-the-model-now-writes-ascend-kernels-that-run-about-3-57x-faster-than-its-predecessor) ⭐️ 8.5/10
+## [AI agents at Anthropic now outnumber employees 8 to 1](https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-agents-at-anthropic-now-outnumber-employees-8-to-1-companys-43-000-agent-workforce-finishes-multi-year-projects-in-months-and-generates-99-percent-of-internal-messages) ⭐️ 8.5/10
 
-DeepSeek 发布了 V4.1-Flash-1214，该模型同时基于英伟达和华为昇腾 950DT GPU 进行联合训练。新模型在同价位下增加了计算机使用（computer-use）功能，并生成了比前代快约 3.57 倍的昇腾内核执行速度。 此次发布标志着中国 AI 公司向硬件独立迈出了重要一步，证明华为国产芯片现在能够有效支持先进大语言模型的训练。同时也凸显了在全球 AI 生态系统中，针对非英伟达硬件优化软件堆栈的重要性日益增加。 华为昇腾 950DT 芯片拥有多达 144GB 的 HBM 内存，内存带宽为 4 TB/s，在 FP4 精度下最高可达 2 PFLOPS。新的计算机使用功能允许模型通过 DeepSeek Harness 和 Codex 等兼容的智能体框架操作桌面应用程序。
+Anthropic's internal AI agent workforce has grown to outnumber its human employees by 8-to-1, dramatically accelerating project timelines and generating the vast majority of internal communications.
 
-rss · Tom's Hardware · 12月15日 11:05
+rss · Tom's Hardware · 12月15日 17:05
 
-**背景**: 华为昇腾系列是一组旨在挑战英伟达主导的 GPU 市场的 AI 加速器，基于第三代 Da Vinci 架构构建。DeepSeek 是一家知名的中国 AI 公司，以其高性价比的开源权重模型著称，而“计算机使用”指的是 AI 与图形用户界面交互以自主执行任务的能力。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://www.tomshardware.com/tech-industry/artificial-intelligence/huaweis-ascend-950dt-reportedly-matches-nvidia-gb300-decode-speeds-on-minimax-m4-new-chinese-ai-model-offloads-kv-cache-to-ssds-to-overcome-hbm-limits">Huawei ’s Ascend 950 DT reportedly matches Nvidia... | Tom's Hardware</a></li>
-<li><a href="https://tecc.uz/en/article/deepseek-v5-to-be-trained-on-huawei-ascend-950-ai-accelerators-5y4ls">DeepSeek V5 to be trained on Huawei Ascend 950 AI accelerators</a></li>
-<li><a href="https://www.unite.ai/deepseek-releases-v4-1-flash-1214-with-computer-use-support/">DeepSeek Releases V4.1-Flash-1214 with Computer Use ...</a></li>
-
-</ul>
-</details>
-
-**标签**: `#DeepSeek`, `#Huawei`, `#Nvidia`, `#AI Hardware`, `#LLM`
+**标签**: `#AI Agents`, `#Anthropic`, `#Enterprise AI`, `#Automation`, `#Future of Work`
 
 ---
 
 <a id="item-5"></a>
-## [OpenPilot 1.0](https://blog.comma.ai/openpilot1.0/) ⭐️ 8.0/10
+## [China's DeepSeek trained its newest AI on Huawei’s Ascend 950DT alongside Nvidia GPUs](https://www.tomshardware.com/tech-industry/artificial-intelligence/deepseek-trained-its-newest-v4-1-flash-on-huaweis-ascend-950dt-alongside-nvidia-gpus-in-its-own-tests-the-model-now-writes-ascend-kernels-that-run-about-3-57x-faster-than-its-predecessor) ⭐️ 8.5/10
 
-Comma.ai announces OpenPilot 1.0, a major update introducing end-to-end driving models trained on 10 million minutes of human driving data, sparking debate on safety records and data scalability in the community.
+DeepSeek's V4.1-Flash model was jointly trained on Nvidia and Huawei Ascend 950DT GPUs, achieving significant performance improvements in kernel execution speed.
 
-hackernews · aghuang · 12月15日 19:14 · [社区讨论](https://news.ycombinator.com/item?id=50909348)
+rss · Tom's Hardware · 12月15日 11:05
 
-**标签**: `#OpenPilot`, `#Autonomous Driving`, `#Comma.ai`, `#Machine Learning`, `#Safety`
+**标签**: `#DeepSeek`, `#Huawei Ascend`, `#AI Hardware`, `#China Tech`, `#GPU Training`
 
 ---
 
 <a id="item-6"></a>
-## [AI attack tools are making margin calls on tech debt](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/) ⭐️ 8.0/10
+## [Researcher releases iOS zero-day after no response from Apple](https://github.com/lostfnm/hotd0g) ⭐️ 8.0/10
 
-An analysis of how AI-powered attack tools are exacerbating the vulnerabilities found in technical debt, highlighting the asymmetry between automated attacks and manual defensive responses.
+A researcher publicly disclosed an iOS zero-day vulnerability allowing unauthorized data exfiltration between apps, sparking debate about Apple's responsiveness to security reports.
 
-hackernews · notfried · 12月16日 03:26 · [社区讨论](https://news.ycombinator.com/item?id=50914441)
+hackernews · edent · 12月15日 16:03 · [社区讨论](https://news.ycombinator.com/item?id=50906571)
 
-**标签**: `#AI Security`, `#Cybersecurity`, `#Technical Debt`, `#Automation`, `#Offensive Security`
+**标签**: `#iOS`, `#Security`, `#Vulnerability`, `#Apple`, `#Zero-day`
 
 ---
 
 <a id="item-7"></a>
-## [谷歌推出针对特定决策任务的 Gemini Decision 2 模型](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/) ⭐️ 8.0/10
+## [AI attack tools are making margin calls on tech debt](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/) ⭐️ 8.0/10
 
-谷歌发布了 Gemini Decision 2，这是一款专为决策类任务优化的新型人工智能模型。
-社区成员正通过诸如拉丁语法分析和基于图像的古钱币识别等多样化实际应用来验证该模型的能力。 此次发布意义重大，因为它代表了向在特定细分任务中表现卓越的专业化大语言模型（LLM）而非仅通用基准测试的重大推进。
-它为模型专业化及其对更广泛的生态系统策略的影响提供了宝贵见解。 在社区测试中，该模型在古钱币分类任务中取得了约 93% 的准确率，展示了其在特定应用中的强劲表现。
-然而，用户提到的一个显著缺点是，该模型的成本约为“Jev”等可比替代方案的 2 倍。
+AI-driven attack tools are significantly increasing the security burden, creating a 'margin call' on technical debt because defensive responses remain largely manual and slow compared to automated adversaries.
 
-hackernews · ravenical · 12月15日 22:07 · [社区讨论](https://news.ycombinator.com/item?id=50911482)
+hackernews · notfried · 12月16日 03:26 · [社区讨论](https://news.ycombinator.com/item?id=50914441)
 
-**背景**: 决策类模型是大语言模型（LLM）的一个特定类别，专门用于优化复杂的逻辑任务。它们不一定在通用基准测试中表现最为先进，但对于定向工作流程极具实用价值。社区讨论中提及的“Jev”（一个高度专业化的模型）和“Qwen 3.5”也表明，当前生态系统中不同的模型正针对不同的性能指标进行优化。
-
-**社区讨论**: 社区讨论对模型在古钱币分类等特定分布外任务上的高准确率表示了强烈支持，但有用户提出了该模型价格高于竞争对手两倍以上的问题。此外，大家还一致认为，谷歌庞大的历史数据优势有助于其在基础任务上取得卓越表现。
-
-**标签**: `#Gemini`, `#LLM`, `#Model Evaluation`, `#Google AI`, `#Decision Making`
+**标签**: `#AI Security`, `#Cybersecurity`, `#Technical Debt`, `#Automation`, `#Threat Modeling`
 
 ---
 
 <a id="item-8"></a>
-## [公开信呼吁国会保护开放权重人工智能模型](https://openintelligence.foundation/protect-open-models/) ⭐️ 8.0/10
+## [Comma.ai 发布 OpenPilot 1.0，采用端到端驾驶系统](https://blog.comma.ai/openpilot1.0/) ⭐️ 8.0/10
 
-开放智能基金会发布了一封公开信，敦促美国国会立法保护开源和开放权重人工智能模型。该倡议将这些保护措施视为保障言论自由和美国创新的必要措施。 这项政策干预意义重大，因为它旨在通过法律明确开放与封闭人工智能生态系统之间的经济和安全权衡。它确保大型科技公司无法通过限制对基础模型权重的访问来垄断创新。 批评者指出，当前的开放模型落后于前沿封闭模型约六个月，引发了如果在不设保护的情况下发布高级权重可能带来网络安全风险的担忧。该信具体针对保护开放人工智能生态系统免受立法限制的目标。
+Comma.ai 正式发布了 OpenPilot 1.0，这是其开源自动驾驶项目的重要里程碑。新版本采用基于 1000 万分钟人类驾驶数据学习而成的端到端驾驶模型。 此次发布标志着消费级自动驾驶向现代端到端 AI 架构的重大转变，推动了开源项目在技术上的边界。它也凸显了训练数据可扩展性与现实世界部署安全记录之间持续存在的争议。 该系统依赖于包含 1000 万分钟人类驾驶数据的数据集，一些专家认为这可能不足以覆盖罕见的边缘情况。此外，该项目因其安全记录受到审查，报告称其历史上至少涉及两起事故和三名遇难者。
 
-hackernews · blueSky1989 · 12月16日 00:36 · [社区讨论](https://news.ycombinator.com/item?id=50913048)
+hackernews · aghuang · 12月15日 19:14 · [社区讨论](https://news.ycombinator.com/item?id=50909348)
 
-**背景**: 开放权重人工智能模型是指其内部参数公开可用，允许用户下载和修改的人工智能系统。这与仅提供 API 访问的封闭模型形成对比。辩论的核心在于，限制开放模型是否会利于拥有专有资产的大型公司，同时阻碍依赖公共权重进行微调和部署的小型创新者和研究者。
+**背景**: OpenPilot 是 Comma.ai 开发的一个流行的开源项目，为数百万辆汽车提供高级驾驶辅助功能，如自动车道保持和自适应巡航控制。与传统基于规则的系统不同，端到端学习使用深度神经网络将传感器输入直接映射为驾驶指令，模拟人类学习驾驶的方式。
 
-**社区讨论**: 社区成员普遍支持开放模型，但担心 Meta 和微软等主要前沿实验室在开放创新方面落后。一些用户就言论自由与网络安全风险之间的平衡展开辩论，认为如果不加适当保护，开放模型可能会破坏密码学安全。
+**社区讨论**: 社区反响褒贬不一，长期用户称赞该硬件带来的生活质量改善，而其他人则对系统的安全记录以及训练数据不足表示严重担忧。部分用户建议采用替代用例，例如作为新手司机的驾驶教练，而非完全自动驾驶。
 
-**标签**: `#Open-Source AI`, `#AI Policy`, `#Open-Weight Models`, `#AI Regulation`, `#HackerNews`
+**标签**: `#Autonomous Driving`, `#AI/ML`, `#Comma.ai`, `#End-to-End Learning`, `#Open Source`
 
 ---
 
 <a id="item-9"></a>
-## [Go 项目要求开发者完全理解 LLM 辅助贡献](https://go.dev/blog/llm-era) ⭐️ 8.0/10
+## [TSMC 在 IEDM 2026 上通过设计工艺协同优化提升 2nm SRAM 性能](https://semiwiki.com/semiconductor-manufacturers/tsmc/377550-how-tsmc-boosted-2-nm-sram-cell-current-by-7-without-sacrificing-yield/) ⭐️ 8.0/10
 
-Go 项目发布了新准则，要求贡献者在提交 LLM 辅助代码前必须自我审查并完全理解这些代码。贡献者必须能够解释每一行代码，并确保文档符合项目标准。 这一政策转变为开源社区树立了先例，在“LLM 时代”平衡了 AI 效率与代码质量及可维护性。它解决了人们对盲目接受“氛围编程”可能降低关键基础设施软件工程标准的日益增长的担忧。 这些指南强调，虽然 LLM 可以生成代码，但人类贡献者仍需负责筛选、风格一致性以及深度理解。并没有严格禁止使用 AI，而是采取“折中”方法以缓解 LLM 偷工减料的倾向。
+TSMC 在 IEDM 2026 上展示了其 2 纳米纳米片 SRAM 的成功优化，在保持良率的同时，将位单元电流提高了 7%，并将最大工作电压提升了超过 100 mV。 这一优化对高性能计算和 AI 芯片设计具有重要现实意义，因为它在提升先进制程下内存密度和速度时，避免了良率下降的问题。 这些性能提升是通过设计工艺协同优化（DTCO）实现的，该方法结合了特定的工艺变更与优化的 SRAM 布局设计。
 
-hackernews · technics256 · 12月15日 14:53 · [社区讨论](https://news.ycombinator.com/item?id=50905666)
+rss · SemiWiki · 12月15日 18:00
 
-**背景**: Go 语言广泛用于构建网络服务和云基础设施，代码可靠性和可审查性至关重要。随着 LLM 的兴起，许多开发者使用它们生成代码，由此产生了“氛围编程”现象，即用户可能在未完全理解逻辑或影响的情况下提交 AI 生成的代码。
+**背景**: 随着晶体管制程缩小到 2 纳米节点，由于短沟道效应等物理限制，维持 SRAM 的稳定性和电流驱动能力变得极具挑战性。设计工艺协同优化（DTCO）是一种协作方法，它使芯片架构师和工艺工程师在设计的早期阶段紧密合作，以确保电路布局能够充分利用底层制造工艺的优势。
 
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://go.dev/blog/llm-era">Go Contributions in the LLM Era - The Go Programming Language</a></li>
-<li><a href="https://www.phoronix.com/news/Go-Guidelines-For-Ai-LLMs">Go Lays Out New Guidelines For AI/LLM-Based Contributions</a></li>
-
-</ul>
-</details>
-
-**社区讨论**: 社区成员普遍支持这种不禁止 AI 但要求人类负责的做法，认为这符合专业开发的预期。然而，批评者指出缺乏强有力的执行机制，建议可能需要声誉系统或来自经验丰富的贡献者的强制“担保”来阻止低努力的 AI 提交。
-
-**标签**: `#Go`, `#LLM`, `#Software Engineering`, `#Code Review`, `#Developer Tools`
+**标签**: `#TSMC`, `#2nm`, `#SRAM`, `#IEDM`, `#DTCO`
 
 ---
 
 <a id="item-10"></a>
-## [台积电 2nm SRAM 电流通过 DTCO 和更高电压提升 7%](https://semiwiki.com/semiconductor-manufacturers/tsmc/377550-how-tsmc-boosted-2-nm-sram-cell-current-by-7-without-sacrificing-yield/) ⭐️ 8.0/10
+## [无电池光伏边缘视觉限制的工程分析](https://www.eetimes.com/where-battery-free-edge-vision-works-and-where-the-physics-fails/) ⭐️ 8.0/10
 
-在 IEDM 2026 会议上，台积电报告其 2nm 纳米片 SRAM 的位元电流提升了 7%，同时未牺牲良率，这是通过将最大工作电压提高超过 100mV 实现的。这一成果是通过设计-技术协同优化（DTCO）达成的，结合了工艺变更与 SRAM 布局优化。 这项优化对先进半导体行业意义重大，因为它展示了如何在极具挑战性的 2nm 节点上提升性能而不牺牲制造良率。这凸显了设计-技术协同优化（DTCO）在尖端芯片设计中平衡性能提升与生产可行性的关键作用。 具体的改进措施包括将最大工作电压提高超过 100 mV，从而使 SRAM 位元电流提升了 7%。YuKuan 林及其同事在论文 3-4 中将这些提升归因于工艺变更与布局优化的结合。
+《电子工程时代》的分析考察了光伏供电的边缘视觉节点所面临的物理限制，确定了无电池视觉系统在实际场景中可行的区域，以及能量收集受限失效的区域。 此分析阐明了低功耗自主 AI 硬件在实验室基准与实际部署之间的关键差距，指导工程师设计避免能量耗竭的现实系统。 研究强调，尽管基于 NPU 的推理在毫焦耳级别高效，但实际建筑环境中系统的总能耗超过了光伏收集器通常提供的能量，导致在低光照或高功耗状态下失效。
 
-rss · SemiWiki · 12月15日 18:00
+rss · EE Times · 12月16日 06:40
 
-**背景**: 随着半导体缩小至 2nm 节点，晶体管架构已从 FinFET 过渡到纳米片，以管理电气性能和漏电。SRAM 位元是关键的存储单元，电压或布局的微小变化可能会显著影响性能和稳定性。设计-技术协同优化（DTCO）是台积电等晶圆厂使用的一种方法，旨在同时调整工艺参数和芯片设计，确保新硬件架构在大规模生产前满足功耗、性能和面积的目标。
+**背景**: 无电池边缘视觉是指完全由采集的能量（如室内光伏）供电的 AI 摄像机节点，而非使用电池。NPU（神经处理单元）加速机器学习推理，使其具备毫焦耳级别的效率。然而，维持恒定“始终开启”的状态以流式传输或监控数据需要稳定的能量，而物理太阳能电池在阴影或昏暗光照下通常无法提供这种能量。
 
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://www.tsmc.com/english/news-events/blog-article-20220615">What is DTCO?: An Introduction to Design-Technology Co ... - TSMC</a></li>
-<li><a href="https://www.imec-int.com/en/articles/entering-nanosheet-transistor-era-0">Entering the nanosheet transistor era - IMEC</a></li>
-<li><a href="https://www.synopsys.com/manufacturing/tcad/dtco.html">Design Technology Co-Optimization (DTCO) Solutions - Synopsys</a></li>
-
-</ul>
-</details>
-
-**标签**: `#TSMC`, `#Semiconductor`, `#SRAM`, `#Process Node`, `#IEDM`
+**标签**: `#Edge AI`, `#Embedded Systems`, `#Energy Harvesting`, `#Computer Vision`
 
 ---
 
 <a id="item-11"></a>
-## [AMD 披露 Radeon RX 7000 vBIOS 中的安全漏洞](https://www.techpowerup.com/355850/amd-details-security-flaws-behind-radeon-rx-7000-vbios-updates) ⭐️ 7.5/10
+## [博通因 OpenAI 推理需求扩展定制 AI 芯片市场](https://www.eetimes.com/broadcom-bets-on-a-bigger-market-for-custom-ai-chips/) ⭐️ 8.0/10
 
-AMD 通过公告 AMD-SB-6017 和 AMD-SB-6023 公开披露了近期 Radeon RX 7000 vBIOS 更新背后的安全详情。这些更新解决了 Video Boot Loader 和 AMD Secure Processor 中的漏洞，包括允许任意内存访问的 CVE-2023-20502。 此次披露对硬件安全研究人员和系统管理员具有重要意义，因为它阐明了 GPU 固件中的具体攻击向量。这突显了现代 GPU 中嵌入式微控制器所带来的日益增长的安全风险。 AMD 确认，由于制造后防止固件更新的硬件限制，不会为旧款 Radeon RX 5000 和 RX 6000 系列提供安全修复。这些漏洞通常需要本地或物理访问权限以及提升的权限，这限制了即时的远程威胁。
+博通正扩大其在定制 AI 加速器芯片领域的专注度，特别针对日益增长的推理工作负载市场。这一战略转变以 OpenAI 的 Jalapeño 项目这一联合芯片计划为标志。 随着推理工作负载预计在 2027 年前主导 AI 算力需求，博通转向专用硅芯片的做法可能会改变与通用 GPU 的竞争格局。此举验证了主要 AI 公司向垂直整合转型的趋势。 OpenAI 的 Jalapeño 芯片专为推理设计，成本显著低于通用替代方案，并计划于年底前进入数据中心。博通充当生产合作伙伴，而 Google 和 Anthropic 等客户则提供针对特定模型优化的自有架构。
 
-rss · TechPowerUp News · 12月15日 21:31
+rss · EE Times · 12月15日 23:00
 
-**背景**: vBIOS（视频 BIOS）是在启动期间初始化 GPU 的固件，而 AMD Secure Processor 是 GPU 内部专门用于验证代码执行的安全芯片。这些组件中的漏洞可能允许攻击者利用内存处理错误进行任意代码执行。AMD 决定不为旧卡提供补丁，是因为其硬件设计限制不支持制造后的固件刷写。
+**背景**: 推理是指运行训练好的 AI 模型以产生输出的过程，与训练阶段不同。虽然通用 GPU 功能强大，但定制专用集成电路（ASIC）在特定推理任务中提供更优越的效率和性价比。大型科技公司正越来越多地构建自有芯片，以减少对外部硬件供应商的依赖。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://www.amd.com/en/resources/product-security/bulletin/amd-sb-6017.html">AMD Video BIOS Vulnerabilities</a></li>
-<li><a href="https://safeguard.sh/resources/blog/gpu-firmware-explained-vbios-gpu-system-processors-signed-microcode-and-how-graphics-cards-are-updated">GPU Firmware Explained: VBIOS, GSP, Signed Microcode and Updates</a></li>
+<li><a href="https://vncmac.com/en/blog/2026-openai-jalapeno-chip-broadcom-inference-nvidia-2026.html">OpenAI Jalapeño Chip : 50% Cheaper Inference | VNCMac</a></li>
+<li><a href="https://in.tradingview.com/news/zacks:1672ce5c6094b:0-broadcom-avgo-thrives-in-custom-ai-explosion/">Broadcom (AVGO) Thrives in Custom AI Explosion — TradingView...</a></li>
+<li><a href="https://themeridiem.com/ai-machine-learning/2026/04/06/custom-ai-chips-cross-into-strategic-necessity-as-broadcom-expands-deals">Custom AI Chips Cross Into Strategic Necessity as Broadcom ...</a></li>
 
 </ul>
 </details>
 
-**标签**: `#AMD`, `#Security`, `#Vulnerability`, `#GPU`, `#vBIOS`
+**标签**: `#AI Hardware`, `#Broadcom`, `#Custom Silicon`, `#Inference`, `#Semiconductors`
 
 ---
 
 <a id="item-12"></a>
-## [Windows 11 26H2 将是最后一个支持传统 BIOS 模式的版本](https://www.techpowerup.com/355843/windows-11-26h2-could-be-the-last-version-to-run-in-legacy-bios-mode) ⭐️ 7.5/10
+## [2026 CXL 现状：Meta 投产，无认证交换机](https://www.tomshardware.com/pc-components/dram/the-cxl-state-of-play-in-2026-ddr4-returns-to-servers-no-certified-switches-yet-and-memory-pooling-limited-to-one-confirmed-deployment) ⭐️ 7.5/10
 
-微软 12 月 12 日的支持通告确认，下一代 Windows 11 及 Windows Server 版本将移除传统 BIOS 启动组件，这意味着 Windows 11 26H2 将是最后一个支持该模式的版本。 向 UEFI 的强制性转变将迫使用户迁移较旧的硬件配置并禁用 CSM，这将对管理 Hyper-V 第一代虚拟机和传统启动环境的 IT 管理员产生重大影响。 虽然当前已安装的版本将继续获得完整支持和更新，但 Insider 用户将在 1 月初开始接收仅限 UEFI 的预览版构建，下一代版本的最终发布日期尚未确认。
+2026 年报告显示，Meta 已部署 CXL 内存扩展，Microsoft 处于预览阶段，阿里云则提供有限发布的池化内存服务。报告还指出，经过认证的 CXL 交换机尚未可用，且 DDR4 正在重返服务器市场。 该更新阐明了 CXL 在行业中的实际成熟度，强调内存池化目前仍局限于特定数据库用例，而非通用基础设施。这为评估新内存互连标准采用的数据中心架构师提供了关键参考。 目前，阿里云使用 PolarDB for MySQL 的实现是唯一的具名生产级 CXL 内存池化案例，运行在 CXL 2.0 交换机之上。认证交换机的缺失表明多主机内存共享基础设施仍处于开发阶段。
 
-rss · TechPowerUp News · 12月15日 20:09
+rss · Tom's Hardware · 12月15日 22:11
 
-**背景**: 传统 BIOS（也称为 PC/AT 或 CSM 兼容支持模块模式）允许现代 UEFI 硬件引导缺少安全启动功能的旧系统。Hyper-V 第一代虚拟机模拟这种传统 BIOS，而第二代则使用现代 UEFI。由于传统系统无法支持安全启动（Secure Boot），移除 BIOS 代码将增强操作系统的整体安全性。
+**背景**: CXL（计算快速链接）是一种基于 PCIe 的开放互连标准，允许处理器、内存设备和加速器之间共享内存。虽然 CXL 1.1 仅支持内存扩展，但 CXL 2.0 引入了内存池化和交换功能，实现了更灵活的数据中心内存管理。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://support.microsoft.com/en-us/servicing/os/windows/docs/2026/12/kb5143468-legacy-bios-boot-support-removal-from-future-windows-releases">Legacy BIOS boot support removal from future Windows releases</a></li>
-<li><a href="https://www.thewindowsclub.com/what-is-csm-support-in-bios-how-to-enable-or-disable-it">What is CSM Support in BIOS? Enable or Disable CSM Support</a></li>
+<li><a href="https://computeexpresslink.org/">Homepage - Compute Express Link</a></li>
+<li><a href="https://www.talospace.com/2022/07/cxl-is-going-to-eat-omis-lunch.html">CXL is going to eat OMI's lunch</a></li>
 
 </ul>
 </details>
 
-**标签**: `#Windows 11`, `#UEFI`, `#Legacy BIOS`, `#System Compatibility`, `#Virtualization`
+**标签**: `#CXL`, `#Memory`, `#Data Centers`, `#Hardware`, `#Infrastructure`
 
 ---
 
 <a id="item-13"></a>
-## [AI 如何影响哈佛的 Math 55 课](https://www.solidot.org/story?sid=86169) ⭐️ 7.3/10
+## [三星提前 48GB HBM4E 量产至 2027 年 3 月](https://www.tomshardware.com/pc-components/dram/samsung-reportedly-fast-tracks-48gb-hbm4e-to-march-2027-second-straight-head-start-over-sk-hynix-despite-nvidias-reported-rubin-ultra-cuts) ⭐️ 7.5/10
 
-Harvard's Math 55 course is seeing record enrollment and policy changes as AI reshapes the mathematics field, with professors banning AI for assignments while allowing it as a learning aid.
+据报道，三星已将其 48GB HBM4E 内存芯片的量产时间提前至 2027 年 3 月。这一决定使该公司比原计划提前了大约三个月。 这一战略举措使三星在高频宽内存市场上领先于 SK 海力士。由于英伟达 Rubin Ultra 芯片需求发生变化的报道，此举可能对英伟达的供应链及更广泛的 AI 基础设施规划产生重大影响。 新的 48GB 堆栈额定速度高达 16 Gbps，超过了 HBM4 每引脚 11.7 Gbps 的性能。这些芯片代表了从先前 36GB 最大堆栈密度上的显著提升。
 
-rss · Solidot · 12月15日 08:14
+rss · Tom's Hardware · 12月15日 11:35
 
-**标签**: `#Artificial Intelligence`, `#Mathematics`, `#Higher Education`, `#Research`, `#Trends`
+**背景**: 高带宽内存（HBM）是先进 AI 处理器中使用的一种关键技术，它通过垂直堆叠多个内存裸片来实现比标准 DDR 内存高得多的数据带宽。随着 AI 工作负载的增长，对 HBM4E 等更高容量 HBM 芯片的需求正在增加，这使得生产时机成为三星和 SK 海力士等制造商之间的关键竞争因素。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://www.tomshardware.com/pc-components/dram/samsung-reportedly-fast-tracks-48gb-hbm4e-to-march-2027-second-straight-head-start-over-sk-hynix-despite-nvidias-reported-rubin-ultra-cuts">Samsung reportedly fast-tracks 48 GB HBM 4E to... | Tom's Hardware</a></li>
+<li><a href="https://infofortech.com/rambus-targets-ai-memory-bottlenecks-with-new-hbm4e-controller-ip/">Rambus targets AI memory bottlenecks with new HBM 4 E controller IP...</a></li>
+
+</ul>
+</details>
+
+**标签**: `#Hardware`, `#Memory`, `#AI-Infrastructure`, `#Supply-Chain`, `#Samsung`
 
 ---
 
 <a id="item-14"></a>
-## [The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB](https://jo3-l.dev/posts/chonky-sdk/) ⭐️ 7.0/10
+## [Rtings discovers TV firmware mentioning their name, used to cheat during testing (video)](https://www.youtube.com/watch?v=1Lka-hNXP74) ⭐️ 7.0/10
 
-A developer documents how Anthropic and OpenAI Go SDKs increased binary size by 75 MB due to disabled method pruning, sparking a discussion where OpenAI acknowledged the issue and community members shared lightweight alternatives.
+Rtings discovered that TV manufacturers, including LG, included hidden firmware routines specifically designed to manipulate test results for judder and brightness, prompting a discussion on benchmark integrity and potential fraud in consumer electronics.
 
-hackernews · jo3_l · 12月15日 16:19 · [社区讨论](https://news.ycombinator.com/item?id=50906767)
+hackernews · zdw · 12月16日 00:26 · [社区讨论](https://news.ycombinator.com/item?id=50912948)
 
-**标签**: `#Go`, `#Performance`, `#AI-SDKs`, `#Binary-Size`, `#OpenAI`
+**标签**: `#consumer-electronics`, `#benchmarking`, `#integrity`, `#LG`, `#TV`
 
 ---
 
 <a id="item-15"></a>
-## [英伟达因出口管制停止向中国运送高端显卡](https://www.techpowerup.com/355841/nvidia-halts-rtx-pro-5500-and-rtx-pro-6000d-shipments-to-china) ⭐️ 6.5/10
+## [Gemini Decision 2](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/) ⭐️ 7.0/10
 
-英伟达已正式停止向中国销售四款高端专业显卡，包括 L20、RTX PRO 5000、RTX PRO 5500 和 RTX PRO 6000D，以遵守美国出口管制规定。这一决定影响了自九月上市以来就受到限制的新款 RTX PRO 5500，该显卡配备 84 GB GDDR7 显存。 此举严重限制了中国 AI 实验室和研究人员获取高端计算资源的能力，他们依赖英伟达的软件栈进行模型训练和推理。这种突然的停售且无明确恢复时间表的决定，可能会加速中国向国产芯片替代方案的转变，并改变全球 AI 发展的格局。 被禁运的 RTX PRO 5500 配备了拥有 21,760 个 CUDA 核心的 GB202 芯片，以及提供约 1,398 GB/s 带宽的 416 位内存总线。此前，较低规格的 SKU 被允许销往中国，但英伟达目前停止了所有这些列出的高端卡片的销售，且未表明何时或是否恢复出口。
+Google releases Gemini Decision 2, a specialized model that the Hacker News community tests on niche tasks like Latin grammar analysis and coin identification, highlighting its strong performance on out-of-distribution problems compared to other models.
 
-rss · TechPowerUp News · 12月15日 17:13
+hackernews · ravenical · 12月15日 22:07 · [社区讨论](https://news.ycombinator.com/item?id=50911482)
 
-**背景**: 自 2022 年以来，美国的出口管制一直在收紧，以限制中国获取先进的半导体技术，特别是用于 AI 应用的技术。GB202 GPU 是英伟达 Blackwell 微架构的一部分，它是 Hopper 和 Ada Lovelace 的继任者，专为高性能专业和 AI 工作负载设计。RTX PRO 5500 采用台积电 5nm 工艺制造，其 CUDA 核心数量与消费级 GeForce RTX 5090 相同，但为专业用途提供了更多的显存。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://en.wikipedia.org/wiki/United_States_New_Export_Controls_on_Advanced_Computing_and_Semiconductors_to_China">United States New Export Controls on Advanced Computing and ...</a></li>
-<li><a href="https://www.techpowerup.com/gpu-specs/nvidia-gb202.g1072">NVIDIA GB202 GPU Specs | TechPowerUp GPU Database</a></li>
-<li><a href="https://en.wikipedia.org/wiki/Blackwell_(microarchitecture)">Blackwell (microarchitecture) - Wikipedia</a></li>
-
-</ul>
-</details>
-
-**标签**: `#GPU`, `#NVIDIA`, `#Export Controls`, `#Geopolitics`, `#Hardware`
+**标签**: `#AI-Models`, `#Google`, `#Gemini`, `#NLP`, `#Evaluation`
 
 ---
 
 <a id="item-16"></a>
-## [瑞萨 850 亿日元收购夏普龟山二号工厂](https://www.techpowerup.com/355831/renesas-to-acquire-sharps-kameyama-plant-no-2-and-begin-exploring-collaboration) ⭐️ 6.5/10
+## [Way faster lossless compression with LLMs](https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/) ⭐️ 7.0/10
 
-瑞萨电子已同意以 850 亿日元收购夏普龟山二号工厂，以扩大其半导体制造能力。两家公司还将探索在面向 AI 数据中心的下一代电源技术方面开展合作。 该交易涉及位于三重县龟山市的土地、建筑物及配套设施。瑞萨将专门利用该场地生产功率半导体，以支持长期客户供应。
+This article demonstrates that using a lightweight LLM combined with arithmetic coding can achieve faster lossless compression than traditional methods, sparking a detailed community debate on the practicality and fair comparison of LLM-based compression techniques.
 
-rss · TechPowerUp News · 12月15日 13:21
+hackernews · fzliu · 12月16日 01:42 · [社区讨论](https://news.ycombinator.com/item?id=50913660)
 
-**背景**: AI 数据中心需要更多电力，从而增加了对管理电压转换和效率的功率半导体的需求。夏普的龟山工厂是日本的半导体制造基地，因此成为扩大产能的战略资产。
-
-**标签**: `#Semiconductors`, `#Corporate News`, `#AI Infrastructure`, `#Power Electronics`, `#Supply Chain`
+**标签**: `#Compression`, `#LLM`, `#Algorithms`, `#Systems`
 
 ---
 
 <a id="item-17"></a>
-## [2026 年主要云服务商 CXL 内存池化的现状](https://www.tomshardware.com/pc-components/dram/the-cxl-state-of-play-in-2026-ddr4-returns-to-servers-no-certified-switches-yet-and-memory-pooling-limited-to-one-confirmed-deployment) ⭐️ 6.5/10
+## [AMD 详述 Radeon RX 7000 vBIOS 更新背后的安全漏洞](https://www.techpowerup.com/355850/amd-details-security-flaws-behind-radeon-rx-7000-vbios-updates) ⭐️ 6.5/10
 
-CXL 内存扩展技术已在 Meta 投入生产，目前正处于微软的预览阶段。阿里云则在其有限发布的池化内存方案中提供该技术，凸显了主要云服务商之间采用情况的不均衡。 这一现状更新对于系统工程师而言非常重要，因为它清晰地评估了当前内存池化技术的实际应用状况。它指出，尽管大型科技公司已开始早期采用，但更广泛的生态系统仍面临阻碍大规模部署的关键瓶颈。 当前面临的一个主要挑战是缺乏经过认证的 CXL 交换机，这构成了基础设施扩展的关键瓶颈。因此，实际的内存池化在当前生态系统中仍仅限于已确认的一处部署。
+AMD 公开披露了 Radeon RX 7000 GPU 的安全漏洞详情，包括视频引导加载程序中的关键输入验证漏洞以及安全处理器中的相关问题。
 
-rss · Tom's Hardware · 12月15日 22:11
+rss · TechPowerUp News · 12月15日 21:31
 
-**背景**: 计算快速链路（CXL）是一种开放互连协议，允许 CPU 高效访问和管理外部或池化内存设备。与仅限于单个处理器内存的传统架构不同，CXL 旨在跨多台服务器创建共享内存池，从而为云和数据中心环境提供灵活的资源分配。
-
-**标签**: `#CXL`, `#Memory Pooling`, `#Hardware`, `#Cloud Infrastructure`, `#Computer Architecture`
+**标签**: `#AMD`, `#GPU Security`, `#Vulnerability Disclosure`, `#Radeon RX 7000`, `#Firmware`
 
 ---
 
 <a id="item-18"></a>
-## [美国核实验室在五角大楼禁令前使用中国 3D 打印机](https://www.tomshardware.com/3d-printing/us-nuclear-weapons-lab-is-using-china-made-bambu-lab-3d-printers-ahead-of-pentagon-ban-raises-questions-about-3d-printer-maker-bambu-lab-at-los-alamos-ahead-of-pentagon-ban-dod-also-sought-75-chinese-3d-printers-in-september) ⭐️ 6.5/10
+## [Windows 11 26H2 可能是最后一个支持传统 BIOS 模式的版本](https://www.techpowerup.com/355843/windows-11-26h2-could-be-the-last-version-to-run-in-legacy-bios-mode) ⭐️ 6.5/10
 
-有报道称，美国核武器实验室在五角大楼即将实施类似硬件禁令之前，正在积极使用中国制造的 Bambu Lab 3D 打印机。这种使用情况引发了关于出口管制指令在关键政府研究机构中严格执行程度的质疑。 在敏感的核研究中使用外国制造的工具，凸显了国家安全政策与政府实验室采用的实际工程工作流程之间的巨大差距。这种情况暴露了美国关键国防基础设施中潜在的供应链漏洞和合规风险。 据 Fox News 报道，这些打印机被用于美国能源部设施中涉及受控出口信息的项目。五角大楼最近也曾寻求购买数十台中国 3D 打印机，这凸显了采购需求与地缘政治禁令之间的复杂矛盾。
+微软宣布 Windows 11 26H2 将是最后一个支持传统 BIOS 启动的版本，下一代 Windows 11 和 Windows Server 将彻底移除传统引导组件。这意味着未来版本将严格要求使用 UEFI 启动，并停止支持 Hyper-V 第一代虚拟机及兼容性支持模块 (CSM)。 此举将影响大量仍依赖传统 BIOS 启动的旧硬件和传统虚拟化环境，迫使用户升级其硬件或固件以支持 UEFI。这代表了针对旧技术的重大清理工作，旨在通过强制使用支持安全启动 (Secure Boot) 的现代 UEFI 系统来提升系统安全性。 这一变更将率先出现在 2026 年 1 月初的 Windows Insider 预览版中，但目前尚未公布最终纯 UEFI 版本的官方发布日期。与以往用户可以绕过 UEFI 要求的版本不同，这次用于传统 BIOS 的启动代码将被彻底移除，使得任何绕过方法均永久失效。
 
-rss · Tom's Hardware · 12月15日 15:35
+rss · TechPowerUp News · 12月15日 20:09
 
-**背景**: Bambu Lab 是一家高性能桌面 3D 打印机的领先制造商，凭借其速度和高性价比相比传统专业硬件而广受欢迎。美国国防部已发布指令，禁止或限制在敏感环境中使用来自特定外国对手（如中国）的技术，以防止数据窃取或破坏。这些政策越来越多地应用于商业现货（COTS）硬件，而不仅仅是传统军事装备。
+**背景**: UEFI (统一可扩展固件接口) 是取代传统 BIOS 的现代标准，旨在提供更安全和灵活的启动环境。传统 BIOS 系统通过现代主板上的兼容性支持模块 (CSM) 进行引导，该模块用于模拟旧的 BIOS 环境。Hyper-V 第一代是微软虚拟化软件中较旧的虚拟机类型，用于模拟传统 BIOS，而第二代则原生以 UEFI 模式启动。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://www.foxnews.com/politics/chinese-3d-printers-us-nuclear-weapons-lab-pentagon-ban-foreign-tech-looms">US nuclear lab used Chinese - made Bambu 3D printers for... | Fox News</a></li>
+<li><a href="https://www.vinchin.com/vm-tips/hyper-v-vm-generation-1-or-2.html">Hyper - V Generation 1 vs . Generation 2 : What’s the... | Vinchin Backup</a></li>
+<li><a href="https://www.wikihow.com/Csm-Support">What is CSM Support , and Should it Be Enabled or Disabled?</a></li>
+<li><a href="https://www.cloudspress.com/bios-vs-uefi-what-is-the-difference-between-bios-and-uefi/">BIOS vs UEFI : Key Differences , GPT, Secure Boot , and Windows 11</a></li>
 
 </ul>
 </details>
 
-**标签**: `#3D Printing`, `#Geopolitics`, `#Hardware Supply Chain`, `#Nuclear Research`, `#Tech Policy`
+**标签**: `#Windows 11`, `#UEFI`, `#Legacy BIOS`, `#Microsoft`, `#Virtualization`
 
 ---
 
 <a id="item-19"></a>
-## [Samsung reportedly fast-tracks 48GB HBM4E to March 2027](https://www.tomshardware.com/pc-components/dram/samsung-reportedly-fast-tracks-48gb-hbm4e-to-march-2027-second-straight-head-start-over-sk-hynix-despite-nvidias-reported-rubin-ultra-cuts) ⭐️ 6.5/10
+## [受 AI 硬件短缺影响，Backblaze 被迫采购 96%的 20TB 以上硬盘](https://www.tomshardware.com/pc-components/storage/cloud-backup-firm-backblaze-forced-into-buying-hefty-20tb-hdds-by-ai-fuelled-hardware-shortages-96-percent-of-its-17-320-were-20tb-or-larger-in-q3) ⭐️ 6.5/10
 
-Samsung has reportedly accelerated the mass production of its 48GB HBM4E memory to March 2027, gaining a lead over competitors like SK Hynix.
+云存储公司 Backblaze 报告称，AI 引发的硬件短缺迫使其在第三季度采购的硬盘中有 96% 为 20TB 或更大容量。 这表明 AI 数据中心扩张已对企业和消费级存储供应链产生实质影响，从而影响到主要云提供商的定价和采购策略。 Backblaze 表示，他们原本也在向更大容量的硬盘过渡，但短缺情况超出了最初的采购计划。
 
-rss · Tom's Hardware · 12月15日 11:35
+rss · Tom's Hardware · 12月16日 10:46
 
-**标签**: `#HBM`, `#Samsung`, `#Memory`, `#AI Hardware`, `#Semiconductors`
+**背景**: Backblaze 是一家使用大量硬盘进行数据备份的云存储公司。AI 基础设施的快速增长推高了对大容量存储的需求，导致市场上硬盘短缺。
+
+**标签**: `#hardware-shortage`, `#storage`, `#ai-impact`, `#supply-chain`, `#backblaze`
 
 ---
 
 <a id="item-20"></a>
-## [Show HN: Dedalus Machines – Putting the E back in EC2](https://news.ycombinator.com/item?id=50905886) ⭐️ 6.0/10
+## [爱好者使用大语言模型预测神秘的俄罗斯 UVB-76 广播](https://www.tomshardware.com/tech-industry/artificial-intelligence/hobbyist-cracks-predicting-russian-cold-war-era-doomsday-radio-using-ai-llms-absorbed-3-759-logged-messages-and-1986-soviet-manual-but-message-meanings-remain-obscured) ⭐️ 6.5/10
 
-Dedalus Machines offers a serverless infrastructure service that uses dedicated VMs with persistent filesystems and auto-scaling to provide a more flexible alternative to traditional serverless platforms like AWS Lambda.
+一名国防技术专家利用基于 3759 条历史记录和 1986 年苏联手册训练的大语言模型，尝试预测俄罗斯 UVB-76 电台的广播。 这展示了 AI 在低数据、模糊的信号情报环境中进行模式识别的创造性应用。 尽管 AI 模型吸收了海量的历史数据和手册，但 UVB-76 广播的实际含义仍然完全成谜。
 
-hackernews · windsor · 12月15日 15:10
+rss · Tom's Hardware · 12月15日 15:03
 
-**标签**: `#Serverless`, `#Cloud Infrastructure`, `#VMs`, `#Storage`, `#DevOps`
+**背景**: UVB-76 常被称为“末日广播”，是俄罗斯的一个电台，自冷战时期起以播放持续且神秘的等幅正弦波而闻名。
+
+**标签**: `#LLM`, `#Signal Intelligence`, `#UVB-76`, `#Applied AI`, `#Cybersecurity`
 
 ---
