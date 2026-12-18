@@ -5,441 +5,431 @@ date: 2026-12-18
 lang: zh
 ---
 
-> 从 95 条内容中筛选出 20 条重要资讯。
+> 从 90 条内容中筛选出 20 条重要资讯。
 
 ---
 
-1. [台积电将在得克萨斯州建设 226 亿美元的 2 纳米晶圆厂](#item-1) ⭐️ 9.5/10
-2. [Mistral 5 Nano 和 Flash 发布高效能大模型](#item-2) ⭐️ 9.0/10
-3. [三星宣布追加 1000 亿美元德州半导体投资](#item-3) ⭐️ 9.0/10
-4. [Anthropic 与 Arm 开放 MHS 标准赋能 AI 硬件智能体](#item-4) ⭐️ 9.0/10
-5. [美光斥资 250 亿美元在纽约建设 HBM 先进封装工厂](#item-5) ⭐️ 8.5/10
-6. [三星扩建得州泰勒半导体厂区，新增三座晶圆厂](#item-6) ⭐️ 8.5/10
-7. [中国媒体称潜在美半导体合作未经证实](#item-7) ⭐️ 8.5/10
-8. [Keycloak 认证绕过漏洞可致账户接管](#item-8) ⭐️ 8.0/10
-9. [OpenCode v2.6.0 使用 Rust 驱动的 Rune 框架替换 Electron](#item-9) ⭐️ 8.0/10
-10. [1Password 自动填充通过浏览器扩展泄露 PII 和部分卡号](#item-10) ⭐️ 8.0/10
-11. [Magnolia 在欧洲上线，提供免费后量子证书服务](#item-11) ⭐️ 8.0/10
-12. [Anthropic 发布 AI 生成的生物假设及一亿美元资助](#item-12) ⭐️ 8.0/10
-13. [BX3D 引擎在 NES 硬件上实现功能性 3D 图形](#item-13) ⭐️ 8.0/10
-14. [光互连为 AI 硬件带来严峻生产测试挑战](#item-14) ⭐️ 8.0/10
-15. [AI 加速 AMD 和三星的芯片流片前建模](#item-15) ⭐️ 8.0/10
-16. [共享盲区限制了多模型 AI 验证的可靠性](#item-16) ⭐️ 8.0/10
-17. [意法半导体收购 Almae 以扩大 AI 光连接所需的磷化铟产能](#item-17) ⭐️ 8.0/10
-18. [Nordic 半导体在其所有无线 MCU 产品线中集成 NPU 功能](#item-18) ⭐️ 8.0/10
-19. [美国商务部长卢特尼克预计艾莉斯黄即将被起诉](#item-19) ⭐️ 8.0/10
-20. [蓝源公司获 100 亿美元 A 轮资金加速新格伦火箭发展](#item-20) ⭐️ 8.0/10
+1. [台积电在 IEDM 2026 上详细介绍 A14 纳米片架构与 3D 集成](#item-1) ⭐️ 10.0/10
+2. [华为要求客户自带 HBM 内存 应对英伟达发货暂停](#item-2) ⭐️ 9.5/10
+3. [男子利用 AI 内存涨价潮从电竞酒店盗窃 70 余根内存条](#item-3) ⭐️ 9.3/10
+4. [谷歌发布兼顾速度与智能的 Gemini Helium 模型](#item-4) ⭐️ 9.0/10
+5. [Anthropic 发布专注于形式化验证的编程语言 Rattle](#item-5) ⭐️ 9.0/10
+6. [Mistral 5 Nano 和 Flash 模型发布](#item-6) ⭐️ 9.0/10
+7. [台积电计划在得克萨斯州建设 226 亿美元 2 纳米晶圆厂](#item-7) ⭐️ 8.5/10
+8. [TP-Link 更名为 Arqorem 试图规避美国路由器禁令](#item-8) ⭐️ 8.5/10
+9. [英伟达转向租赁模式以遏制对华走私](#item-9) ⭐️ 8.5/10
+10. [美光将在纽约州建设 250 亿美元 HBM 封装工厂](#item-10) ⭐️ 8.5/10
+11. [OpenAI 发布 GPT-Live-1.2，支持全双工视频与音频功能](#item-11) ⭐️ 8.0/10
+12. [对 AI 基准测试缺陷的批评及替代评估指标](#item-12) ⭐️ 8.0/10
+13. [NoModem 在 5 美元 ESP32-S3 芯片上实现软件定义 LTE 通信](#item-13) ⭐️ 8.0/10
+14. [IEDM 2026 分析 AI 驱动的新一代半导体架构](#item-14) ⭐️ 8.0/10
+15. [华硕在商用 PC 硬件信任根中集成 NIST ML-DSA 后量子密码学](#item-15) ⭐️ 7.5/10
+16. [国产存储产能爬坡，中国超大规模客户重新谈判长期采购承诺](#item-16) ⭐️ 7.5/10
+17. [参议院银行委员会就芯片走私案传唤英伟达高层](#item-17) ⭐️ 7.5/10
+18. [开源 Ilogs 工具利用微调大模型压缩 AI 智能体日志](#item-18) ⭐️ 7.5/10
+19. [美国商务部长卢特尼克称走私的英伟达芯片源自戴尔和超微](#item-19) ⭐️ 7.5/10
+20. [全球十大 IC 设计公司 2026 年第三季度营收同比增长 81%](#item-20) ⭐️ 7.0/10
 
 ---
 
 <a id="item-1"></a>
-## [台积电将在得克萨斯州建设 226 亿美元的 2 纳米晶圆厂](https://www.tomshardware.com/tech-industry/semiconductors/tsmc-announces-a-usd22-6-billion-2nm-capable-fab-in-texas-third-tsmc-us-facility-is-around-30-miles-from-elon-musks-terafab) ⭐️ 9.5/10
+## [台积电在 IEDM 2026 上详细介绍 A14 纳米片架构与 3D 集成](https://semiwiki.com/semiconductor-manufacturers/tsmc/377503-tsmcs-a14-at-iedm-2026-smaller-sram-and-finer-pitch-3d-integration/) ⭐️ 10.0/10
 
-台积电宣布计划在得克萨斯州布拉斯县建设一座新的 2 纳米能力晶圆厂，这是其在美国建设的第三座工厂。该项目的总投资额约为 226 亿美元，并将创造 2000 多个专业就业岗位。 这项重大投资正在加速将先进半导体制造向美国转移，从而增强供应链的韧性和美国的技术主权。它也加强了台积电在美国的本土布局，这对于满足苹果和英伟达等美国客户的需求至关重要。 台积电已经启动土地购买并订购了定制设备，表明工程在技术上已经启动。得克萨斯州的新工厂距离埃隆·马斯克提议的“千兆工厂”约 30 英里，凸显了该地区正在形成的密集半导体开发集群。
+台积电在 IEDM 2026 上展示了其 1.4 纳米级别的 A14 CMOS 工艺平台，重点介绍了第二代纳米片晶体管及 NanoFlex Pro 标准单元架构的进步。此次演示着重展示了更小的静态随机存取存储器 (SRAM) 单元间距，以及专为高性能计算和 AI 加速器设计的更细间距 3D 集成技术。 随着 AI 工作负载推动对计算密度的指数级需求，台积电的 A14 平台是下一代高性能加速器和移动 SoC 的关键使能技术。SRAM 结构及 3D 集成技术的改进对于在 2 纳米以下节点管理功耗和维持性能至关重要。 A14 平台通过优化第二代纳米片晶体管设计及缩小 SRAM 单元间距来针对高性能计算和 AI 领域。更精细间距的 3D 集成允许实现更高效的垂直堆叠，这对突破先进 CMOS 工艺中二维缩放的极限至关重要。
 
-rss · Tom's Hardware · 12月17日 11:25
+rss · SemiWiki · 12月18日 14:00
 
-**背景**: 台积电（TSMC）是全球领先的先进逻辑芯片代工企业，在最具前沿性的制造工艺节点上占据近乎垄断的地位。“2 纳米”是指下一代芯片架构，相比目前的 3 纳米工艺，它在性能和能效上均有提升。美国政府和各州为吸引这些晶圆厂落户，提供了财务激励措施，以降低芯片短缺的风险。
+**背景**: 国际电子器件会议（IEDM）是每年报告半导体器件物理和制造突破的最重要会议。全环绕栅极（GAA）纳米片晶体管是从传统 FinFET 架构向更先进制程转变的关键，它允许栅极完全环绕沟道以实现更好的静电控制。3D 集成技术通过垂直堆叠芯片来提高密度和性能，以解决有限芯片面积下的限制。
 
-**标签**: `#semiconductors`, `#manufacturing`, `#TSMC`, `#supply-chain`, `#geopolitics`
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/International_Electron_Devices_Meeting">International Electron Devices Meeting - Wikipedia</a></li>
+<li><a href="https://atomfair.com/semiconductor/gate-all-around-nanosheet-transistors-sub-3nm-scaling/">Gate-All-Around Nanosheet Transistors : Sub-3nm Guide</a></li>
+
+</ul>
+</details>
+
+**标签**: `#Semiconductors`, `#TSMC`, `#IEDM 2026`, `#Nanotechnology`, `#AI Hardware`
 
 ---
 
 <a id="item-2"></a>
-## [Mistral 5 Nano 和 Flash 发布高效能大模型](https://mistral.ai/news/mistral-5/) ⭐️ 9.0/10
+## [华为要求客户自带 HBM 内存 应对英伟达发货暂停](https://www.tomshardware.com/tech-industry/semiconductors/chinas-huawei-asks-customers-to-bring-their-own-hbm-memory-as-nvidia-pauses-shipments-targets-2-million-ai-chip-deliveries-but-chinas-homegrown-hbm3e-production-only-enough-for-800-000) ⭐️ 9.5/10
 
-Mistral 发布了 Mistral 5 Nano 和 Flash 模型，这些是高效能的大语言模型，在基准测试中取得了优异的结果。与该公司之前的模型相比，新模型在网络安全和数据分析能力上实现了重大提升。 此次发布通过提供成本低、速度快且可在有限硬件上本地运行的模型，极大增强了 Mistral 的价值主张。通过以较低的成本实现强劲性能，这使 Mistral 在与其它 AI 实验室的竞争中更具优势。 Mistral 5 Flash 在数据分析考试中获得了“A”级评价，超越了其价位段竞争对手如 Haiku 5.5 和 DeepSeek V4.1 Flash。此外，Nano 模型支持在 DGX Spark 等设备上运行，采用 5 位或 6 位量化，并具备较大的上下文窗口。
+由于国内生产受限，华为已开始要求部分客户为其 AI 处理器提供自带的 HBM 内存芯片。这一战略举措正值其主要竞争对手英伟达暂停向中国大陆出口合规 AI 芯片之际。 这一进展凸显了阻碍中国 AI 基础设施建设的严重供应链瓶颈，尤其是缺乏大批量的 HBM3e 内存产能。它揭示了随着出口管制与国内自给自足 efforts 的碰撞，美中半导体生态脱钩正在加深。 尽管据报国内产能仅能满足需求的一小部分（约为 200 万目标中的 80 万），但使用 HBM3e 表明中国的本地内存制造正在追赶先进的内存标准。客户自备内存的要求将物流和财务负担转嫁给了华为 AI 硬件的买家。
 
-hackernews · terramex · 12月17日 18:33 · [社区讨论](https://news.ycombinator.com/item?id=50940325)
+rss · Tom's Hardware · 12月18日 13:20
 
-**背景**: Mistral AI 是一家领先的人工智能实验室，以开发高效且高性能的大语言模型而闻名。该公司一直努力追赶顶级竞争对手，而 Mistral 5 系列代表了其在参数效率和综合能力上的重大飞跃。
+**背景**: HBM（高带宽内存）对于处理海量数据工作负载的高性能 AI 加速器而言，是一种关键的 3D 堆叠内存标准。HBM3e 是这一技术的先进版本，与前代相比提供了显著更高的带宽和容量。英伟达等其他美国公司面临严格的出口管制，导致全球芯片分配格局的变动，并给中国国内供应链带来压力。
 
-**社区讨论**: 社区成员对相比之前版本的重大改进感到兴奋，特别是称赞其参数效率和高网络安全分数，使其非常适合全天候安全扫描。不过，一些用户指出，虽然性能有所提升，但与其他提供商的顶级模型相比，它仍未完全达到帕累托前沿。
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/High_Bandwidth_Memory">High Bandwidth Memory - Wikipedia</a></li>
+<li><a href="https://www.micron.com/products/memory/hbm/hbm3e">HBM3E - Micron Technology, Inc.</a></li>
+<li><a href="https://alfw.ai/article/nvidia-halts-china-compliant-chip-shipments/">Reuters: Nvidia Pauses China Shipments of Compliant Chips | alfw. ai</a></li>
 
-**标签**: `#Mistral`, `#LLM`, `#AI-Models`, `#Benchmarks`
+</ul>
+</details>
+
+**标签**: `#semiconductors`, `#AI`, `#Huawei`, `#HBM`, `#supply-chain`
 
 ---
 
 <a id="item-3"></a>
-## [三星宣布追加 1000 亿美元德州半导体投资](https://www.electronicsweekly.com/news/business/samsung-to-invest-another-100bn-in-texas-2026-12/) ⭐️ 9.0/10
+## [男子利用 AI 内存涨价潮从电竞酒店盗窃 70 余根内存条](https://www.solidot.org/story?sid=86200) ⭐️ 9.3/10
 
-三星宣布计划向德克萨斯州追加投资 1000 亿美元，以扩展其尖端芯片制造和先进封装能力。这一宣布使该公司在德州的半导体总投资额达到 1330 亿美元，包括再建设三个芯片晶圆厂。 这一巨额投资标志着先进半导体制造的重大战略转变，旨在巩固美国供应链并满足来自人工智能、国防和汽车领域的激增需求。它通过培育下一代芯片技术的强大本土生态系统，强化了美国政府减少依赖亚洲代工厂的努力。 该扩展专门针对尖端工艺节点和先进封装技术，这两者是现代 AI 加速器和高性能计算的关键瓶颈。新工厂将是泰勒德克萨斯州一个更大的半导体集群的一部分，该集群已包含一座在建的旗舰工厂。
+湖北宜城警方抓获一名男子，其从 3 家电竞酒店偷走 70 余根电脑内存条，并通过线上平台售出大部分，非法获利 4 万余元。酒店后台异常预警发现 44 台电脑内存被偷，从而揭开了这起长期未被察觉的盗窃案。 该案件直观反映了 AI 热潮引发的内存短缺和价格飞涨，即使是少量二手内存条也成了流动性极高的高价值黑市商品，从而催生了这种特殊的盗窃犯罪模式。 嫌疑人每次仅拆下一根内存条以避开后台警报，且偷窃行为持续时间长。目前警方追回了 20 根内存条，嫌疑人魏某因涉嫌盗窃罪被刑事拘留，其余内存条均被转卖。
 
-rss · Electronics Weekly · 12月17日 06:16
+rss · Solidot · 12月18日 05:54
 
-**背景**: 随着缩小晶体管带来的收益递减，先进的芯片封装已成为将数十个组件整合到模块中以提升性能的关键技术。半导体制造需要极高的资本投入，需要使用来自 ASML 等供应商的数十亿美元专用机械来生产具有纳米级特征的芯片。
+**背景**: 由于 AI 模型对算力的高需求，全球半导体制造商将产能转移至高带宽内存（HBM），导致标准 DDR 内存条严重短缺和价格暴涨。这使得原本通常被丢弃或低价出售的电脑零部件，变成了利欲熏心的盗窃者和二手市场转售者的高价值目标。
 
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html">Samsung ups Texas investment and will build three more chip fabs</a></li>
-<li><a href="https://www.basenor.com/blogs/news/samsung-expanding-texas-chip-factory-to-build-teslas-ai6-hw6">Samsung Expanding Texas Chip Factory to Build Tesla's AI6 HW6</a></li>
-<li><a href="https://indianexpress.com/article/technology/artificial-intelligence/how-a-niche-technology-became-a-choke-point-for-ai-10761049/">How a niche technology became a choke point... - The Indian Express</a></li>
-
-</ul>
-</details>
-
-**标签**: `#Semiconductors`, `#Manufacturing`, `#Business News`, `#Texas`, `#Advanced Packaging`
+**标签**: `#security`, `#vulnerability`, `#cisco`, `#zero-day`
 
 ---
 
 <a id="item-4"></a>
-## [Anthropic 与 Arm 开放 MHS 标准赋能 AI 硬件智能体](https://www.electronicsweekly.com/news/business/anthropic-arm-standardising-on-mhs-open-source-agents-for-hardware-2026-12/) ⭐️ 9.0/10
+## [谷歌发布兼顾速度与智能的 Gemini Helium 模型](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/) ⭐️ 9.0/10
 
-Anthropic、Arm 与 HHMI Janelia 研究中心共同将模型硬件标准（MHS）开源，该共享规范使人工智能智能体能够通过单一标准化驱动程序安全地发现并操作物理设备。 通过开源由 Anthropic、Arm 和 Janelia 共同开发的标准，MHS 项目大幅降低了硬件开发者将 AI 智能体集成到显微镜、机械臂等设备中的门槛，从而推动科学研究和高级制造领域中自主系统的普及。 MHS 使人工智能智能体能够通过单一标准接口发现、读取以及安全操作激光器、液体处理设备和机械臂等物理设备。
+谷歌推出了名为 Gemini Helium 的新模型层级，该层级专门针对速度与智能的平衡进行了优化。 此次发布表明谷歌正采用部署多个专业模型层级的策略，以满足企业和消费者的多样化需求。 该模型的速度与智能特性使其非常适合对延迟敏感的工作负载，例如长时程多智能体任务。
 
-rss · Electronics Weekly · 12月17日 06:15
+hackernews · _hmj · 12月18日 16:33 · [社区讨论](https://news.ycombinator.com/item?id=50953587)
 
-**背景**: MHS 最初于 2026 年 8 月作为研究预览版推出，旨在解决科学实验室和高级制造商面临的由 AI 智能体操作物理设备带来的安全性与兼容性问题。HHMI Janelia 研究中心是一家知名的神经科学研究机构，长期以来一直倡导在科学应用中采用开源硬件，为此合作标准的建立奠定了坚实基础。
+**背景**: Gemini 是谷歌开发的大型语言模型系列。
 
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://www.modelhardwarestandard.com/">Model Hardware Standard</a></li>
-<li><a href="https://www.anthropic.com/news/model-hardware-standard-research-preview">Previewing the Model Hardware Standard \ Anthropic</a></li>
-<li><a href="https://www.janelia.org/janelia-open-source-hardware">Janelia Open-Source Hardware | Janelia Research Campus</a></li>
+**社区讨论**: 社区讨论了模型发布的快速节奏，以及由于命名规则复杂导致追踪众多模型时的困难。
 
-</ul>
-</details>
-
-**标签**: `#AI-Agents`, `#Hardware`, `#Standards`, `#Open-Source`
+**标签**: `#AI/ML`, `#Large Language Models`, `#Google AI`, `#Model Releases`, `#Industry Trends`
 
 ---
 
 <a id="item-5"></a>
-## [美光斥资 250 亿美元在纽约建设 HBM 先进封装工厂](https://www.techpowerup.com/355908/micron-to-invest-usd-25-billion-in-marcy-new-york-for-its-first-u-s-advanced-packaging-site-for-high-bandwidth-memory) ⭐️ 8.5/10
+## [Anthropic 发布专注于形式化验证的编程语言 Rattle](https://github.com/anthropics/rattle) ⭐️ 9.0/10
 
-美光科技宣布在纽约州马西市投资 250 亿美元，建设其首个美国高带宽内存（HBM）先进封装工厂。该设施将包含用于研发和大规模生产的洁净室空间，最终预计将创造约 18,000 个就业岗位。 这一重大资本支出确保了 HBM 这一 AI 与机器学习硬件基础设施关键组件的美国供应链能力。通过建立本土先进封装中心，美光分散了其制造布局，并加强了国内半导体生态系统。 马西工厂位于美光在纽约州克莱县建设的 1000 亿美元“超级工厂”50 英里以内。18,000 个总岗位中包括约 3,000 个美光直接就业岗位。
+Anthropic 发布了 Rattle，一种以形式化验证为核心的新编程语言，旨在确保由大语言模型编写的代码的正确性。该项目目前作为早期的研究产物发布，以收集社区反馈。 此次发布意义重大，因为它试图弥合 AI 生成代码与关键软件可靠性之间的差距，这是自动化编程扩展时备受关注的核心问题。这也表明大型 AI 实验室正在战略性地支持经过验证的软件开发。 该语言包含一个精化定理，尽管社区审阅者指出，关于具体假设（如公平性概念）的文档目前仅限于列举不支持的示例。创造者表示，该项目的目的是早期分享而非最终部署。
 
-rss · TechPowerUp News · 12月17日 18:10
+hackernews · guybedo · 12月18日 16:15 · [社区讨论](https://news.ycombinator.com/item?id=50953345)
 
-**背景**: 高带宽内存（HBM）是一种高速内存技术，对于加速人工智能和机器学习芯片的性能至关重要。先进封装是关键制造流程，将这些内存芯片与中央处理器集成为高效系统。此项投资符合行业内将半导体生产本土化至美国的更广泛趋势。
+**背景**: 形式化验证是一种通过数学方法证明程序是否符合特定规范的技术，通常无需实际执行程序。它传统上被用于航空航天和硬件设计等对安全性要求极高的系统中。
 
-**标签**: `#Semiconductors`, `#HBM`, `#Manufacturing`, `#Micron`, `#AI Infrastructure`
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Formal_verification">Formal verification - Wikipedia</a></li>
+
+</ul>
+</details>
+
+**社区讨论**: 创造者 Ben Driscoll 和 Rohan Yadav 积极参与了讨论，邀请反馈并招募人才。一些开发者质疑形式化验证是否是对 AI 进步的一种长期对冲手段，另一些人则指出文档存在空白，使得评估该工具当前的适用性变得困难。
+
+**标签**: `#programming-languages`, `#formal-verification`, `#anthropic`, `#software-engineering`, `#systems-research`
 
 ---
 
 <a id="item-6"></a>
-## [三星扩建得州泰勒半导体厂区，新增三座晶圆厂](https://www.tomshardware.com/tech-industry/semiconductors/samsung-expands-taylor-texas-site-to-five-fabs-in-up-to-usd133-billion-plan-adds-2nm-and-below-logic-hbm-base-dies-and-packaging-support) ⭐️ 8.5/10
+## [Mistral 5 Nano 和 Flash 模型发布](https://mistral.ai/news/mistral-5/) ⭐️ 9.0/10
 
-三星宣布计划在德克萨斯州泰勒市扩展其半导体制造园区，新增三座晶圆厂。此次扩建将把公司在该州的总投资额提高至最高 1330 亿美元。 这一巨额资金投入加强了关键半导体在美国的供应链安全性，并对台积电等全球芯片巨头构成极大的竞争压力。它标志着三星向北美地区推进先进制程生产能力的战略性举措。 此次扩建具体包括 2 纳米及以下逻辑芯片、高带宽内存(HBM)基底晶圆以及封装支持等先进能力。最高 1330 亿美元的金融承诺标志着三星在得克萨斯州的既有投资目标有显著增加。
+Mistral AI 宣布发布 Mistral 5 Nano 和 Flash，这是与 NVIDIA 合作开发的超高效开源模型。这些新模型目前以灵活开放权重的许可协议形式提供预览版本。 该发布以比竞争对手显著更低的成本和尺寸提供前沿级性能，为生产级 AI 工作负载提供了极具成本效益的替代方案。这一转变允许开发者在普通硬件上运行能力出众的模型，降低了昂贵的云端订阅依赖，并通过本地部署提升了数据隐私。 Mistral 5 Flash 在 Artificial Analysis 网络安全指数上得分 65，而 Mistral 5 Nano 得分为 64，与顶级开源权重竞品持平。Flash 的每任务成本约为 0.60 美元，大致是 Kimi K3.1 Pro 等类似高性能模型成本的五分之一。
 
-rss · Tom's Hardware · 12月17日 13:05
+hackernews · terramex · 12月17日 18:33 · [社区讨论](https://news.ycombinator.com/item?id=50940325)
 
-**背景**: 得克萨斯州泰勒市已经是三星重要的制造基地，多年来一直在建设最先进的芯片工厂。2 纳米及以下逻辑指的是最先进的半导体制造节点，对于高性能人工智能和移动处理器至关重要。美国政府已大力鼓励国内芯片生产，以减少对外国供应链的依赖。
+**背景**: Mistral AI 是一家知名的欧洲实验室，以开发能与专有系统竞争的开放权重大语言模型而闻名。Artificial Analysis 是一个流行的平台，用于追踪人工智能模型在各项专业基准测试中的性能与成本效率。网络安全指数（Cyber Index）是一个专门评估模型在识别安全威胁和网络安全防御任务能力的指标。
 
-**标签**: `#Semiconductors`, `#Manufacturing`, `#Samsung`, `#Advanced Nodes`, `#Supply Chain`
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://mistral.ai/news/mistral-5/">Mistral 5. Nano and Flash</a></li>
+<li><a href="https://artificialanalysis.ai/articles/mistral-5-flash-and-nano">Mistral 5 Flash scores 40 on the Intelligence Index, the ...</a></li>
+
+</ul>
+</details>
+
+**社区讨论**: 社区成员对该发布评价极高，特别赞扬了模型在本地硬件上高效运行以实现自动化安全扫描和审计的能力。用户还强调了相比上一代 Mistral 模型的显著代际进步，指出 Flash 目前在数据分析等特定领域已处于性能前沿。
+
+**标签**: `#Mistral AI`, `#LLMs`, `#Model Release`, `#AI Benchmarks`, `#Generative AI`
 
 ---
 
 <a id="item-7"></a>
-## [中国媒体称潜在美半导体合作未经证实](https://www.tomshardware.com/tech-industry/semiconductors/chinese-state-media-claims-trump-is-open-to-expanding-chip-exports-no-u-s-confirmation-or-policy-changes-yet) ⭐️ 8.5/10
+## [台积电计划在得克萨斯州建设 226 亿美元 2 纳米晶圆厂](https://www.techpowerup.com/355909/tsmc-announces-plan-to-build-and-operate-an-advanced-semiconductor-fab-in-texas) ⭐️ 8.5/10
 
-中国官方媒体报道称华盛顿和北京已同意在半导体领域进行“合作”。然而，美方尚未发布任何官方确认，也未出现政策变更。 放宽半导体出口管制可能会显著影响全球科技供应链以及美中科技竞争。它与缓解持续芯片贸易战的更广泛努力直接相关。 所谓合作的细节尚不明确，且未获美方有关部门证实。这与最近就出口管制问题举行的参议院听证会形成对比，听证会上重点审查了芯片被非法转移至中国的相关问题。
+台积电宣布投资 226 亿美元，在得克萨斯州布拉斯县建设并运营一座先进的 2 纳米半导体晶圆厂，该计划获得美国政府及当地利益相关方的支持。 这项巨额投资通过在美国本土引入尖端 2 纳米制造技术，极大地增强了美国本土芯片供应链，同时创造超过 2,000 个高科技就业岗位。 该设施已启动建设，土地收购和长周期设备订购已开始进行，并将采用台积电最先进的 2 纳米技术生产晶圆。
 
-rss · Tom's Hardware · 12月17日 12:40
+rss · TechPowerUp News · 12月17日 18:23
 
-**背景**: 美国《出口管制改革法案》（ECRA）赋予总统出于国家安全原因控制两用物项出口管制的权力。对中国的半导体出口管制是一项重大的地缘政治和经济议题，旨在减少中国获取先进芯片制造设备的渠道，并限制其技术进步。
+**背景**: 2 纳米制程是继 3 纳米之后半导体制造的最新一代技术，具有更高的晶体管密度、速度和能效。晶圆制造涉及在硅晶圆上制造集成电路的复杂步骤，该过程通常集中在亚洲，这使得得克萨斯州的晶圆厂成为全球生产布局的显著转变。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://www.suerf.org/publications/suerf-policy-notes-and-briefs/modeling-semiconductor-export-restrictions-and-the-us-china-trade-conflict/">Modeling Semiconductor Export Restrictions and the US - China ...</a></li>
-<li><a href="https://edition.cnn.com/2026/12/17/politics/live-news/howard-lutnick-testimony-nvidia">Howard Lutnick testifies in Senate hearing on Nvidia chip exports to...</a></li>
+<li><a href="https://en.wikipedia.org/wiki/2_nm_process">2 nm process - Wikipedia</a></li>
+<li><a href="https://glasp.co/youtube/p5JQX1BvsDI">What Processes Are Involved in Semiconductor Wafer Fabrication ?</a></li>
 
 </ul>
 </details>
 
-**标签**: `#Semiconductors`, `#Geopolitics`, `#Trade Policy`, `#Chip Export`
+**标签**: `#Semiconductor`, `#TSMC`, `#Advanced Packaging`, `#Supply Chain`, `#Industry News`
 
 ---
 
 <a id="item-8"></a>
-## [Keycloak 认证绕过漏洞可致账户接管](https://nvd.nist.gov/vuln/detail/cve-2026-127227) ⭐️ 8.0/10
+## [TP-Link 更名为 Arqorem 试图规避美国路由器禁令](https://www.tomshardware.com/networking/routers/tp-link-systems-changes-name-to-arqorem-in-desperate-effort-to-skirt-us-router-ban-parent-company-cites-confusion-over-chinese-ties-for-rebrand) ⭐️ 8.5/10
 
-一个关键的认证绕过漏洞（编号为 CVE-2026-127227）允许攻击者通过利用 Keycloak 中可变会话属性的不当处理来接管账户。该漏洞在外部身份提供商返回成功响应时触发，导致非授权的状态被操纵。 作为广泛部署的开源身份提供商，该缺陷给众多企业和组织的单点登录基础设施带来了严重风险。被成功利用后，攻击者将能够绕过身份验证，并获取受保护应用的非授权管理员或用户级访问权限。 其根本原因涉及经典面向对象编程的陷阱，即包含自由格式字符串映射（authNotes）的会话对象是可变的。此外，在升级过程中，如果 EVENT_ENTITY 表过大，从旧版本迁移的运维人员将面临数据库锁定的风险。
+TP-Link Systems 已将其业务重新命名为 Arqorem。母公司表示，此举是由于外界对其与中国存在关联的认知产生混淆。 此举是试图规避美国对中国网络硬件监管限制的重要尝试。它凸显了影响科技供应链和监管格局的日益加剧的地缘政治紧张局势。 这种重新命名被视为一种绝望的努力，旨在规避针对 TP-Link 产品的美国路由器禁令。监管机构和竞争对手可能会将此视为试图规避既定的安全和合规标准的尝试。
 
-hackernews · mahmoudimus · 12月17日 20:44 · [社区讨论](https://news.ycombinator.com/item?id=50942394)
+rss · Tom's Hardware · 12月18日 16:30
 
-**背景**: Keycloak 是一个基于 Java 的开源身份与访问管理（IAM）系统，提供单点登录（SSO）、OAuth 2.0 和 OpenID Connect 联合身份认证服务。认证绕过漏洞是指一种安全缺陷，允许攻击者在未提供有效凭据的情况下访问系统或账户。
+**背景**: 美国政府一直就 TP-Link 与中国之间的关联进行调查并考虑实施禁令。联邦通信委员会和其他部门已就此问题工作了一年多，以解决外国制造网络设备带来的潜在安全风险。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://www.sentinelone.com/cybersecurity-101/identity-security/authentication-bypass/">What Is Authentication Bypass? Techniques & Examples</a></li>
-<li><a href="https://www.unidy.io/blog/keycloak">What Is Keycloak ? IAM and Single Sign-On Guide - Unidy</a></li>
+<li><a href="https://www.wired.com/story/us-government-foreign-made-router-ban-explained/">The US Ban on Foreign-Made Routers Gets Another Exception</a></li>
+<li><a href="https://arstechnica.com/tech-policy/2026/10/florida-sues-tp-link-claiming-it-hides-router-security-risks-and-links-to-china/">TP-Link problems in US grow amid FCC router ban and four ...</a></li>
 
 </ul>
 </details>
 
-**社区讨论**: 开发者们批评了 Keycloak 复杂的面向对象设计，指出可变的会话状态以及缺乏类型安全的传统企业级 Java 实践增加了攻击面。其他用户分享了关键的升级提示，警告庞大的 EVENT_ENTITY 表可能导致数据库锁定，并探讨了该软件庞大功能集是否值得其带来的复杂安全性隐患。
-
-**标签**: `#keycloak`, `#security-vulnerability`, `#identity-management`, `#java`, `#cve`
+**标签**: `#TP-Link`, `#Networking Hardware`, `#Regulation`, `#Supply Chain`, `#Routers`
 
 ---
 
 <a id="item-9"></a>
-## [OpenCode v2.6.0 使用 Rust 驱动的 Rune 框架替换 Electron](https://opencode.ai/changelog/v2.6.0) ⭐️ 8.0/10
+## [英伟达转向租赁模式以遏制对华走私](https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-will-charge-usd5-per-gpu-hour-to-rent-ai-servers-to-its-customers-instead-of-selling-them-to-curb-smuggling-to-china-cloud-providers-will-get-a-cut-of-usd3-per-hour-and-profit-sharing-above-usd8-but-nvidia-reportedly-retains-hardware-ownership) ⭐️ 8.5/10
 
-OpenCode v2.6.0 用原生 Rust 运行时 Rune 替换了基于 Electron 的外壳，实现了高达 100 倍的启动速度提升和 40% 的安装包体积缩减。该应用程序现在可在 macOS、Windows 和 Linux 上原生运行，并继续通过 WebGPU 在浏览器中访问。 此架构转变大幅降低了资源消耗——在 Windows 上 CPU 占用降至 40 MB，GPU 内存占 90 MB——使 AI 编程助手在低端硬件上更具可行性。通过结合原生操作系统特性和 Web 技术，它为跨平台桌面工具树立了新的性能基准。 独立分析指出，尽管官方宣称 100 倍提速，但在 Windows 预热环境下的实际基准测试显示，首帧绘制和输入就绪的速度提升约为 15 倍。该框架引入了“无头”功能，允许自动化代理在不进行人工交互的情况下渲染至 PNG 并操作 UI。
+英伟达正从直接销售硬件转向服务器租赁模式，以缓解出口管制风险，向客户收取每 GPU 小时 5 美元的费用。云服务商将获得该收入的 3 美元作为利润分成。 这一战略转变大幅降低了高端 AI 加速器被走私至中国的风险，并改变了全球 AI 基础设施供应链。它将英伟达的业务从资本设备销售转变为经常性服务收入模式。 定价结构设定为每 GPU 小时 5 美元，其中 3 美元分配给服务商，而据报英伟达保留物理硬件的所有权。该模式专门针对硬件转移问题，而非性能优化。
 
-hackernews · wondersky · 12月17日 15:01 · [社区讨论](https://news.ycombinator.com/item?id=50936753)
+rss · Tom's Hardware · 12月18日 13:52
 
-**背景**: Electron 是一个使用 Web 技术构建桌面应用的流行框架，但因其捆绑了 Chromium 浏览器而导致高内存占用和缓慢的启动速度而备受批评。Rune 是一个新的、采用 MIT 许可的 Rust UI 框架，通过 GPU 进行原生渲染，使开发者能够在 Rust 中编写跨平台一致的桌面应用程序。
+**背景**: 由于严格的美国出口管制，高性能 GPU 在销售至特定地区时面临限制，导致黑市转移的风险。硬件即服务（HaaS）允许厂商租赁基础设施，同时保持法律合规并对资产保持控制权。
 
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://runtimewire.com/article/opencode-swaps-electron-for-rust-says-desktop-app-is-up-to-100x-faster">OpenCode swaps Electron for Rust, says desktop app is up to ...</a></li>
-<li><a href="https://github.com/anomalyco/rune/">GitHub - anomalyco/rune: Rune: Native UI framework · GitHub</a></li>
-<li><a href="https://opencode.ai/changelog/v2.6.0">Goodbye Electron: Native Desktop and Web on Rune | OpenCode</a></li>
-
-</ul>
-</details>
-
-**社区讨论**: 社区讨论主要集中在验证性能声明，有用户提供了数据显示实际提升约为 15 倍而非 100 倍。其他开发者称赞在 AI 时代向内存高效型语言的转变，但同时也抱怨 Rust 在开发过程中编译速度慢且磁盘占用高的问题。
-
-**标签**: `#Rust`, `#Electron`, `#Desktop-Apps`, `#Performance`, `#OpenCode`
+**标签**: `#nvidia`, `#hardware-as-a-service`, `#export-controls`, `#ai-infrastructure`, `#cloud-computing`
 
 ---
 
 <a id="item-10"></a>
-## [1Password 自动填充通过浏览器扩展泄露 PII 和部分卡号](https://www.terra.security/blog/1leak-1password-autofill-leak) ⭐️ 8.0/10
+## [美光将在纽约州建设 250 亿美元 HBM 封装工厂](https://www.tomshardware.com/tech-industry/semiconductors/micron-announces-usd25-billion-hbm-packaging-facility-in-new-york-state-site-expected-to-begin-production-in-2031-create-18-000-jobs) ⭐️ 8.5/10
 
-Terra Security 报告称，1Password 浏览器扩展通过其自动填充菜单泄露了用户个人身份信息（PII）和部分卡号。任何测量该菜单尺寸的网页都可以获取这些数据。 此安全漏洞对于依赖 1Password 的用户至关重要，因为它破坏了敏感财务和身份数据的完整性。该泄露凸显了在不可信的浏览器沙箱中注入密码管理逻辑所存在的系统性安全风险。 此漏洞具体涉及自动填充菜单向 Chromium 基础浏览器中的网页泄露姓名、电子邮件和卡号信息。这是关于浏览器扩展是否本质上不如原生集成安全的更广泛辩论的一部分。
+美光科技宣布在纽约州马尔西市投资 250 亿美元，建立其在美国的首个高带宽内存（HBM）先进封装基地。该设施预计将创造约 18,000 个就业岗位，并计划于 2031 年开始投产。 这笔投资对美国半导体供应链至关重要，它将关键的 HBM 封装能力回流至美国本土，以支持不断增长的人工智能基础设施需求。此举确立了美光在下一代人工智能数据中心领域的重要地位。 新的马尔西厂区距离美光在纽约州克莱市建设的 1000 亿美元“巨型晶圆厂”不到 50 英里，形成了一个巨大的集成制造生态系统。在完全建成后，该厂区将包括用于先进封装研发和高产量制造的新洁净室空间。
 
-hackernews · mkmk · 12月17日 17:43 · [社区讨论](https://news.ycombinator.com/item?id=50939439)
+rss · Tom's Hardware · 12月17日 20:00
 
-**背景**: 浏览器扩展在浏览器的沙箱内运行，可以访问其已安装的任何网站上的 DOM 元素。1Password 此前提供过原生应用模式，但由于旧的 Manifest V2 扩展标准被弃用而转向了完整的浏览器扩展模式。原生自动填充集成允许浏览器管理凭证，而无需将其直接暴露给第三方扩展代码。
+**背景**: 高带宽内存（HBM）是一种三维堆叠的 DRAM 技术，能够提供极高的内存带宽，这对驱动大型语言模型和人工智能训练工作负载至关重要。先进封装是一种将多个半导体裸片集成到一个高性能封装中的制造技术，这是 HBM 生产过程中关键的一步，而这一环节此前主要集中在新亚洲地区。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://www.terra.security/blog/1leak-1password-autofill-leak">1 Password Autofill Leaked Name, Email & Card Digits</a></li>
-<li><a href="https://news.ycombinator.com/item?id=50939439">1 Password Autofill Leaked Name, Email and Card Digits | Hacker News</a></li>
+<li><a href="https://en.wikipedia.org/wiki/High_Bandwidth_Memory">High Bandwidth Memory - Wikipedia</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Advanced_packaging_(semiconductors)">Advanced packaging - Wikipedia</a></li>
 
 </ul>
 </details>
 
-**社区讨论**: 社区普遍认为该事件是浏览器安全模型的根本性失败，而不仅仅是 1Password 的代码错误。许多用户认为原生自动填充集成更优越且更安全，也有人指出通行密钥和唯一凭证才是防御钓鱼等更大规模攻击的主要手段。
-
-**标签**: `#security`, `#1password`, `#password-management`, `#browser-extensions`, `#data-breach`
+**标签**: `#Semiconductors`, `#HBM`, `#AI Infrastructure`, `#Manufacturing`, `#Micron`
 
 ---
 
 <a id="item-11"></a>
-## [Magnolia 在欧洲上线，提供免费后量子证书服务](https://blog.magnolia-ca.eu/hello/) ⭐️ 8.0/10
+## [OpenAI 发布 GPT-Live-1.2，支持全双工视频与音频功能](https://openai.com/index/introducing-gpt-live-1-2/) ⭐️ 8.0/10
 
-Magnolia 是一个在欧洲运营的免费后量子证书颁发机构，现已上线，采用 Merkle 树证书和 ML-DSA 等现代后量子算法，助力向抗量子威胁的 TLS 过渡，并避免传统按证书收费的成本。 此次上线为网页开发人员提供了一条低成本且实用的途径，以部署抗量子的 TLS，从而推动全球对易受攻击的加密算法的弃用，并展示了后量子标准在实际生产环境中的可行性。 Merkle 树证书将多个证书打包到一棵树中，证书颁发机构只需签署树根，使后量子签名更高效；但新 CA 的采用需要特定的客户端支持和根存储兼容性，这是一个重大挑战。
+OpenAI 发布了 GPT-Live-1.2，将其实时交互模型升级为支持全双工视频和音频。此更新使系统能够同时处理和响应多模态输入，从而实现更自然的对话流程。 此次发布意义重大，因为它使 AI 交互超越了传统的轮流语音交互，更接近真实人类对话的动态。这为在客户服务和生产率工具中构建更具沉浸感和响应能力的多模态应用铺平了道路。 该更新在现有的全双工音频架构基础上特别增加了视频功能，而非仅生成静态虚拟形象。这需要模型在实时音频对话的同时，即时解读并反应视觉上下文。
 
-hackernews · toomuchtodo · 12月17日 20:30 · [社区讨论](https://news.ycombinator.com/item?id=50942178)
+hackernews · ilkkao · 12月18日 16:04 · [社区讨论](https://news.ycombinator.com/item?id=50953208)
 
-**背景**: Merkle 树证书是 IETF 的一项实验性提案，通过单一签名将多个 TLS 证书紧凑地打包成树状结构；而后量子密码算法旨在抵御量子计算机的攻击，这类攻击威胁着 RSA 和 ECDSA 等传统公钥方案的安全。
+**背景**: 在通信系统中，“全双工”指的是能够同时传输和接收信号的能力，这与必须等待对方说完的“半双工”不同。GPT-Live 是一个基于全双工架构构建的语音模型系列，旨在消除传统文本转语音 AI 系统中常见的人为停顿。GPT-Live-1.2 将这种实时双向能力扩展到了视频领域，使模型能够同时“看”和“说”。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://www.encryptionconsulting.com/about-merkle-tree-certificates/">Merkle Tree Certificates : Rethinking the... | Encryption Consulting</a></li>
-<li><a href="https://www.sectigo.com/blog/merkle-tree-certificates-mtcs-for-certificate-operations">What Merkle Tree Certificates (MTCs) mean for... | Sectigo® Official</a></li>
+<li><a href="https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/gpt-live">What is GPT-Live? - Microsoft Foundry | Microsoft Learn</a></li>
+<li><a href="https://www.gnswireless.com/info/full-duplex-vs-half-duplex/">Full Duplex vs Half Duplex Networking: What's the Difference?</a></li>
 
 </ul>
 </details>
 
-**社区讨论**: 社区对此充满热情，但对根存储收录以及该项目与 Let's Encrypt 等现有机构在资源分配上的竞争提出了质疑；从业者迫切希望测试 ML-DSA 证书，同时有评论指出“后量子”只是一种临时状态，并非不可突破的数学证明。
+**社区讨论**: 社区讨论表现出热情，但也存在困惑，许多用户预期“全双工视频”是指对话式 AI 虚拟形象，而不仅仅是同时处理视频输入。此外，一些用户表示，与 OpenAI 早期音频模型版本相比，新模型的切换可能是一种倒退，因为人们感觉到其性能有所下降。
 
-**标签**: `#Post-Quantum Cryptography`, `#TLS`, `#Certificate Authority`, `#Security`, `#European Tech`
+**标签**: `#OpenAI`, `#Real-time AI`, `#Multimodal`, `#LLM`
 
 ---
 
 <a id="item-12"></a>
-## [Anthropic 发布 AI 生成的生物假设及一亿美元资助](https://www.anthropic.com/conjectures) ⭐️ 8.0/10
+## [对 AI 基准测试缺陷的批评及替代评估指标](https://hamel.dev/blog/posts/benchmarks/) ⭐️ 8.0/10
 
-Anthropic 发布了“Claude 假设”，这是由该公司 AI 智能体生成并经人类科学家完善的数百项新型生物假设的开放目录。此次发布还包括为外部研究人员提供最高 1 亿美元的资助，用于对这些假设进行实验验证。 此举挑战了关于 AI 模型无法产生新科学观点的普遍怀疑，将 AI 定位为科学发现的伙伴，而不仅仅是数据分析工具。它凸显了弥合数字假设生成与物理实验室验证之间鸿沟的关键需求。 每项资助包括 12 万美元的现金首付款以及 10 万美元的 Claude 积分，以支持相关研究。社区关注的主要问题是，这种财务激励是否足以覆盖某些假设所需的物理实验成本。
+Matt Hamel 发表了一篇分析文章，揭示了当前 LLM 基准测试中的严重缺陷，促使社区讨论并提出将信噪比和实际使用测试作为更优的评估指标。 这项批评直指用于比较前沿 AI 模型的主要工具的可信度，敦促开发者和研究者超越静态分数，转向动态的、面向特定任务的评估方式。 评论者强调，现代前沿模型的能力极度“参差不齐”，使得静态基准测试在指导实际使用时往往毫无用处。
 
-hackernews · acossta · 12月17日 17:05 · [社区讨论](https://news.ycombinator.com/item?id=50938868)
+hackernews · matt_d · 12月18日 08:44 · [社区讨论](https://news.ycombinator.com/item?id=50948647)
 
-**背景**: 科学发现传统上依赖人类的直觉来提出可测试的假设，然后通过物理实验进行验证。大型语言模型（LLM）越来越多地被用于分析庞大的科学文献并提出理论，但要将这些数字的“计算机模拟”假设转化为物理发现，需要在湿实验室中进行实验验证。
+**背景**: AI 基准测试是用于衡量大型语言模型（LLM）表现和可靠性的标准化测试。所谓的“路灯效应”是指人们倾向于在光线明亮处寻找物品，而非在物品可能实际存在的黑暗处寻找，这一逻辑错误在此处指的是 AI 测试偏向于易于测量的任务，而非真实世界的复杂性。
 
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://www.unite.ai/anthropic-launches-claude-conjectures-with-grants-for-lab-testing/">Anthropic Launches Claude Conjectures with Grants for Lab Testing</a></li>
-<li><a href="https://www.anthropic.com/conjectures">Introducing Claude Conjectures \ Anthropic</a></li>
-<li><a href="https://www.nytimes.com/2026/12/17/science/anthropic-conjectures-biology-ai.html">Anthropic Releases a Trove of Hypotheses in Biology , Generated by...</a></li>
+**社区讨论**: 社区认同传统基准测试的缺陷，指出模型可以轻易通过编码测试或单纯猜测隐藏标准，使得“路灯效应”在此场景中极具相关性。
 
-</ul>
-</details>
-
-**社区讨论**: 评论者指出，尽管该举措令人印象深刻，但突显了 AI 的物理瓶颈；数据中心无法进行生物学实验，因此进展受限于自动化实验室或人类研究人员的产能。也有人担忧这些资助可能充当“展厅”以合法化 AI 能力，而非纯粹资助科学进步，且有人怀疑资助额度是否足以覆盖实验验证的全部成本。
-
-**标签**: `#AI`, `#Scientific Discovery`, `#Anthropic`, `#Biology`, `#Hacker News`
+**标签**: `#AI Benchmarks`, `#LLM Evaluation`, `#Hacker News`, `#Model Reliability`, `#Technical Critique`
 
 ---
 
 <a id="item-13"></a>
-## [BX3D 引擎在 NES 硬件上实现功能性 3D 图形](https://www.bxfoundry.com/bx3d/) ⭐️ 8.0/10
+## [NoModem 在 5 美元 ESP32-S3 芯片上实现软件定义 LTE 通信](https://github.com/jonathanmuller/NoModem) ⭐️ 8.0/10
 
-一名开发者演示了一个适用于 NES 的功能性 3D 引擎，利用高级抖动和精灵技术实现了可解读的视觉质量。该项目作为一种 3D 场景编解码器，利用了控制台的基于平面的图形架构，且无需专用 3D 加速硬件。 在严格的 8 位硬件上实现真正的 3D 渲染是一项重大的技术壮举，证明了复杂图形在复古游戏中的可行性。它重新激发了社区对探索经典游戏机超越原始设计极限的兴趣。 该引擎依赖一种 3D 场景编解码器，将 3D 对象压缩以适配 NES 有限的内存和处理能力。它特别使用抖动来模拟深度和光照，尽管分辨率很低，但生成的视觉效果对普通观众来说依然清晰且易于解读。
+NoModem 项目发布了公开版本，使得 5 美元的 ESP32-S3 微控制器能够完全通过软件实现 LTE 蜂窝通信，无需专用的硬件调制解调器芯片和实体 SIM 卡。 这一突破证明低成本嵌入式设备现在可以作为蜂窝网络节点运行，这对物联网安全产生了重大影响，因为它打破了人们认为气隙系统与物理蜂窝网络隔离的假设。 该系统通过将 ESP32-S3 的 Wi-Fi 无线电改造为软件定义无线电（SDR）来运行，但由于监管限制和网络性能问题，目前仅限于实验室测试环境，且受限于特定频段。
 
-hackernews · npongratz · 12月17日 14:05 · [社区讨论](https://news.ycombinator.com/item?id=50935913)
+hackernews · goodburb · 12月18日 05:40 · [社区讨论](https://news.ycombinator.com/item?id=50947421)
 
-**背景**: NES 是一款发布于 20 世纪 80 年代的 8 位游戏机，其图形处理能力非常有限，通常仅限于 2D 精灵和平铺。历史上，此类平台上的 3D 图形非常罕见，且往往导致人类难以解读的视觉噪声。抖动是一种使用像素模式来模拟硬件无法原生支持的颜色或渐变的技术。
+**背景**: 软件定义无线电（SDR）是一种利用软件创建灵活、可重构无线电系统的技术，通常依赖通用处理器而非专用硬件。ESP32-S3 是一款流行的微控制器，在近期其专有的无线电技术细节被公开后，引起了 SDR 社区的广泛关注，使其能够处理非 Wi-Fi 频段。NoModem 利用 SoftSIM 在 LTE 网络上进行身份验证，使设备无需实体卡即可建立 IP、UDP 和 TCP 套接字。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://bxfoundry.com/bx3d/">BX 3 D Engine for NES</a></li>
-<li><a href="https://www.youtube.com/watch?v=HczLiEqeNEo">A Mario 64-Style 3 D Engine for the 8-Bit NES ... - YouTube</a></li>
+<li><a href="https://github.com/jonathanmuller/NoModem">GitHub - jonathanmuller/NoModem: LTE on a $5 ESP32-S3: no...</a></li>
+<li><a href="https://elsolitario.org/en/2026/12/18/nomodem-esp32-s3-software-lte-modem/">ESP32-S3 LTE modem: how NoModem works without a SIM</a></li>
+<li><a href="https://hackaday.com/2026/12/17/esp32-sdr-breaks-into-lte-just-beware-the-fcc/">ESP32 SDR Breaks Into LTE — Just Beware The FCC | Hackaday</a></li>
 
 </ul>
 </details>
 
-**社区讨论**: 观众称赞了该引擎的视觉优雅性，指出与其他在旧硬件上实现 3D 的尝试不同，即使帧率下降，它仍然保持可解读性。该项目引发了与 Rareware 被取消的 SFC 项目“Project Dream”的历史对比，并激发了对其使用预渲染地形和精灵进行实现的好奇心。
+**社区讨论**: 社区成员对该技术成就表现出极大的热情，但对法律限制、FCC 法规以及在生产环境中使用可能导致的网络干扰提出了严重关切。关于软 SIM 卡身份验证的实用性，以及对气隙网络的安全影响也存在讨论。
 
-**标签**: `#retro-gaming`, `#nes-development`, `#3d-graphics`, `#systems-programming`, `#hacking`
+**标签**: `#Embedded Systems`, `#Telecommunications`, `#Software Defined Radio`, `#Cybersecurity`, `#DIY Hardware`
 
 ---
 
 <a id="item-14"></a>
-## [光互连为 AI 硬件带来严峻生产测试挑战](https://semiwiki.com/semiconductor-manufacturers/teradyne/375899-optical-testing-becomes-critical-to-scaling-ai-infrastructure/) ⭐️ 8.0/10
+## [IEDM 2026 分析 AI 驱动的新一代半导体架构](https://semiwiki.com/semiconductor-manufacturers/intel/377698-beyond-moores-law-the-emerging-architecture-of-ai-computing-at-iedm-2026/) ⭐️ 8.0/10
 
-为降低 AI 基础设施功耗而向光互连转变，给半导体制造商带来了重大的生产测试挑战。
-这些新要求需要对光集成电路中日益复杂的光子组件进行稳健的验证。 随着 AI 系统对加速器间带宽的需求增加，通信功耗效率成为限制规模扩展的关键约束。
-解决这些制造瓶颈对于维持下一代 AI 数据中心的持续增长至关重要。 光子集成电路面临高批量验证的独特挑战，因为光学性能在组装后可能会发生变化。
-制造商必须重新思考光学引擎的测试时机和方式，以确保紧凑多架构中的可靠性。
+一项在 IEEE IEDM 2026 会议上展示的新分析强调了人工智能如何从根本上重塑超越传统缩微技术的半导体架构。该研究指出，为了满足智能计算的特殊需求，先进的晶体管设计正在被重新定义。 这种转变对半导体行业至关重要，因为 AI 工作负载正在迅速超越传统摩尔定律缩放所能提供的性能提升。重新定义芯片设计的架构基础将决定未来 AI 基础设施的发展速度和效率。 该讨论基于一个更广泛的行业趋势，即传统的节点缩放已触及物理极限，促使行业探索先进的 3D 晶体管架构。IEDM 2026 的大会项目具体将这一转变定位为微电子学中智能革命的核心。
 
-rss · SemiWiki · 12月17日 18:00
+rss · SemiWiki · 12月18日 16:00
 
-**背景**: AI 数据中心正从传统的铜互连向光技术转变，以提升带宽密度和能效。
-这种转变涉及将光子组件直接与 CMOS 芯片集成，形成了需要不同于标准电子设备的专门生产测试方法的复杂架构。
+**背景**: 几十年来，半导体的创新遵循了一条可预测的轨迹：通过缩小晶体管来增加密度和性能，这就是著名的摩尔定律。当平面晶体管触及极限时，行业转向了 FinFET 等 3D 结构。如今，AI 的需求正在推动进一步寻求架构上的突破，以管理功耗和效率。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://semiengineering.com/all-ai-data-center-interconnects-will-be-optical-within-5-years/">All AI Data Center Interconnects Will Be Optical Within 5 Years</a></li>
-<li><a href="https://picmagazine.net/article/124216/Integrated_photonics_confronts_testing_packaging_and_scale">Integrated photonics confronts testing , packaging and scale...</a></li>
+<li><a href="https://www.emsnow.com/the-2026-ieee-international-electron-devices-meeting-to-feature-the-theme-devices-at-the-heart-of-the-intelligence-revolution-and-showcase-the-latest-microelectronics-technology-dec/">The 2026 IEEE International Electron Devices Meeting To Feature...</a></li>
+<li><a href="https://www.aminext.blog/en/post/beyond-finfet-gaafet-cfet-semiconductor-scaling">Beyond FinFET: How GAAFET & CFET Architectures Are Saving...</a></li>
 
 </ul>
 </details>
 
-**标签**: `#AI Infrastructure`, `#Optical Interconnects`, `#Semiconductor Testing`, `#Hardware`, `#System-on-Chip`
+**标签**: `#Semiconductors`, `#AI Hardware`, `#Architecture`, `#IEDM`, `#Moore's Law`
 
 ---
 
 <a id="item-15"></a>
-## [AI 加速 AMD 和三星的芯片流片前建模](https://semiwiki.com/eda/undo/377429-what-ai-means-for-chip-design-before-the-first-silicon/) ⭐️ 8.0/10
+## [华硕在商用 PC 硬件信任根中集成 NIST ML-DSA 后量子密码学](https://www.techpowerup.com/355934/asus-advances-post-quantum-security-for-commercial-pcs-ahead-of-2030-transition-milestones) ⭐️ 7.5/10
 
-SemiWiki 的一次小组讨论揭示了 AMD 和三星等半导体巨头如何利用人工智能（AI）加速芯片流片前（pre-silicon）建模。这种应用使团队能够在开发生命周期的早期构建芯片虚拟模型并探索更多设计选项。 这一趋势意义重大，因为它允许在物理制造开始前进行软件开发，从而降低设计风险并缩短复杂芯片的上市时间。这表明 EDA 工作流程正发生重大转变，AI 正在增强传统的验证和原型设计过程。 讨论重点介绍了 AI 在更早阶段生成模型以及促进系统级虚拟原型设计的具体用例。这些方法帮助工程师在不依赖物理晶圆的情况下对时序极限和系统性能进行压力测试。
+华硕正在通过华硕安全处理器单元（SPU）将 NIST 标准化的后量子密码学——特别是 ML-DSA 签名算法——集成到其商用电脑的硬件信任根中。该方案将从部分 2026 款机型开始，并计划扩展至 2027 年的 ExpertBook 和 ExpertCenter 系列。 此举使华硕走在美国国家安全局 CNSA 2.0 标准的部署前沿，该标准要求 2027 年新采购的国家安全系统必须支持后量子算法，并最迟在 2030 年淘汰不符合标准的设备。这展示了在商用层面采取的具体行动，旨在降低未来量子计算机破解企业设备经典密码保护的风险。 华硕安全处理器单元（SPU）使用 ML-DSA（即 FIPS-204，前身为 Dilithium）来验证其自身的固件，从而确保作为硬件锚点本身的完整性。SPU 作为硬件信任根，其设计具有不可变性，与基于软件的信任根相比，攻击面更小。
 
-rss · SemiWiki · 12月17日 16:00
+rss · TechPowerUp News · 12月18日 12:54
 
-**背景**: 流片前（Pre-silicon）建模涉及在芯片制造前创建和测试其虚拟表示，以验证功能和性能。电子设计自动化（EDA）工具是构建这些模型的标准软件环境，但虚拟原型设计的最新进展现在允许进行系统级测试和更早的软件开发。
+**背景**: 硬件信任根是确保系统完整性的基础安全组件，用于验证系统的其他部分。《商业国家安全算法套件 2.0》（CNSA 2.0）是由美国国家安全局制定的框架，旨在使美国政府系统向量子抗性密码学过渡，该框架高度依赖 NIST 最终确定的后量子标准。ML-DSA 于 2024 年 8 月由 NIST 最终定稿，是一种专门设计用于抵御经典计算机和未来量子计算机攻击的签名算法原语。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://www.synopsys.com/blogs/chip-design/virtual-prototyping-pre-silicon-verification.html">Virtual Prototyping for Pre-Silicon Verification | Synopsys Blog</a></li>
-<li><a href="https://en.wikipedia.org/wiki/EDA_tool">EDA tool</a></li>
+<li><a href="https://dev.to/mreynaldo35/post-quantum-document-anchoring-for-ai-agents-on-algorand-2l90">Post - quantum document anchoring for AI agents on... - DEV Community</a></li>
+<li><a href="https://enquanta.com/cnsa-2-0-nsa-quantum-resistant-cryptographic-standard/">CNSA 2 . 0 The NSA's Quantum-Resistant Cryptographic... - EnQuanta</a></li>
 
 </ul>
 </details>
 
-**标签**: `#AI`, `#Chip Design`, `#EDA`, `#Semiconductors`, `#Virtual Prototyping`
+**标签**: `#Post-Quantum Cryptography`, `#Hardware Security`, `#Root of Trust`, `#CNSA 2.0`, `#PC Security`
 
 ---
 
 <a id="item-16"></a>
-## [共享盲区限制了多模型 AI 验证的可靠性](https://semiwiki.com/eda/376871-two-models-one-blind-spot/) ⭐️ 8.0/10
+## [国产存储产能爬坡，中国超大规模客户重新谈判长期采购承诺](https://www.tomshardware.com/pc-components/dram/chinese-ai-hyperscalers-seek-to-reduce-memory-purchases-under-long-term-commitments-3d-nand-and-dram-demand-sinks-due-to-tight-us-chip-export-restrictions) ⭐️ 7.5/10
 
-SemiWiki 发表了一篇文章，指出两个 AI 模型在验证摘要上达成一致的共识并不能保证相关声明经过了严格检查。它强调了这一共识因存在共享盲区而无法作为流片准备工作的真实证据。 随着智能 AI（Agentic AI）被深度集成到电子设计自动化（EDA）和流片工作流程中，该见解对于工程师理解大语言模型（LLM）间的虚假共识可能在硬件验证中带来危险的虚假安全感至关重要。它强调了算法趋同并不等同于物理正确性。 该文章建立在关于有效 GDS 文件（通过必需检查）与可信 GDS 文件（真正对制造安全）之间区别的前期概念之上。它重点关注了当 AI 代理依赖重叠的训练数据或相似的逻辑路径时所存在的认知局限。
+随着 CXMT 和 YMTC 大幅扩大产能，中国 AI 超大规模客户正寻求减少针对 3D NAND 和 DRAM 的长期采购承诺。这种需求动态的转变可能会降低中国市场的存储价格。 这种结构性转变削弱了传统全球存储供应商在中国市场的定价权，并表明国产替代正在实质性地影响供应链经济。通过引入来自国内制造商的新价格敏感型供应源，可能会 destabilize 全球存储价格周期。 CXMT 正在向 DDR5 和 LPDDR5X 过渡，而 YMTC 专注于 3D NAND，两者都旨在减少对外部进口的依赖，尽管受到美国出口限制的影响。长期合同的重新谈判表明，国内产量已达到足以挑战现有供应商产量保证的规模。
 
-rss · SemiWiki · 12月17日 14:00
+rss · Tom's Hardware · 12月18日 12:30
 
-**背景**: 在半导体制造中，GDSII 文件是用于向代工厂提供最终集成电路布局的行业标准格式，而“流片”（tapeout）指的是设计被正式交付制造的关键里程碑。最近，“智能 AI”（agentic AI）在电子设计自动化（EDA）领域兴起，用于自主管理复杂的多步骤设计和验证任务。
+**背景**: 长鑫存储（CXMT）和长江存储（YMTC）分别是中国领先的 DRAM 和 NAND 闪存国内制造商，其成立初衷是减少对外国芯片供应商的依赖。历史上，美国的出口管制限制了这些企业可获得的高级设备，但它们已在成熟制程节点取得显著进展。此前，中国超大规模客户依赖与三星、SK 海力士和美光等全球巨头的长期合同，以确保其 AI 基础设施的供应。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://www.synopsys.com/glossary/what-is-eda-agentic-ai.html">What is EDA Agentic AI? – How it Works | Synopsys</a></li>
-<li><a href="https://chipverify.com/physical-design/gdsii-and-layout-layers">GDSII File Format and Layout Layers Explained - Physical Design</a></li>
-<li><a href="https://chipverify.com/soc-design/tapeout-readiness">Tapeout Readiness and SoC Sign-Off - SoC Design - ChipVerify</a></li>
+<li><a href="https://en.wikipedia.org/wiki/ChangXin_Memory_Technologies">ChangXin Memory Technologies - Wikipedia</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Yangtze_Memory_Technologies">Yangtze Memory Technologies - Wikipedia</a></li>
+<li><a href="https://www.digieraglobal.com/blogs/news/ymtc-nand-maker">YMTC Explained: 3D NAND, Market Share and SSD Supply in 2026</a></li>
 
 </ul>
 </details>
 
-**标签**: `#AI-EDA`, `#Verification`, `#Agentic-AI`, `#SemiWiki`
+**标签**: `#Semiconductors`, `#Memory Market`, `#China Tech`, `#Supply Chain`, `#AI Infrastructure`
 
 ---
 
 <a id="item-17"></a>
-## [意法半导体收购 Almae 以扩大 AI 光连接所需的磷化铟产能](https://www.eetimes.com/stmicro-hopes-its-manufacturing-expertise-will-unlock-optical-connectivity-for-ai/) ⭐️ 8.0/10
+## [参议院银行委员会就芯片走私案传唤英伟达高层](https://www.tomshardware.com/tech-industry/policy/senate-summons-nvidia-board-members-and-general-counsel-in-chip-smuggling-probe-bis-boss-jeffrey-kessler-also-called-to-give-testimony) ⭐️ 7.5/10
 
-意法半导体收购了 Almae，以利用其在规模化生产磷化铟（InP）方面的制造专业知识。此举旨在满足 AI 数据中心对光连接组件日益增长的需求，并计划首先服务于亚马逊云服务（AWS）。 该收购解决了关键的供应链瓶颈，因为磷化铟是唯一能有效发射光信号的材料，用于高速光收发器。这使得意法半导体成为超大规模数据中心建设 AI 基础设施的重要供应商。 该交易使意法半导体能够利用其成熟的半导体制造能力来扩大目前供应受限的磷化铟激光器生产。公司已推出名为 ST Lumiere 的平台，将四种光学技术整合应用于 AI 数据中心。
+美国参议院银行委员会已传唤多名英伟达董事会成员、总法律顾问蒂姆·特特以及商务部长霍华德·卢特尼克，就受限人工智能芯片向中国的走私行为进行调查作证。此次正式传唤标志着高层企业高管因违反出口管制规定而受到国会的审查监督。 此次听证会突显了全球人工智能芯片供应链面临的严峻地缘政治与合规风险，直接影响了英伟达的 corporate 战略与市场准入。它标志着进入了严格执法的新时代，大型科技公司将因供应链漏洞而面临国会的直接审查。 调查显示，走私的英伟达芯片通过超微和戴尔等未授权的分销商流入中国，委员会正在审查美国商务部工业与安全局（BIS）在出口管理中的角色。此前因价值 25 亿美元的走私案被破获，英伟达已暂停允许的货运并取消了 RTX Pro 5500 服务器计划。
 
-rss · EE Times · 12月17日 19:10
+rss · Tom's Hardware · 12月18日 12:00
 
-**背景**: 磷化铟（InP）是一种直接带隙半导体，对于光收发器中激光二极管的制造至关重要，特别是用于 AI 数据中心的 800G 和 1.6T 模块。与无法高效发光的硅不同，InP 激光器作为光源不可或缺，因此成为 AI 硬件扩展的瓶颈。
+**背景**: 由美国商务部管理出口管制规定限制向中国出售先进人工智能硬件，以保护国家安全并保持技术优势。参议院银行委员会对金融和商业行为拥有管辖权，允许其调查企业合规失败。走私这些芯片会削弱出口管制法律的预期效果。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://streetfilings.com/en/stmicroelectronics-buys-almae-laser-tech-to-build-four-technology-optical-platform/">STMicroelectronics Acquires Almae Photonics Tech</a></li>
-<li><a href="https://troy-technical.com/2026/05/18/newmaxx-analysis-indium-phosphide-inp-identified-as-the-true-bottleneck-for-1-6t-optical-modules-in-ai-buildouts/">NewMaxx Analysis: Indium Phosphide ( InP )... | Troy Technical</a></li>
-<li><a href="https://www.linkedin.com/posts/hiefo-corporation_photonics-inp-siph-activity-7306354360605716480-2rnI">InP vs . SiPh: The Future of Photonics & InP -on-Si Integration | LinkedIn</a></li>
+<li><a href="https://edition.cnn.com/2026/12/17/politics/live-news/howard-lutnick-testimony-nvidia">Howard Lutnick testifies in Senate hearing on Nvidia chip exports to...</a></li>
+<li><a href="https://news.google.com/stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2lON3BDWkVSR2lwMWUxM1VPQUJ5Z0FQAQ?hl=en-US&gl=US&ceid=US:en">Taiwan authorities investigate alleged Nvidia chip smuggling to...</a></li>
+<li><a href="https://www.tomshardware.com/tech-industry/policy/lutnick-says-smuggled-nvidia-chips-went-from-dell-and-supermicro-to-china-commerce-secretary-tells-senators-that-chips-likely-did-not-go-directly-from-nvidia-to-megaspeed">Lutnick says smuggled Nvidia chips went from Dell... | Tom's Hardware</a></li>
 
 </ul>
 </details>
 
-**标签**: `#AI Hardware`, `#Optical Networking`, `#STMicroelectronics`, `#Supply Chain`, `#Data Centers`
+**标签**: `#AI Chip Policy`, `#Export Controls`, `#Nvidia`, `#Geopolitics`, `#Regulation`
 
 ---
 
 <a id="item-18"></a>
-## [Nordic 半导体在其所有无线 MCU 产品线中集成 NPU 功能](https://www.eetimes.com/nordic-plugs-into-edge-ai-silent-revolution/) ⭐️ 8.0/10
+## [开源 Ilogs 工具利用微调大模型压缩 AI 智能体日志](https://www.tomshardware.com/tech-industry/artificial-intelligence/voyage-ais-open-source-compressor-uses-a-small-llm-to-shrink-1gb-of-ai-agent-logs-to-about-69mb-in-minutes-on-one-nvidia-h100-gzip-leaves-about-233mb-but-finishes-in-seconds) ⭐️ 7.5/10
 
-Nordic Semiconductor 正在将其所有无线 MCU 产品线中嵌入神经网络处理单元（NPU）功能，以支持设备端边缘 AI 推理。配备 Axon NPU 的产品已研发了二到三年。 此举标志着嵌入式系统行业的重大转变，使工程师能够更容易地在资源受限的物联网和可穿戴设备上部署 AI 模型。它满足了日益增长的无需依赖云连接即可进行本地数据处理的需求。 该集成专门针对推理任务设计，而非模型训练，旨在优化速度和功耗以适应低功耗环境。Nordic CEO Vegard Wollan 表示，边缘 AI 最终将进入每一台设备。
+一款名为 ilogs 的新开源工具利用裁剪版 Qwen3 模型，在单张 Nvidia H100 GPU 上将 1GB 的 AI 智能体日志压缩至约 69MB。该方法比 gzip 等传统非 AI 压缩算法快 34 倍，压缩率提高 1.4 倍。 这项创新通过高效处理自主智能体产生的海量日志，显著降低了 AI 基础设施的存储和带宽成本。它展示了小语言模型在标准聊天任务之外的实际应用，优化了现实世界 AI 部署中的数据管道。 该工具专门使用微调版的 Qwen3 模型，以实现优于标准算法的压缩率。虽然它在 H100 硬件上几分钟内完成，而传统 gzip 只需几秒钟即可处理相同任务，这表明在绝对速度与压缩质量之间存在权衡。
 
-rss · EE Times · 12月17日 15:30
+rss · Tom's Hardware · 12月18日 11:30
 
-**背景**: NPU 是一种专为高效执行已训练 AI 模型（特别是推理任务）而设计的硬件加速器。相比之下，传统 MCU 依赖通用 CPU，这通常导致其在电池供电设备中进行实时 AI 处理时速度过慢或功耗过高。
+**背景**: AI 智能体在运行过程中会产生大量的日志数据，存储和处理这些数据的成本高昂。传统的压缩算法（如 gzip）是通用的，对于专门的数据模式往往效率低下。Qwen3 是阿里云开发的一系列大语言模型，可以针对包括数据压缩在内的特定任务进行微调。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://en.wikipedia.org/wiki/Neural_processing_unit">Neural processing unit - Wikipedia</a></li>
+<li><a href="https://langmart.ai/model-docs/models/openrouter_qwen_qwen3-max.html">LangMart: Qwen: Qwen 3 Max - Openrouter | Model Documentation</a></li>
 
 </ul>
 </details>
 
-**标签**: `#Edge-AI`, `#IoT`, `#Embedded-Systems`, `#MCU`, `#Hardware`
+**标签**: `#AI Engineering`, `#Data Compression`, `#LLMs`, `#Open Source`, `#Performance Optimization`
 
 ---
 
 <a id="item-19"></a>
-## [美国商务部长卢特尼克预计艾莉斯黄即将被起诉](https://www.electronicsweekly.com/blogs/mannerisms/dilemmas/who-the-f-is-alice-2026-12/) ⭐️ 8.0/10
+## [美国商务部长卢特尼克称走私的英伟达芯片源自戴尔和超微](https://www.tomshardware.com/tech-industry/policy/lutnick-says-smuggled-nvidia-chips-went-from-dell-and-supermicro-to-china-commerce-secretary-tells-senators-that-chips-likely-did-not-go-directly-from-nvidia-to-megaspeed) ⭐️ 7.5/10
 
-美国商务部长 Howard Lut 尼克表示，他预计艾莉斯·黄及其同伙康伟将很快被司法部起诉。这一预期是在就英伟达（Nvidia）正在进行的调查进行参议院作证时透露的。 这一法律进展可能会解决对艾莉斯·黄的间谍指控，并缓解围绕英伟达芯片出口的地缘政治紧张局势。刑事起诉书意味着对涉事人员从政治调查转向正式刑事程序。 艾莉斯·黄被描述为一位与中国情报机构有可疑联系的中国人，其丈夫康伟是曾与对冲基金相关的科技人物。司法部预计将在近期正式提出指控。
+美国商务部长卢特尼克向参议员作证称，运往中国的走私英伟达芯片很可能源自戴尔和超微等原始设备制造商（OEM），而非直接来自英伟达。他将部分出口管制漏洞归咎于特朗普政府的其他部门。 这一证词凸显了供应链的漏洞，中间商被利用来规避半导体出口管制。这对美国政府执行旨在限制中国获取先进人工智能硬件的出口限制措施具有重大影响。 卢特尼克表示，这些芯片可能并未从英伟达直接流向一家名为 Megaspeed 的公司，而是经过了成熟的制造商。他将执行漏洞的部分责任归咎于现任政府的其他成员。
 
-rss · Electronics Weekly · 12月18日 01:01
+rss · Tom's Hardware · 12月17日 20:30
 
-**背景**: 这场风波源于英伟达首席执行官黄仁勋与新加坡公司 Megaspeed 高管艾莉斯·黄之间婚外情的曝光。美国官员怀疑黄被中国国家安全部招募为间谍，从而引发了涉及英伟达的严重政治危机。
+**背景**: 戴尔和超微等公司是主要的原始设备制造商（OEM），它们将英伟达的图形处理器（GPU）组装成用于人工智能和数据中心完整的服务器系统。美国政府已实施严格的先进半导体技术出口管制，以防止中国获取可用于军事或竞争性质的人工智能研发的能力。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://en.wikipedia.org/wiki/Jensen_Huang_scandal">Jensen Huang scandal - Wikipedia</a></li>
-<li><a href="https://edition.cnn.com/2026/12/17/politics/live-news/howard-lutnick-testimony-nvidia">Howard Lutnick testifies in Senate hearing on Nvidia chip exports to...</a></li>
-<li><a href="https://www.theguardian.com/us-news/live/2026/dec/17/howard-lutnick-commerce-secretary-senate-testimony-nvidia-latest-updates">Howard Lutnick says suspected Chinese spy could soon be indicted ...</a></li>
+<li><a href="https://www.tomshardware.com/tech-industry/policy/lutnick-says-smuggled-nvidia-chips-went-from-dell-and-supermicro-to-china-commerce-secretary-tells-senators-that-chips-likely-did-not-go-directly-from-nvidia-to-megaspeed">Lutnick says smuggled Nvidia chips went from Dell and ...</a></li>
+<li><a href="https://gpusmith.com/articles/en/nvidia-ai-server-oem-comparison">NVIDIA AI Server OEM Comparison: Supermicro vs Dell vs HPE</a></li>
 
 </ul>
 </details>
 
-**标签**: `#AI Industry`, `#Legal`, `#Politics`, `#NVIDIA`, `#US Policy`
+**标签**: `#Export Controls`, `#Nvidia`, `#Supply Chain`, `#Geopolitics`, `#Semiconductors`
 
 ---
 
 <a id="item-20"></a>
-## [蓝源公司获 100 亿美元 A 轮资金加速新格伦火箭发展](https://www.electronicsweekly.com/news/business/finance/blue-origin-gets-new-glenn-boost-from-10-billion-series-a-funding-2026-12/) ⭐️ 8.0/10
+## [全球十大 IC 设计公司 2026 年第三季度营收同比增长 81%](https://www.dramexchange.com/WeeklyResearch/Post/2/12928.html) ⭐️ 7.0/10
 
-蓝源公司完成了其首笔外部融资，由投资公司 Coatue 和创始人杰夫·贝索斯领投，筹集了 100 亿美元 A 轮融资。这笔资金将专门用于加速其新格伦运载火箭的开发与生产。 此举表明机构投资者对蓝源公司重型运载能力充满信心，并为其在商业发射市场与 SpaceX 的猎鹰 9 号竞争奠定了坚实的财务基础。这将大幅降低高可靠性卫星及深空任务的进入门槛，重塑全球太空经济格局。 新格伦是一款两级、部分可重复使用的重型运载火箭，配备七台 BE-4 液氧甲烷发动机，可通过液压驱动的后部模块降落在移动船只上。像 Coatue 这样专注于技术的投资平台的介入，表明向将太空硬件与先进软件及数据生态系统相结合的战略转变。
+TrendForce 报告称，受人工智能需求驱动，全球十大 IC 设计公司在 2026 年第三季度的营收同比增长了 81%。英伟达和博通均实现了三位数百分比的同比增长，其中博通的定制芯片业务位居行业领先地位。 这种大幅增长表明，AI 硬件需求仍是半导体行业的主要驱动力，极大地提升了主要芯片设计师及网络供应商的营收。这也强化了超大规模云服务提供商在构建 AI 基础设施时依赖定制芯片和高性能 GPU 的趋势。 专注于互连和网络芯片的供应商也从这一激增中受益，反映了 AI 工作负载对系统层面的广泛影响。81%的同比增速相较于 2026 年第二季度同组别 73%的增速，呈现出更为陡峭的增长势头。
 
-rss · Electronics Weekly · 12月17日 10:44
+rss · DRAMeXchange (TrendForce) · 12月18日 15:44
 
-**背景**: 由杰夫·贝索斯创立的蓝源公司历史上一直依靠自筹资金，因此这 100 亿美元的融资标志着其财务策略的重大转变。新格伦被设计为用于货物和人员运输的主力运载工具，旨在与轨道发射领域的现有商业提供商直接竞争。
+**背景**: 无晶圆厂 IC 设计公司负责设计集成电路，但将制造外包给晶圆代工厂，专注于高价值芯片，如 AI 加速器和网络解决方案。博通与谷歌和 OpenAI 等超大规模云服务提供商共同设计定制 AI 加速器（XPU），为标准 GPU 提供了替代方案，同时提供关键的以太网网络基础设施。营收的大幅增长凸显了针对大规模 AI 训练和推理量身定制专用硬件的趋势。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://en.wikipedia.org/wiki/New_Glenn">New Glenn - Wikipedia</a></li>
-<li><a href="https://www.coatue.com/">Homepage | Coatue</a></li>
+<li><a href="https://www.trendforce.com/presscenter/news/20260911-13231.html">Top 10 Global Fabless IC Design Houses Post 73% YoY Revenue ...</a></li>
+<li><a href="https://www.edgepedia.org/broadcom-custom-ai-accelerators">Broadcom custom AI accelerators — Edgepedia</a></li>
 
 </ul>
 </details>
 
-**标签**: `#Space Industry`, `#Blue Origin`, `#Funding`, `#New Glenn`
+**标签**: `#semiconductors`, `#market-analysis`, `#ai-hardware`, `#industry-trends`
 
 ---
