@@ -5,402 +5,350 @@ date: 2026-12-19
 lang: en
 ---
 
-> From 87 items, 20 important content pieces were selected
+> From 52 items, 20 important content pieces were selected
 
 ---
 
-1. [TSMC Reveals A14 Node with Smaller SRAM and Fine-Pitch 3D Integration at IEDM 2026](#item-1) ⭐️ 10.0/10
-2. [Nvidia Shifts to GPU Rental Model to Curb China Smuggling](#item-2) ⭐️ 9.5/10
-3. [Huawei requests customer-supplied HBM memory due to domestic shortages](#item-3) ⭐️ 9.5/10
-4. [GTA VI successfully ported to Linux, achieving playable 30 FPS performance](#item-4) ⭐️ 9.0/10
-5. [Google Announces New Gemini Helium Model](#item-5) ⭐️ 9.0/10
-6. [Mistral 5 Flash claims top open AI model spot outside China with Nvidia's help](#item-6) ⭐️ 8.5/10
-7. [Anthropic's Verified Rattle Parser Reveals Three Critical Bugs](#item-7) ⭐️ 8.0/10
-8. [ATor dashboard and community tools aid Anna's Archive torrent preservation](#item-8) ⭐️ 8.0/10
-9. [Redis confirms signing key breach via hijacked GitHub accounts](#item-9) ⭐️ 8.0/10
-10. [CockroachDB Shifts New Versions to Closed-Source Development](#item-10) ⭐️ 8.0/10
-11. [OpenAI Unveils GPT-Live-1.2 with Full-Duplex Video](#item-11) ⭐️ 8.0/10
-12. [Top Ten IC Design Houses Post 81% YoY Revenue Growth in 3Q26](#item-12) ⭐️ 8.0/10
-13. [Anthropic releases Rattle, a new compiler and formal verification language](#item-13) ⭐️ 7.5/10
-14. [Microsoft extends classic Outlook support to 2035, cancels forced migration](#item-14) ⭐️ 7.5/10
-15. [Researchers: Closed-loop cooling cuts on-site data center water use to near-zero](#item-15) ⭐️ 7.5/10
-16. [Chinese AI Hyperscalers Cut Long-Term Memory Commitments as Domestic Fabs Ramp Up](#item-16) ⭐️ 7.5/10
-17. [Senate summons Nvidia executives for testimony on AI chip smuggling into China](#item-17) ⭐️ 7.5/10
-18. [Open-source AI tool compresses agent logs 1.4x tighter and 34x faster than top non-AI rival by using a small LLM](#item-18) ⭐️ 7.5/10
-19. [Meta releases open-weights Muse Glimmer 1.5 model](#item-19) ⭐️ 7.0/10
-20. [chonk.cpp runs Mistral 5 Nano at 108 tok/s on RTX 3090](#item-20) ⭐️ 7.0/10
+1. [Nvidia Board Contacted Trump Admin Day After Huang's Resignation](#item-1) ⭐️ 9.5/10
+2. [New Superconductivity Record Broken at -40.33°C Under Extreme Pressure](#item-2) ⭐️ 9.5/10
+3. [Tesla Terafab R&D Chip Facility Cost Surges to $8 Billion](#item-3) ⭐️ 8.5/10
+4. [U.S. Self-Storage Operator Converts 347 Sites into AI Data Centers with Microsoft](#item-4) ⭐️ 8.5/10
+5. [Micron Reports Record 86.7% Gross Margin Amid Severe DRAM Shortage](#item-5) ⭐️ 8.5/10
+6. [GitLab Adds Post-Quantum SSH Key Support](#item-6) ⭐️ 8.0/10
+7. [Scientists Develop Digestible Zinc-Gold Noodle Battery for Implanted Devices](#item-7) ⭐️ 7.5/10
+8. [Open-source tool fixes Nvidia laptop GPU power reading bug](#item-8) ⭐️ 7.5/10
+9. [Former Employees Claim OpenAI and Anthropic Prioritized Commercial Success Over AI Safety](#item-9) ⭐️ 7.0/10
+10. [Muse Glimmer 1.5](#item-10) ⭐️ 7.0/10
+11. [Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook](#item-11) ⭐️ 7.0/10
+12. [GTA VI Now Playable at 30 FPS on Linux](#item-12) ⭐️ 7.0/10
+13. [Microsoft Backs Off New Outlook Push, Classic App Supported Until at Least 2035](#item-13) ⭐️ 6.5/10
+14. [Kioxia Acquires Toshiba's Philippine SSD Assembly Plant for Data Center Focus](#item-14) ⭐️ 6.5/10
+15. [Nvidia mandates AI cloud providers track actual GPU users](#item-15) ⭐️ 6.5/10
+16. [AC Outdoor Unit Converted into PC Case Cuts GPU Temps by 30°C](#item-16) ⭐️ 6.5/10
+17. [Hacker News debates Anthropic's closed models threatening scientific freedom](#item-17) ⭐️ 6.0/10
+18. [Community refines ATor tool for triaging Anna's Archive torrents](#item-18) ⭐️ 6.0/10
+19. [China GPU Shipments Fall 56% Year-Over-Year Due to High Prices](#item-19) ⭐️ 5.5/10
+20. [UnhobbleX unlocks multi-threaded CPU PhysX for legacy gaming titles](#item-20) ⭐️ 5.5/10
 
 ---
 
 <a id="item-1"></a>
-## [TSMC Reveals A14 Node with Smaller SRAM and Fine-Pitch 3D Integration at IEDM 2026](https://semiwiki.com/semiconductor-manufacturers/tsmc/377503-tsmcs-a14-at-iedm-2026-smaller-sram-and-finer-pitch-3d-integration/) ⭐️ 10.0/10
+## [Nvidia Board Contacted Trump Admin Day After Huang's Resignation](https://www.tomshardware.com/tech-industry/big-tech/nvidia-reinstated-jensen-huang-because-it-was-worried-about-the-companys-future-a-letter-to-congress-shows-it-had-no-other-replacement) ⭐️ 9.5/10
 
-TSMC presented its A14 (1.4 nm-class) CMOS platform at IEDM 2026, featuring second-generation GAA nanosheet transistors and the NanoFlex Pro standard-cell architecture. The platform emphasizes smaller SRAM cells and finer-pitch 3D integration to optimize power, performance, and area for high-performance computing and AI workloads. This advancement is critical for the AI and HPC sectors, as smaller SRAM density directly impacts on-chip cache efficiency, allowing for faster data access and reduced power consumption in next-generation accelerators. It signals a major shift in CMOS scaling strategy, moving beyond simple dimensional scaling to integrated 3D solutions to continue performance gains. The A14 NanoFlex Pro platform is reported to deliver 10–15% higher speed at the same power or 25–30% lower power at the same speed compared with the previous N2 node. The use of Low-NA EUV lithography and a new standard-cell architecture are key to achieving these full-node scaling advantages.
+A letter to Congress indicates that Nvidia board members contacted the Trump administration the day after CEO Jensen Huang resigned. The report suggests the company had no immediate replacement plan for its leadership at that time. This allegation of direct government-corporate intervention in succession planning raises serious corporate governance and geopolitical concerns. It could impact investor confidence and reshape views on how tech giants interface with the US government. The information comes from a letter written to Congress regarding the rapid transition of Nvidia's leadership. Reports note that Nvidia named Harvey Jones, former Synopsys CEO, as its first board chair during this period.
 
-rss · SemiWiki · Dec 18, 14:00
+rss · Tom's Hardware · Dec 18, 20:02
 
-**Background**: As semiconductor nodes shrink below 2 nanometers, traditional FinFET transistors face physical limits, leading to the adoption of Gate-All-Around (GAA) nanosheet transistors, which offer better electrostatic control over the channel. SRAM (Static Random-Access Memory) cells are often the bottleneck in advanced nodes because they do not scale as predictably as logic gates, making their optimization crucial for die size and performance in AI chips. IEDM (IEEE International Electron Devices Meeting) is the industry's premier annual conference where leading foundries disclose their latest device physics and technology roadmap advancements.
+**Background**: Jensen Huang has been the long-time CEO and co-founder of Nvidia, a dominant force in AI chip design. In 2026, he resigned following a scandal involving personal affairs, prompting a sudden leadership transition.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.trendforce.com/news/2026/12/16/news-iedm-2026-highlights-samsungs-16-layer-3d-dram-sk-hynixs-capacitorless-4f²-dram-and-tsmcs-a14/">[ News ] IEDM 2026 Highlights: Samsung’s 16-Layer 3D DRAM, SK...</a></li>
-<li><a href="https://www.tomshardware.com/tech-industry/tsmc-unveils-1-4nm-technology-2nd-gen-gaa-transistors-full-node-advantages-coming-in-2028">TSMC unveils 1.4nm technology : 2nd Gen GAA transistors , full node...</a></li>
-<li><a href="https://www.tsmc.com/english/dedicatedFoundry/technology/logic/l_A14">A 14 Technology - Taiwan Semiconductor Manufacturing Company ...</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Nvidia">Nvidia - Wikipedia</a></li>
+<li><a href="https://www.huffpost.com/entry/jensen-huang-steps-down-nvidia_n_6af5c608e4b06534290580f1">Nvidia CEO Jensen Huang Resigns In Blow... | HuffPost Latest News</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Semiconductor`, `#TSMC`, `#Sub-2nm`, `#Advanced Packaging`, `#Nanosheet`
+**Tags**: `#Nvidia`, `#Corporate Governance`, `#Geopolitics`, `#Trump Administration`, `#Tech Industry`
 
 ---
 
 <a id="item-2"></a>
-## [Nvidia Shifts to GPU Rental Model to Curb China Smuggling](https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-will-charge-usd5-per-gpu-hour-to-rent-ai-servers-to-its-customers-instead-of-selling-them-to-curb-smuggling-to-china-cloud-providers-will-get-a-cut-of-usd3-per-hour-and-profit-sharing-above-usd8-but-nvidia-reportedly-retains-hardware-ownership) ⭐️ 9.5/10
+## [New Superconductivity Record Broken at -40.33°C Under Extreme Pressure](https://www.tomshardware.com/tech-industry/superconductors/for-the-first-time-in-7-years-research-teams-unlock-new-superconductivity-record-exotic-material-shows-onset-of-superconductivity-at-temps-exceeding-26-6-degrees-fahrenheit) ⭐️ 9.5/10
 
-Nvidia is transitioning its business model from selling physical AI servers to a rental approach, charging customers $5 per GPU-hour to mitigate the risk of hardware smuggling to China. In this new structure, cloud providers are expected to receive a cut of $3 per hour, with Nvidia retaining ownership of the hardware. This strategic shift addresses a critical vulnerability in US export controls, where high-end chips were being diverted to China despite regulations, potentially altering data center economics and the broader AI infrastructure landscape. By retaining ownership, Nvidia aims to ensure compliance and maintain a competitive edge in a geopolitically sensitive market. The pricing model involves a flat rate of $5 per GPU-hour, with a specific allocation of $3 per hour to cloud providers, while Nvidia reportedly retains hardware ownership to enforce usage restrictions. This model is explicitly designed to counter chip smuggling, a known weakness of previous export regimes that allowed hardware to be resold or diverted after initial sale.
+Research teams from China and Germany achieved a new record for the onset of superconductivity at -40.33°C (26.6°F), the first such record update in seven years. This breakthrough expands the known limits of superconducting materials, though the 2 million atmosphere pressure requirement limits practical applications while pushing theoretical understanding of high-pressure states. The achievement required 2 million atmospheres of pressure, a condition also used in previous high-temperature superconductor research like lanthanum-hydride compounds.
 
-rss · Tom's Hardware · Dec 18, 13:52
+rss · Tom's Hardware · Dec 18, 17:45
 
-**Background**: The United States has implemented strict export controls to prevent advanced AI chips from reaching China, yet these measures have struggled with the issue of chip smuggling, where hardware is diverted after leaving the US. Traditional sales models make it difficult to track or enforce location verification once the physical hardware is purchased, leading to a need for more controlled access methods like rental or cloud-based services where the vendor retains physical control or oversight.
+**Background**: Superconductivity is a state of matter where electrical resistance drops to zero below a critical temperature, and high-temperature superconductors typically operate below -235°C. Research often uses diamond anvil cells to apply extreme pressures to discover new superconducting states.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.rstreet.org/commentary/the-export-control-cascade-part-1-a-problem-of-unintended-consequences/">The Export Control Cascade—Part 1: A Problem of... - R Street Institute</a></li>
-<li><a href="https://www.transformernews.ai/p/ai-chip-location-verification-nvidia-china-csa">Chip location verification is the new export control battleground</a></li>
+<li><a href="https://mediarelations.gwu.edu/researchers-discover-new-evidence-superconductivity-near-room-temperature">Researchers Discover New Evidence of Superconductivity at Near...</a></li>
+<li><a href="https://www.scientificamerican.com/article/superconductivity-record-bolstered-by-magnetic-data/">Superconductivity Record Bolstered by Magnetic... | Scientific American</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Nvidia`, `#AI Infrastructure`, `#Business Strategy`, `#Export Controls`, `#Cloud Computing`
+**Tags**: `#Superconductivity`, `#Condensed Matter Physics`, `#Scientific Breakthrough`, `#Materials Science`
 
 ---
 
 <a id="item-3"></a>
-## [Huawei requests customer-supplied HBM memory due to domestic shortages](https://www.tomshardware.com/tech-industry/semiconductors/chinas-huawei-asks-customers-to-bring-their-own-hbm-memory-as-nvidia-pauses-shipments-targets-2-million-ai-chip-deliveries-but-chinas-homegrown-hbm3e-production-only-enough-for-800-000) ⭐️ 9.5/10
+## [Tesla Terafab R&D Chip Facility Cost Surges to $8 Billion](https://www.tomshardware.com/tech-industry/semiconductors/teslas-r-and-d-terafab-chip-fab-cost-jumps-167-percent-to-usd8-billion-in-under-eight-months-massive-2-million-square-foot-fab-is-larger-than-americas-largest-chip-research-complex) ⭐️ 8.5/10
 
-Huawei is asking customers to source their own HBM3E memory for its Ascend 960DT AI accelerator, a move driven by domestic supply constraints and Nvidia's recent pause in chip shipments to China. This strategy highlights a significant gap between Huawei's demand for 2 million AI chips and China's current HBM3E production capacity of approximately 800,000. This shift represents a critical inflection point in the global semiconductor supply chain, where geopolitical sanctions force a pivot to customer-sourced components. It exposes the fragility of China's domestic AI hardware stack and suggests that control over DRAM memory, rather than just GPU silicon, has become the primary battlefield in the AI race. The HBM3E memory stacks cost approximately $4,000 on China's black market, making the customer-sourcing model a financial as well as logistical challenge for buyers. Additionally, Huawei's custom hybrid-bonded HBM design aims to increase bandwidth, but mass production remains a significant technical challenge.
+Tesla’s Terafab semiconductor R&D facility has seen its estimated cost jump 167% to $8 billion in under eight months. The planned facility will be larger than the Albany NanoTech R&D complex and is designed to exceed 2 million square feet. This massive expansion signals Tesla’s strategic shift from a consumer EV maker to a significant independent semiconductor player. By building its own advanced fabrication capabilities, Tesla aims to secure the chip supply chain for its autonomous driving, Cybercab, and Optimus robot initiatives. The new 2-million-square-foot facility will be larger than the existing Albany NanoTech Complex, which previously served as a major benchmark for U.S. semiconductor R&D sites. The rapid cost increase reflects the extreme complexity and capital intensity of modern advanced node fabrication.
 
-rss · Tom's Hardware · Dec 18, 13:20
+rss · Tom's Hardware · Dec 19, 15:20
 
-**Background**: High-bandwidth memory (HBM) is a specialized DRAM technology that stacks memory chips vertically to provide the massive data throughput required for modern AI training and inference. The US government has imposed export controls on advanced AI chips and memory, leading to shortages of HBM3E in China as domestic fabs struggle to match the yield and bandwidth of Western competitors like SK Hynix and Micron.
+**Background**: Tesla's 'Terafab' project is part of a broader effort by Elon Musk to achieve vertical integration of semiconductor manufacturing, potentially producing one of the largest chip fabs in the U.S. The Albany NanoTech Complex, a key R&D site in New York State, has attracted over $25 billion in high-tech investments, making it a formidable competitor that Tesla now intends to outsize.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.ainchina.com/blog/hbm-memory-war-china-ai-chip-bottleneck-2026/">The $4,000 Memory Problem: How HBM Became the Real Battlefield...</a></li>
-<li><a href="https://www.eetasia.com/huawei-develops-custom-hbm-to-circumvent-chinas-ai-memory-constraints/">Huawei Develops Custom HBM to Circumvent China's AI Memory ...</a></li>
-<li><a href="https://www.unite.ai/huaweis-planned-ai-chip-expansion-faces-memory-supply-constraints/">Huawei’s Planned AI Chip Expansion Faces Memory Supply ...</a></li>
+<li><a href="https://www.linkedin.com/posts/malachigreb_tesla-terafab-aichips-activity-7441133856620969984-wrFc">Tesla Terafab AI Chip Factory Launches, Boosting AI... | LinkedIn</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Huawei`, `#HBM`, `#Semiconductors`, `#AI Hardware`, `#Supply Chain`
+**Tags**: `#Semiconductors`, `#Tesla`, `#Manufacturing`, `#Hardware`, `#AI/ML Infrastructure`
 
 ---
 
 <a id="item-4"></a>
-## [GTA VI successfully ported to Linux, achieving playable 30 FPS performance](https://portwatch-vi.xyz/) ⭐️ 9.0/10
+## [U.S. Self-Storage Operator Converts 347 Sites into AI Data Centers with Microsoft](https://www.tomshardware.com/tech-industry/data-centers/firm-plans-to-turn-self-storage-sites-into-tiny-ai-data-centers-with-microsoft-partnership-residents-protest-proposed-sites-as-developer-says-projects-are-solely-for-that-local-community) ⭐️ 8.5/10
 
-GTA VI has been successfully ported to the Linux operating system, reaching a playable performance level of 30 FPS. This achievement was accomplished in under a month, highlighting the potential of rapid reverse engineering. This breakthrough demonstrates that highly optimized, proprietary AAA games can be made functional on unsupported platforms through community efforts. It suggests that the release of such games on native platforms may be accelerated by the rapid reverse-engineering community. Community feedback indicates the game currently runs at approximately 30 FPS, though performance consistency with 1% lows remains a concern. Some users also noted the high resource demands of the ported version compared to standard PC thresholds.
+The largest U.S. self-storage operator has announced a partnership with Microsoft to convert 347 of its facilities into small, community-focused AI data centers.
+This initiative repurposes existing real estate infrastructure to deploy edge computing capabilities for AI workloads. This move addresses critical bottlenecks in AI infrastructure by leveraging existing self-storage sites that already have power availability and proximity to end-users, thus avoiding the high costs of land acquisition.
+It represents a scalable and innovative approach to distributing AI computing power more effectively within local communities. The project is described as being "solely for that local community," although residents have protested against the proposed sites.
+While self-storage units were not originally designed for AI workloads, they offer logistical advantages such as established electrical connections and distribution networks that can be retrofitted for computing density.
 
-hackernews · notfried · Dec 18, 21:47 · [Discussion](https://news.ycombinator.com/item?id=50957790)
+rss · Tom's Hardware · Dec 19, 12:20
 
-**Background**: Porting games to Linux typically involves running them through compatibility layers like Wine or Proton, which translate Windows API calls into Linux equivalents. While Proton has made running many Windows games on Linux seamless, highly optimized proprietary titles like GTA series often face significant technical hurdles that prevent them from running natively on Linux.
+**Background**: Traditional large-scale data centers face significant challenges including high land acquisition costs, grid connectivity limits, and construction timelines, while edge computing seeks to distribute data processing closer to the point of use to reduce latency.
+Self-storage operators are landlords who lease individual units to tenants for storing personal goods, providing a widespread network of secure, power-equipped facilities that can potentially be adapted for housing low-to-mid density computing hardware.
 
-<details><summary>References</summary>
-<ul>
-<li><a href="https://www.cloudspress.com/wine-proton-and-virtual-machines-explained-how-to-run-windows-software-on-linux/">Wine vs Proton vs Windows VM on Linux : Which Should You Use ?</a></li>
-<li><a href="https://www.gamingonlinux.com/guides/view/how-to-check-game-compatibility-for-linux-steamos-and-steam-deck/">How to check game compatibility for Linux , SteamOS and Steam Deck</a></li>
-<li><a href="https://toxigon.com/advanced-reverse-engineering-techniques-for-pros">Advanced Reverse Engineering Techniques for Pros in 2026 - Toxigon</a></li>
-
-</ul>
-</details>
-
-**Discussion**: Commenters expressed excitement over the rapid progress, with some predicting a fully playable and polished PC version could be achieved within two months. Others highlighted the impressive nature of collaborative, AI-assisted development, while a few critics raised concerns about visual quality and low frame rate stability.
-
-**Tags**: `#Reverse Engineering`, `#Linux Gaming`, `#GTA VI`, `#AI-Assisted Development`, `#Porting`
+**Tags**: `#AI Data Centers`, `#Microsoft`, `#Edge Computing`, `#Real Estate`, `#Infrastructure`
 
 ---
 
 <a id="item-5"></a>
-## [Google Announces New Gemini Helium Model](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/) ⭐️ 9.0/10
+## [Micron Reports Record 86.7% Gross Margin Amid Severe DRAM Shortage](https://www.tomshardware.com/pc-components/dram/micron-hits-an-eye-watering-86-7-percent-gross-margin-after-a-621-percent-jump-driven-by-increased-memory-pricing-company-is-already-sold-out-for-2027-and-half-of-2028) ⭐️ 8.5/10
 
-Google has introduced a new AI model called 'Gemini Helium.' This release adds another entry to the Gemini lineup, featuring distinct performance characteristics at different thinking levels. As a major release from a leading AI provider, this new model impacts the competitive landscape of large language models (LLMs) and offers developers another high-performance tool for latency-sensitive applications. Benchmarks indicate that Gemini Helium combines speed and intelligence, making it particularly well-suited for long-horizon multi-agent tasks. Users note that the model's performance varies significantly depending on the specific thinking level utilized.
+Micron reported $63.6 billion in revenue for the first quarter of 2027, with gross margin surging to 86.7%, a 30.7 percentage point increase driven by skyrocketing memory prices. The company warned that 2027 will be even worse for supply and prices, with production already sold out through 2027 and half of 2028. This historic margin spike signals a critical paradigm shift in the hardware supply chain, as severe DRAM scarcity heavily impacts AI infrastructure costs and component availability through at least 2028. Tech companies relying on memory allocations face significantly higher operational budgets amid this prolonged global shortage. Micron's gross margin jumped to 86.7% from 56% in the same quarter last year, while the company forecast fiscal second quarter revenue of approximately $68 billion with earnings per share of $43.15. CEO Sanjay Mehrotra previously expected the shortage to last through 2027, with supply gradually improving only by 2028.
 
-hackernews · _hmj · Dec 18, 16:33 · [Discussion](https://news.ycombinator.com/item?id=50953587)
+rss · Tom's Hardware · Dec 18, 21:00
 
-**Background**: Gemini is Google's suite of large language models developed to compete with systems like Claude and GPT. The AI industry currently releases models with varying capabilities and specializations frequently, requiring developers to constantly evaluate which model is best for a specific task.
+**Background**: DRAM (Dynamic Random Access Memory) is a critical component in modern computing, increasingly in demand for high-bandwidth memory used in AI processors. The 2025-present global memory supply shortage is driven by massive AI data center expansion, where manufacturers prioritize high-profit HBM production over standard DRAM. This shift has created a scarcity that forces hardware manufacturers to compete for limited allocations at premium prices.
 
-**Discussion**: The community reaction highlights a major frustration with Google's cryptic model naming conventions, making it difficult for casual users to track and compare capabilities. While some users praise the model's value and its strong performance in multi-agent benchmarks, others argue that Google's broader branding is negatively impacted by the perception of its search and assistant products.
+<details><summary>References</summary>
+<ul>
+<li><a href="https://www.tomshardware.com/pc-components/dram/micron-hits-an-eye-watering-86-7-percent-gross-margin-after-a-621-percent-jump-driven-by-increased-memory-pricing-company-is-already-sold-out-for-2027-and-half-of-2028">Micron hits an eye-watering 86 . 7 % gross margin ... | Tom's Hardware</a></li>
+<li><a href="https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html">Micron (MU) Q1 earnings report 2027</a></li>
 
-**Tags**: `#AI`, `#Machine Learning`, `#LLM`, `#Google`, `#Model Release`
+</ul>
+</details>
+
+**Tags**: `#Hardware Economics`, `#AI Infrastructure`, `#Memory`, `#Supply Chain`, `#Semiconductors`
 
 ---
 
 <a id="item-6"></a>
-## [Mistral 5 Flash claims top open AI model spot outside China with Nvidia's help](https://www.tomshardware.com/tech-industry/artificial-intelligence/mistral-5-flash-vies-for-the-crown-as-top-open-ai-model-outside-china-with-nvidias-help-smaller-95b-nano-fits-on-a-single-h100-and-beats-mistrals-own-1t-flagship) ⭐️ 8.5/10
+## [GitLab Adds Post-Quantum SSH Key Support](https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/) ⭐️ 8.0/10
 
-Mistral 5 Flash and Nano are new open-weights AI models that were pretrained with the assistance of Nvidia. The smaller Nano variant achieves superior performance while running on a single H100 GPU, outperforming Mistral's own larger 1T flagship model. This release represents a major efficiency breakthrough, as it demonstrates that smaller open models can now compete with or exceed larger flagships in performance. It significantly lowers the hardware barriers for developers, making advanced AI capabilities more accessible in local or enterprise environments. Mistral 5 Flash and Nano scored 40.4 and 35.6 respectively on the Artificial Analysis index, establishing new benchmarks for open models. A key technical detail is the 95B Nano variant's ability to fit entirely on a single H100 GPU, a rare efficiency achievement for a model of that scale.
+GitLab has announced that GitLab.com now supports post-quantum SSH keys, integrating quantum-resistant security standards into a major developer platform. This update represents a significant milestone in transitioning widely-used infrastructure to quantum-resistant security, impacting millions of developers and organizations. Community discussion highlights a key trade-off: while ML-DSA-44 and ML-KEM-768 levels were adopted, the significantly larger key sizes of higher levels like ML-DSA-87 and ML-KEM-1024 present challenges for existing systems.
 
-rss · Tom's Hardware · Dec 18, 12:10
+hackernews · kuahyeow · Dec 19, 03:32 · [Discussion](https://news.ycombinator.com/item?id=50961089)
 
-**Background**: The AI model landscape is currently split into closed-source systems and open-weights models, with the latter becoming increasingly competitive. Hardware efficiency is a critical metric for open models, as running large models traditionally requires multi-GPU setups that are expensive and difficult to deploy. The H100 GPU is currently a high-end standard in AI training and inference, and running a model on a single card is a major milestone for practical deployment.
+**Background**: Post-quantum cryptography (PQC) refers to cryptographic algorithms that are believed to be secure against a quantum computer. The National Institute of Standards and Technology (NIST) standardized several PQC algorithms, including ML-DSA (for signatures) and ML-KEM (for key exchange), based on lattice cryptography.
 
-**Tags**: `#AI Models`, `#Mistral`, `#Open Source`, `#Efficiency`, `#Nvidia`
+**Discussion**: Developers noted that while some chose to implement larger, more robust PQC key sizes, the industry opted for smaller keys due to practical constraints; others questioned why stateless hash-based schemes like SLH-DSA were not used, while a key limitation identified was the lack of support for hardware-backed keys like YubiKey.
+
+**Tags**: `#Post-Quantum`, `#Security`, `#GitLab`, `#SSH`, `#Cryptography`
 
 ---
 
 <a id="item-7"></a>
-## [Anthropic's Verified Rattle Parser Reveals Three Critical Bugs](https://modulovalue.com/blog/bugs-in-a-verified-parser/) ⭐️ 8.0/10
+## [Scientists Develop Digestible Zinc-Gold Noodle Battery for Implanted Devices](https://www.tomshardware.com/peripherals/wearable-tech/scientists-build-edible-noodle-battery-to-power-implanted-devices-digestible-energy-source-stores-enough-power-to-run-pacemakers-nerve-stimulators-daily) ⭐️ 7.5/10
 
-An analysis identified three bugs in the frontend of Anthropic's Rattle parser, which was previously certified as formally verified using Lean. The flaws cause the parser to incorrectly reject valid code, challenging the assumption that formal verification eliminates errors in complex software components. This discovery highlights the significant gap between formal verification in mathematics and in complex software engineering, as specifying correctness for programs involves thousands of lines of code and subjective edge cases. It serves as a reality check for the industry's growing reliance on verified systems to ensure the safety of AI agents and generated code. All three bugs are classified as incorrect rejections, meaning they err on the safe side by refusing valid code rather than accepting invalid or malicious input. Furthermore, Anthropic's Rattle threat model README explicitly acknowledges that the frontend parser is a trusted component, meaning these bugs align with the project's stated limitations.
+Researchers have developed flexible, biocompatible zinc-gold battery noodles that can be ingested daily to power implants in the gastrointestinal tract. These two-inch strands harvest energy from gastric fluids and magnetically connect to devices as they pass. This innovation addresses the challenge of powering long-term implantable medical devices by utilizing a digestible, renewable source of energy. It could significantly improve patient comfort and the monitoring capabilities of gastrointestinal devices. The battery uses zinc as the electron donor and gold as the receiver, both of which are biocompatible and proven safe in the body. A single two-inch strand stores approximately 18 times the daily energy requirement of a standard pacemaker.
 
-hackernews · modulovalue · Dec 18, 23:17 · [Discussion](https://news.ycombinator.com/item?id=50958822)
+rss · Tom's Hardware · Dec 19, 11:30
 
-**Background**: Rattle is a compiler developed by Anthropic that allows AI agents to write and execute Rust code safely. Formal verification uses mathematical proof to guarantee that a program behaves according to a specific specification, a technique that has gained popularity with proof assistants like Lean. However, for large software systems, the act of writing a precise specification itself is a massive and error-prone task, making 'verified' a complex claim.
+**Background**: Implanted medical devices like pacemakers and nerve stimulators traditionally rely on internal batteries that require invasive surgical replacement when depleted. The development of biodegradable and edible electronics aims to create non-invasive power sources that can be naturally excreted by the body after use.
 
-**Discussion**: The community agrees that formal verification is far more practical for mathematics than for software due to the sheer volume of edge cases involved. Commentators also point out that the bugs are harmless in a security context (since they only reject valid code) and highlight that generating specifications using LLMs is a form of validation rather than true verification.
-
-**Tags**: `#formal-verification`, `#security`, `#anthropic`, `#software-bugs`, `#compiler`
+**Tags**: `#biomedical-engineering`, `#wearable-tech`, `#energy-harvesting`, `#materials-science`, `#research`
 
 ---
 
 <a id="item-8"></a>
-## [ATor dashboard and community tools aid Anna's Archive torrent preservation](https://project-elyx.github.io/ATor/) ⭐️ 8.0/10
+## [Open-source tool fixes Nvidia laptop GPU power reading bug](https://www.tomshardware.com/pc-components/gpus/free-open-source-tool-revives-nvidia-gaming-laptops-stuck-at-210-mhz-with-impossible-752w-power-readings-workaround-needs-no-gpu-flashing-one-owners-game-went-from-15-27-fps-to-69-115-fps) ⭐️ 7.5/10
 
-A Hacker News discussion highlighted the ATor dashboard, which helps users triage and resourcing Anna's Archive torrent swarms, and shared complementary community tools like seedkeeper and updated fork repositories. Effective torrent seeding is critical for keeping the massive, open-access book and paper repositories of Anna's Archive available against takedowns and server failures. Contributors suggested renaming the 'dead' category to 'unseeded' to reflect transient states, and shared specific utilities for automated seeding and data ingestion from updated buckets.
+A free open-source tool on GitHub has been released that bypasses false power readings, allowing Nvidia gaming laptops stuck at 210 MHz to boost their clock speeds normally. This workaround avoids the need for flashing the GPU BIOS. This tool significantly impacts a large user base of Nvidia gaming laptop owners experiencing severe performance throttling. It provides a non-invasive and accessible method to restore near-normal performance, with one user reporting a jump from 15-27 fps to 69-115 fps. The issue stems from impossible 752W power readings that incorrectly trigger thermal or power limits on laptops with lower TDP budgets. The tool specifically addresses this false positive to allow the GPU to operate within its actual safe limits.
+
+rss · Tom's Hardware · Dec 19, 11:05
+
+**Background**: Nvidia GPUs use power management systems that throttle clock speeds to prevent overheating or exceeding power limits. In laptop environments, these limits are strict to prevent battery drain and hardware damage. When sensors report incorrect data, such as a false 752W reading, the system may incorrectly assume a power fault and lock the GPU at a minimal safe frequency of 210 MHz.
+
+**Tags**: `#Hardware`, `#Nvidia`, `#Gaming`, `#Open-Source`, `#Linux`
+
+---
+
+<a id="item-9"></a>
+## [Former Employees Claim OpenAI and Anthropic Prioritized Commercial Success Over AI Safety](https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety) ⭐️ 7.0/10
+
+前员工发布报告称，OpenAI 和 Anthropic 在决策过程中将赢得市场优先于安全措施。该事件引发了社区关于 AI 安全与网络安全界限的激烈辩论。 This controversy significantly impacts public trust in major AI laboratories and the broader governance of artificial intelligence. It forces the industry to clarify the distinct risks of unintended model harm versus intellectual property theft. Critics note that specific claims, such as the modification of security requirements for the Claude Opus 4 launch, may confuse cybersecurity with AI safety. Additionally, there is debate over the lack of concrete examples of harm caused by 'unsafe' releases.
+
+hackernews · pseudolus · Dec 19, 13:39 · [Discussion](https://news.ycombinator.com/item?id=50964854)
+
+**Background**: AI safety focuses on preventing the unintentional harms and unexpected behaviors of artificial intelligence systems, which is distinct from cybersecurity that protects network infrastructure and model weights from theft. The debate is fueled by the lack of clear, quantifiable metrics for 'AI disasters', making safety goals vague compared to the tangible objectives of commercial success.
+
+**Discussion**: Community discussion is divided, with some arguing that vague safety goals naturally lose to clear business targets, while others demand concrete examples of harm from 'unsafe' releases. A prominent counterargument claims the article conflates model theft protection with genuine AI safety risks, noting that a specific launch incident involved only minor security downgrades.
+
+**Tags**: `#AI Safety`, `#OpenAI`, `#Anthropic`, `#Industry Criticism`, `#Corporate Governance`
+
+---
+
+<a id="item-10"></a>
+## [Muse Glimmer 1.5](https://dev.meta.ai/models/muse-glimmer) ⭐️ 7.0/10
+
+Meta released Muse Glimmer 1.5, an open-weights 30B multimodal AI model, which community feedback notes performs competitively with recent releases but still faces usability hurdles in practical applications.
+
+hackernews · giancarlostoro · Dec 18, 21:24 · [Discussion](https://news.ycombinator.com/item?id=50957517)
+
+**Tags**: `#AI Models`, `#Meta`, `#Open Source`, `#Multimodal`, `#LLM`
+
+---
+
+<a id="item-11"></a>
+## [Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook](https://weirdware.io/aurora/cyberpunk-performance.html) ⭐️ 7.0/10
+
+Cyberpunk 2077 achieves 70fps on Linux running on M5 Max MacBooks, demonstrating viable high-end gaming performance on Apple Silicon via Linux environments.
+
+hackernews · cwaffles · Dec 19, 01:31 · [Discussion](https://news.ycombinator.com/item?id=50960211)
+
+**Tags**: `#Apple Silicon`, `#Linux`, `#Gaming`, `#Cyberpunk 2077`, `#M5 Max`
+
+---
+
+<a id="item-12"></a>
+## [GTA VI Now Playable at 30 FPS on Linux](https://portwatch-vi.xyz/) ⭐️ 7.0/10
+
+GTA VI has been successfully ported and is playable at 30 FPS on Linux through a large-scale collaborative effort involving AI-assisted reverse engineering.
+
+hackernews · notfried · Dec 18, 21:47 · [Discussion](https://news.ycombinator.com/item?id=50957790)
+
+**Tags**: `#gaming`, `#linux`, `#ai-development`, `#software-engineering`, `#gta-vi`
+
+---
+
+<a id="item-13"></a>
+## [Microsoft Backs Off New Outlook Push, Classic App Supported Until at Least 2035](https://www.techpowerup.com/355953/microsoft-backs-off-new-outlook-push-classic-app-supported-until-at-least-2035) ⭐️ 6.5/10
+
+Microsoft has extended support for classic Outlook on Windows to at least 2035 and canceled the planned automatic switch to new Outlook in March 2027, granting admins full control over the migration timeline.
+
+rss · TechPowerUp News · Dec 18, 22:41
+
+**Tags**: `#Microsoft`, `#Outlook`, `#Enterprise`, `#Support Lifecycle`, `#Product Update`
+
+---
+
+<a id="item-14"></a>
+## [Kioxia Acquires Toshiba's Philippine SSD Assembly Plant for Data Center Focus](https://www.techpowerup.com/355949/kioxia-to-acquire-toshibas-philippine-ssd-assembly-plant) ⭐️ 6.5/10
+
+Kioxia has agreed to acquire the SSD manufacturing business of Toshiba Information Equipment (Philippines) through a new company. This acquisition transfers control of the facility established in 1995 to Kioxia, allowing it to directly manage the assembly of its data center and enterprise SSDs. This vertical integration provides Kioxia with greater manufacturing flexibility and supply chain stability. It is particularly significant as the company aims to meet the growing demand for storage driven by AI infrastructure buildouts. The deal specifically covers SSD assembly and does not involve new NAND flash fabrication or additional memory manufacturing capacity. In the short term, the impact is focused on Kioxia's existing enterprise and data center SSD supply chain rather than consumer products.
+
+rss · TechPowerUp News · Dec 18, 21:05
+
+**Background**: Kioxia originated as Toshiba Memory Corporation, a spin-off from Toshiba in 2017. The Philippines, specifically Laguna Technopark, has been a key region for electronics manufacturing for decades. For storage manufacturers, vertically integrating assembly processes helps mitigate risks and improve response times for high-priority sectors like AI data centers.
+
+**Tags**: `#Kioxia`, `#SSD`, `#Hardware`, `#Supply Chain`, `#AI Infrastructure`
+
+---
+
+<a id="item-15"></a>
+## [Nvidia mandates AI cloud providers track actual GPU users](https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidias-new-rules-force-ai-clouds-to-track-who-really-rents-their-ai-gpus-move-targets-chinese-remote-access-risks-shipment-delays) ⭐️ 6.5/10
+
+Nvidia has implemented new rules that shift the responsibility for unauthorized hardware access to cloud service providers, requiring them to track and verify the actual end users of rented AI GPUs. This policy change significantly impacts AI infrastructure compliance and supply chain security, specifically targeting unauthorized remote access risks from restricted entities and aiming to prevent shipment delays. The new rules effectively transfer liability for hardware misuse from the manufacturer to cloud service providers, forcing them to implement identity verification and monitoring systems for their GPU rental services.
+
+rss · Tom's Hardware · Dec 19, 15:50
+
+**Background**: Nvidia, founded in 1993, is a major player in the AI computing sector, having broadened its focus from gaming GPUs to high-end artificial intelligence and supercomputing hardware. In the context of global trade restrictions, preventing the diversion of advanced AI chips to unauthorized users, particularly through remote cloud access, has become a critical supply chain security challenge.
+
+**Tags**: `#Nvidia`, `#AI Clouds`, `#Compliance`, `#Cybersecurity`, `#Supply Chain`
+
+---
+
+<a id="item-16"></a>
+## [AC Outdoor Unit Converted into PC Case Cuts GPU Temps by 30°C](https://www.tomshardware.com/pc-components/pc-cases/gaming-pc-stuffed-inside-an-outdoor-air-conditioning-unit-runs-30c-cooler-on-the-rtx-3080-gpu-intel-core-i9-14900k-cpu-temps-drop-to-20c) ⭐️ 6.5/10
+
+An enthusiast known as TrashBench converted an old outdoor air conditioning unit into a functional PC case, housing a Core i9-14900K and an RTX 3080 GPU. This setup achieved a 30°C drop in GPU operating temperatures and allowed the CPU to idle at just 20°C. While a niche and impractical DIY solution for average gamers, the project demonstrates the extreme thermal efficiency of heat exchangers typically used in HVAC systems. It serves as a creative benchmark for PC cooling enthusiasts seeking alternative, high-performance thermal management approaches. The specific performance metrics show the RTX 3080 running 30°C cooler than in standard cases, while the Intel Core i9-14900K CPU idles at a remarkably low 20°C. The physical modification involved completely carving out the original AC internals to accommodate the PC components.
+
+rss · Tom's Hardware · Dec 19, 14:50
+
+**Background**: Standard PC cases typically rely on airflow generated by fans to move air over heatsinks to dissipate heat, a process that becomes less efficient in hot ambient environments. Outdoor air conditioning units are already built with high-efficiency condensers and compressors designed to handle intense thermal loads. By repurposing these specialized industrial cooling structures, the builder bypassed the need for traditional PC cooling infrastructure, allowing the system to maintain near-ambient or even below-ambient temperatures on the components.
+
+**Tags**: `#PC Hardware`, `#Cooling`, `#DIY`, `#Gaming PC`, `#Overclocking`
+
+---
+
+<a id="item-17"></a>
+## [Hacker News debates Anthropic's closed models threatening scientific freedom](https://twitter.com/mark_k/status/2134189805395120497) ⭐️ 6.0/10
+
+A Hacker News discussion is criticizing Anthropic and other closed AI labs for restricting model access, arguing that refusals and limitations on topics like computational chemistry and cybersecurity are becoming major threats to scientific freedom and practical utility. This debate highlights a growing concern in the AI community that closed, proprietary models are creating a chilling effect on open scientific research and everyday utility. Commenters note that while closed models may be smarter, open-source models are now practically more useful for research because they lack the strict refusal policies of proprietary systems.
+
+hackernews · fauigerzigerk · Dec 19, 14:06 · [Discussion](https://news.ycombinator.com/item?id=50965083)
+
+**Background**: Anthropic is an AI company that develops the Claude series of proprietary large language models. In the AI industry, models are either open-source, where the weights and code are freely available, or closed/proprietary, where access is restricted and usage is governed by company policies. This distinction matters because researchers often rely on unrestricted access to AI tools to explore sensitive topics in science and cybersecurity.
+
+**Discussion**: Commenters express frustration that closed models' constant refusals make open-source alternatives more practical, while others compare the situation to historical censorship, citing a 1501 Pope Alexander VI quote on controlling printers. Some also share practical anecdotes about locally running open models outperforming closed alternatives on specific technical tasks.
+
+**Tags**: `#AI_Ethics`, `#Open_Source_AI`, `#Scientific_Freedom`, `#AI_Policy`, `#Anthropic`
+
+---
+
+<a id="item-18"></a>
+## [Community refines ATor tool for triaging Anna's Archive torrents](https://project-elyx.github.io/ATor/) ⭐️ 6.0/10
+
+The community is actively improving ATor, a tool for managing Anna's Archive torrent swarms, by suggesting changes to status labels and providing alternative implementations. These improvements make it easier for volunteers to prioritize preserving 'dead' or unseeded torrents, which is crucial for maintaining the decentralized archive of academic and literary works. A user suggests renaming the 'dead' category to 'partially available' because torrents can still be 99% complete, and another shared a Go-based CLI tool called 'seedkeeper' to automate seeding on a seedbox.
 
 hackernews · rendx · Dec 18, 18:06 · [Discussion](https://news.ycombinator.com/item?id=50955002)
 
-**Background**: Anna's Archive is a shadow library index aggregating data from LibGen, Sci-Hub, and Z-Library, which relies on BitTorrent for mass data distribution. A 'seed' is a computer sharing the entire file to ensure others can download it.
+**Background**: Anna's Archive is a search engine for shadow libraries that aggregates metadata from sites like Z-Library and Sci-Hub. The actual files are distributed via BitTorrent, meaning they are only available as long as volunteers continue to 'seed' or share them.
 
 <details><summary>References</summary>
 <ul>
 <li><a href="https://project-elyx.github.io/ATor/">ATor — Torrent Swarm Triage</a></li>
 <li><a href="https://en.wikipedia.org/wiki/Anna's_Archive">Anna ' s Archive - Wikipedia</a></li>
-<li><a href="https://annas-archive.is/">Anna ' s Archive | Free Ebooks & Textbooks Library</a></li>
 
 </ul>
 </details>
 
-**Discussion**: The community expressed strong agreement on the need for better terminology regarding torrent health and shared specific resource-saving tools. Users also debated whether distributed object storage might be superior to torrents for preserving less popular academic items.
+**Discussion**: The discussion focuses on the accuracy of torrent health labels, the urgent need to generate SHA-256 hashes for preservation before AI creates fakes, and the use of automated tools to manage seedbox resources.
 
-**Tags**: `#P2P`, `#Data Preservation`, `#Annas-Archive`, `#Seedbox`, `#HackerNews`
-
----
-
-<a id="item-9"></a>
-## [Redis confirms signing key breach via hijacked GitHub accounts](https://knoxcall.com/blog/article/redis-github-breach-package-signing-key) ⭐️ 8.0/10
-
-Redis confirmed that attackers hijacked two engineers' GitHub accounts to push malicious workflows that exfiltrated CI/CD secrets, leading to the compromise of package signing keys. The incident resulted in new Linux signing keys being issued to secure software updates. This breach significantly impacts the software supply chain by compromising the integrity of Redis package verification, posing risks to developers relying on signed updates. It highlights the critical vulnerability of corporate CI/CD environments to account takeover and secret exposure. The attack occurred on December 14, 2026, where the attacker dumped CI secrets into Redis-maintained repositories by exploiting the hijacked accounts. Notable details include the confusing timeline of public key changes and the lack of mandatory multi-factor authentication for corporate secrets in some configurations.
-
-hackernews · MadrasThorn · Dec 18, 20:56 · [Discussion](https://news.ycombinator.com/item?id=50957204)
-
-**Background**: Redis is a widely-used in-memory data store that often requires secure, cryptographically signed software packages to prevent tampering. Package signing involves using a private key to sign releases, which downstream users verify using a public key to ensure integrity. Compromising this key allows attackers to distribute malicious software under the guise of legitimate updates.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://labs.cloudsecurityalliance.org/research/csa-research-note-redis-ci-signing-key-exposure-20261216-csa/">Redis CI Compromise: Signing Keys Within Reach of Benchmark ...</a></li>
-<li><a href="https://linuxsecurity.com/features/redis-supply-chain-attack-linux-package-signing">Redis Supply Chain Attack Prompts New Linux Signing Keys</a></li>
-<li><a href="https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/">Redis suffers security breach exposing customer database backups</a></li>
-
-</ul>
-</details>
-
-**Discussion**: The community discussion focused heavily on the lack of multi-factor authentication for corporate secrets and the recurring nature of CI/CD breaches. Users also expressed frustration over personal accounts having more security features than corporate ones and noted issues with changing public key URLs.
-
-**Tags**: `#Security`, `#Redis`, `#Supply Chain`, `#CI/CD`, `#Infrastructure`
-
----
-
-<a id="item-10"></a>
-## [CockroachDB Shifts New Versions to Closed-Source Development](https://www.cockroachlabs.com/blog/source-code-protection/) ⭐️ 8.0/10
-
-Cockroach Labs announced that new versions of CockroachDB and Pebble will have their source code developed privately, ending the previous open-source model for future releases. This significant shift in one of the major distributed databases impacts the broader infrastructure ecosystem and raises concerns about the security of proprietary code in the age of AI-powered reverse engineering. CockroachDB was source-available from 2019, and this move marks a change where new source code will no longer be released. The community notes that existing forks like Oxide's version of 22.1 and Cloudflare's private fork are now maintained separately.
-
-hackernews · aghuang · Dec 18, 20:50 · [Discussion](https://news.ycombinator.com/item?id=50957123)
-
-**Background**: CockroachDB is a popular distributed SQL database developed by Cockroach Labs, which previously used a Business Source License (BSL) before some older versions were re-licensed as Apache-v2. 'Source-available' means the code is distributed to users but typically under a restrictive license, whereas closed-source means no source code is distributed. 'Security through obscurity' is a security concept where system details are hidden to prevent attacks, a practice often criticized in favor of open code for better auditing.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://www.cockroachlabs.com/blog/source-code-protection/">CockroachDB Moves to Private Source Code Development</a></li>
-<li><a href="https://en.wikipedia.org/wiki/Security_through_obscurity">Security through obscurity - Wikipedia</a></li>
-<li><a href="https://arxiv.org/html/2501.18669">The Pitfalls of “Security by Obscurity” And What They Mean ...</a></li>
-
-</ul>
-</details>
-
-**Discussion**: Community discussions highlight a divide between those who view the move as a standard business decision and those who warn that AI capabilities weaken the security argument of closed source. Some users pointed out the timing relative to Cloudflare hiring for their fork, while others noted that existing forks like Oxide and Cloudflare's will continue to operate independently.
-
-**Tags**: `#Databases`, `#Open Source`, `#Licensing`, `#CockroachDB`, `#Infrastructure`
-
----
-
-<a id="item-11"></a>
-## [OpenAI Unveils GPT-Live-1.2 with Full-Duplex Video](https://openai.com/index/introducing-gpt-live-1-2/) ⭐️ 8.0/10
-
-OpenAI has released GPT-Live-1.2, an upgraded model featuring full-duplex video and audio capabilities. The new release allows the AI to see, listen, and speak simultaneously, enabling real-time reactive interactions. This milestone allows AI to proactively chime in during real-time activities, such as gaming or yoga, by processing continuous video streams. It shifts the AI interaction paradigm from turn-based to overlapping, multimodal communication. The release includes a new speech_eagerness parameter that allows developers to adjust model response speed. It also introduces 10 additional voices, bringing the total available option to 40.
-
-hackernews · ilkkao · Dec 18, 16:04 · [Discussion](https://news.ycombinator.com/item?id=50953208)
-
-**Background**: Full-duplex communication refers to systems that can send and receive data simultaneously without waiting for the other party to finish. In AI, this means the model can keep listening to your voice and camera feed even while it is talking to you.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://openai.com/index/introducing-gpt-live-1-2/">Introducing GPT-Live-1.2 with full - duplex video | OpenAI</a></li>
-<li><a href="https://community.openai.com/t/introducing-gpt-live-1-2-with-full-duplex-video/1439661">Introducing GPT‑Live‑1.2 with full-duplex video</a></li>
-
-</ul>
-</details>
-
-**Discussion**: Developers are excitedly integrating the model into gaming setups, while some power users have expressed concern about latency and perceived performance downgrades compared to earlier versions. The community remains divided on whether the release's use cases are clearly defined.
-
-**Tags**: `#OpenAI`, `#Multimodal AI`, `#Real-time Interaction`, `#GPT-Live`, `#Computer Vision`
-
----
-
-<a id="item-12"></a>
-## [Top Ten IC Design Houses Post 81% YoY Revenue Growth in 3Q26](https://www.dramexchange.com/WeeklyResearch/Post/2/12928.html) ⭐️ 8.0/10
-
-TrendForce reports that the world's top ten fabless IC design houses achieved a combined revenue of US$168.57 billion in Q3 2026, representing an 81% year-over-year increase. NVIDIA and Broadcom led the sector with triple-digit YoY revenue growth driven by surging AI demand, while interconnect and networking chip suppliers also saw significant benefits. This growth underscores the dominant role of AI infrastructure in reshaping the global semiconductor landscape, with custom chip business becoming a critical growth engine. The sector's expansion highlights how data center and computing needs are now the primary drivers of the chip industry's economic performance. TrendForce notes that the U.S. has expanded export restrictions on advanced chips to include remote access to computing resources, which could impact demand for key components like switches and optical modules. This geopolitical factor warrants close attention as it may affect future data center construction.
-
-rss · DRAMeXchange (TrendForce) · Dec 18, 15:44
-
-**Background**: A fabless IC design house refers to a semiconductor company that designs chips but outsources manufacturing to foundries, creating a distinct division of labor in the industry. Broadcom and NVIDIA are key players that develop specialized chips for AI, where Broadcom is particularly notable for its custom chip business that powers major AI infrastructure. This business model allows designers to focus on innovation while leveraging specialized manufacturing capabilities.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://en.wikipedia.org/wiki/Fabless_manufacturing">Fabless manufacturing - Wikipedia</a></li>
-<li><a href="https://www.arnoldporter.com/en/perspectives/advisories/2026/12/bis-interim-final-rule-restricts-remote-access-to-advanced-semiconductors">BIS Interim Final Rule Restricts Remote Access to Advanced ...</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#Semiconductors`, `#Market Analysis`, `#AI Hardware`, `#TrendForce`, `#Revenue Growth`
-
----
-
-<a id="item-13"></a>
-## [Anthropic releases Rattle, a new compiler and formal verification language](https://github.com/anthropics/rattle) ⭐️ 7.5/10
-
-Anthropic has released 'Rattle', a new programming language and compiler designed as a pre-release research artifact to share specific technical ideas with the community. The project focuses on formal verification of programs, aiming to ensure high security and reliability in code execution. This release signals a major push by a leading AI company into compiler design and formal methods, bridging the gap between AI-generated code and rigorous mathematical correctness. By leveraging LLMs for verification, Anthropic may set a new standard for secure software engineering and automated code auditing. The Rattle language is currently a research artifact, meaning it lacks a stable API and is primarily shared to solicit feedback on its design. One key technical limitation is the difficulty in evaluating its refinement theorem, as the documentation provides limited descriptions of underlying fairness assumptions, making practical applicability hard to judge.
-
-hackernews · guybedo · Dec 18, 16:15 · [Discussion](https://news.ycombinator.com/item?id=50953345)
-
-**Background**: Formal verification is a mathematical technique used to prove that a program behaves exactly as intended, which is crucial for safety-critical systems. Traditionally, this process is extremely labor-intensive and difficult to scale, but modern approaches are starting to explore how large language models can assist in automating these complex logical proofs.
-
-**Discussion**: Community reactions are mixed, with creators actively engaging users while external developers like the creator of 'Cinch' note that similar challenges are being addressed by competing research efforts. There is significant skepticism regarding the practical usability of Rattle's verification features, particularly concerning the lack of clear documentation on its mathematical assumptions.
-
-**Tags**: `#Programming Languages`, `#Anthropic`, `#Compiler Design`, `#AI Engineering`
-
----
-
-<a id="item-14"></a>
-## [Microsoft extends classic Outlook support to 2035, cancels forced migration](https://www.techpowerup.com/355953/microsoft-backs-off-new-outlook-push-classic-app-supported-until-at-least-2035) ⭐️ 7.5/10
-
-Microsoft announced on December 16 that support for classic Outlook on Windows will be extended from 2029 to at least 2035 to align with on-premises Exchange Server. Simultaneously, the company canceled the planned automatic forced migration to the new Outlook in March 2027, leaving the transition entirely in the hands of IT administrators. This policy reversal is significant for enterprise IT departments because it protects organizations relying on legacy integrations and custom scripts that depend on the classic Outlook architecture. It provides a long-term stability window for businesses that are not yet ready to adopt the new web-based client. The new Outlook still lacks critical features supported by the classic version, specifically VBA macros and the MAPI interface, which is likely why Microsoft needed more time. A new button will appear in classic Outlook in January 2027 allowing users to launch the new app without closing the classic one, facilitating a smoother transition.
-
-rss · TechPowerUp News · Dec 18, 22:41
-
-**Background**: Classic Outlook is the traditional desktop mail client for Windows, heavily relied upon by enterprises for its stability and support for MAPI (Message API) and VBA automation. Microsoft has been gradually shifting users to "New Outlook," which is a web-based application that runs on various platforms, but it historically lacked the deep customization options of the classic desktop version.
-
-**Tags**: `#Microsoft`, `#Outlook`, `#Windows`, `#Enterprise IT`, `#Productivity`
-
----
-
-<a id="item-15"></a>
-## [Researchers: Closed-loop cooling cuts on-site data center water use to near-zero](https://www.tomshardware.com/tech-industry/data-centers/texas-researchers-show-closed-loop-ai-data-center-cooling-reduces-water-consumption-to-nearly-zero-with-digital-3d-model-off-site-usage-still-offsets-much-of-the-benefit-of-the-cooling-system) ⭐️ 7.5/10
-
-Texas researchers have demonstrated that closed-loop AI data center cooling combined with a digital 3D model can reduce on-site water consumption to nearly zero. However, the study notes that the off-site water usage associated with power generation largely offsets the benefits of this local cooling innovation. This innovation is critical for the sustainability of expanding AI infrastructure by proving that water-intensive on-site cooling can be virtually eliminated. It provides a nuanced perspective on environmental impact, highlighting that data centers must address power generation to achieve true water footprint reduction. The system utilizes a digital 3D model to optimize the closed-loop chip cooling process. While the on-site water footprint becomes minimal, the public grid and power plants remain the primary source of the water footprint.
-
-rss · Tom's Hardware · Dec 18, 16:00
-
-**Background**: Traditional data centers often use water for cooling, but power generation requires even more water to keep power plants running. As AI workloads increase electricity demand, the water footprint of the energy supply chain has become a major community and environmental concern.
-
-**Tags**: `#AI Infrastructure`, `#Sustainability`, `#Data Center Cooling`, `#Energy Consumption`, `#Water Footprint`
-
----
-
-<a id="item-16"></a>
-## [Chinese AI Hyperscalers Cut Long-Term Memory Commitments as Domestic Fabs Ramp Up](https://www.tomshardware.com/pc-components/dram/chinese-ai-hyperscalers-seek-to-reduce-memory-purchases-under-long-term-commitments-3d-nand-and-dram-demand-sinks-due-to-tight-us-chip-export-restrictions) ⭐️ 7.5/10
-
-Demand from Chinese hyperscalers for 3D NAND and DRAM is weakening as domestic producers CXMT and YMTC accelerate their production capacity. This shift signals a structural decoupling of China's memory market from global trends, potentially affecting international pricing and supply chain resilience. While domestic production is expanding, no Chinese manufacturer has yet achieved volume production of High Bandwidth Memory (HBM), which remains a critical bottleneck.
-
-rss · Tom's Hardware · Dec 18, 12:30
-
-**Background**: Long-term commitments are a primary mechanism for global memory procurement, allowing suppliers to secure future allocation. CXMT and YMTC are the twin pillars of China's drive for memory self-sufficiency, operating under strict US chip export restrictions that limit access to advanced foreign technologies.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://www.tomshardware.com/tech-industry/semiconductors/the-state-of-chinas-memory-industry-in-2026-cxmt-and-ymtc-are-booming-but-hbm-remains-a-headache">The state of China's memory industry in 2026 — CXMT and YMTC ...</a></li>
-<li><a href="https://www.scmp.com/tech/big-tech/article/3375363/chinas-memory-chipmakers-are-catching-industry-leaders-what-happens-when-they-do">In Focus | China’s memory chipmakers are catching up to ...</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#AI Infrastructure`, `#Supply Chain`, `#Semiconductors`, `#Market Trends`, `#China Tech`
-
----
-
-<a id="item-17"></a>
-## [Senate summons Nvidia executives for testimony on AI chip smuggling into China](https://www.tomshardware.com/tech-industry/policy/senate-summons-nvidia-board-members-and-general-counsel-in-chip-smuggling-probe-bis-boss-jeffrey-kessler-also-called-to-give-testimony) ⭐️ 7.5/10
-
-The U.S. Senate Banking Committee has summoned multiple Nvidia board members and general counsel Tim Teter to give public testimony on alleged smuggling of advanced AI chips into China. This escalation signals that export control enforcement is moving beyond federal agencies to include congressional oversight of major corporate actors. It could result in new regulations, fines, or further restrictions on chip sales, impacting global AI supply chains. The hearing is focused on specific allegations of smuggling that bypass U.S. export controls, which are designed to prevent advanced semiconductors from reaching restricted destinations.
-
-rss · Tom's Hardware · Dec 18, 12:00
-
-**Background**: The United States government actively enforces export controls to prevent advanced AI chips and technology from reaching China to maintain a technological advantage. Nvidia is the world's leading supplier of these chips, and any violations threaten national security strategies and global tech diplomacy.
-
-**Tags**: `#AI Chips`, `#Export Controls`, `#Nvidia`, `#Geopolitics`, `#US Policy`
-
----
-
-<a id="item-18"></a>
-## [Open-source AI tool compresses agent logs 1.4x tighter and 34x faster than top non-AI rival by using a small LLM](https://www.tomshardware.com/tech-industry/artificial-intelligence/voyage-ais-open-source-compressor-uses-a-small-llm-to-shrink-1gb-of-ai-agent-logs-to-about-69mb-in-minutes-on-one-nvidia-h100-gzip-leaves-about-233mb-but-finishes-in-seconds) ⭐️ 7.5/10
-
-Voyage AI's open-source tool 'ilog' leverages a modified Qwen3 LLM to compress 1GB of AI agent logs to roughly 69MB, achieving 34x faster speeds than non-AI competitors on an Nvidia H100.
-
-rss · Tom's Hardware · Dec 18, 11:30
-
-**Tags**: `#LLM Compression`, `#AI Infrastructure`, `#Open Source`, `#Data Optimization`, `#Nvidia H100`
+**Tags**: `#torrenting`, `#data-management`, `#annas-archive`, `#distributed-storage`, `#community-tools`
 
 ---
 
 <a id="item-19"></a>
-## [Meta releases open-weights Muse Glimmer 1.5 model](https://dev.meta.ai/models/muse-glimmer) ⭐️ 7.0/10
+## [China GPU Shipments Fall 56% Year-Over-Year Due to High Prices](https://www.techpowerup.com/355956/graphics-card-shipments-in-china-drop-56-year-over-year-as-prices-stay-high) ⭐️ 5.5/10
 
-Meta has released Muse Glimmer 1.5, a 30-billion parameter dense open-weights model, available on Hugging Face. Users report significant performance improvements over the previous version, though inference speeds are noticeably slower. This release reinforces Meta's commitment to the open-source AI ecosystem, providing developers with a powerful dense model that competes closely with recent releases from other major players. It highlights a trend in open-weights models where high capability comes with a computational cost. The model features strong vision capabilities, specifically in reading screens and documents, though it lacks finesse in certain structured outputs like image-to-HTML conversion. It is a dense architecture, unlike some competing MoE models, which impacts its inference speed and resource requirements.
+Sell-in shipments of graphics cards in mainland China dropped by approximately 56% year-over-year, with November seeing a 22% decline compared to October. This slump occurred despite price reductions on some RTX 5080 models and the Double 11 shopping festival. This significant drop highlights severe supply constraints and weak consumer demand in China's GPU market, signaling a major shift in the regional hardware landscape. It suggests that even promotional pricing events are insufficient to stimulate sales when baseline prices remain high. The data reflects 'sell-in' shipments to distributors rather than final consumer sales, yet the drop indicates lower distributor orders due to weak consumer demand. Brand rankings were reshuffled, with GIGABYTE moving to second place and MSI overtaking GALAX.
 
-hackernews · giancarlostoro · Dec 18, 21:24 · [Discussion](https://news.ycombinator.com/item?id=50957517)
+rss · TechPowerUp News · Dec 18, 23:59
 
-**Background**: Muse Glimmer is a series of large language models developed by Meta that support multimodal inputs. A "dense" model refers to an architecture where all parameters are activated for every input, distinguishing it from Mixture of Experts (MoE) models which activate only a subset of parameters. Open-weights releases allow users to download and run the model on their own hardware.
-
-**Discussion**: Community members praise the model's coding capabilities, noting it outperformed other models in specific tasks, while acknowledging its slower inference speed compared to alternatives. Sentiment is generally positive regarding the improvement from version 1.0, though some users note it remains "barely usable" for certain vision-centric tasks like image-to-HTML conversion.
-
-**Tags**: `#LLM`, `#Meta`, `#Open-Source`, `#Machine Learning`, `#Models`
-
----
-
-<a id="item-20"></a>
-## [chonk.cpp runs Mistral 5 Nano at 108 tok/s on RTX 3090](https://github.com/V3sr/chonk.cpp) ⭐️ 7.0/10
-
-V3sr released chonk.cpp, a highly optimized C++ inference engine that achieves 107.9 tokens per second on a single RTX 3090 while running the 95B parameter Mistral 5 Nano model. The project also demonstrated improved performance in v1.1, reaching 1,625 tok/s for prefill and 79.33 tok/s for decode at 32K context. This achievement proves that large Mixture-of-Experts models can run at practical speeds on consumer-grade hardware, significantly lowering the barrier to high-performance local AI. It offers a viable alternative for users with 24GB VRAM limits who need fast inference without cloud dependency. The engine utilizes MTP-2 scheduling and supports various quantization formats, with Q8_0 providing the best balance of speed and quality in tests. Performance degrades noticeably with multiple parallel slots, but it remains competitive for single-stream applications like coding assistance.
-
-hackernews · V3sr · Dec 18, 19:57 · [Discussion](https://news.ycombinator.com/item?id=50956530)
-
-**Background**: Mistral 5 Nano is a 95B parameter Mixture-of-Experts model where only 6.7B parameters are active per token, making it efficient for local execution. Local inference engines like llama.cpp allow users to run large models on personal GPUs, but achieving high token generation speeds typically requires extreme hardware or significant quantization loss. The RTX 3090's 24GB VRAM is a popular standard for running large models without multi-GPU setups.
+**Background**: 'Sell-in' refers to the number of units a manufacturer ships to distribution channels, distinct from 'sell-through' which measures sales to end consumers. In the GPU market, high prices often limit supply availability, particularly for new series like the RTX 50, leading to inventory adjustments by distributors.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://docs.mistral.ai/models/mistral-5-nano">Mistral 5 Nano | Mistral documentation</a></li>
-<li><a href="https://lmstudio.ai/models/mistral-5-nano">Mistral 5 Nano</a></li>
-<li><a href="https://agenticup.dev/posts/llama-cpp-local-llm-inference-guide/">llama.cpp: The local inference engine that changed how ...</a></li>
+<li><a href="https://visualdragon.ai/sell-in-vs-sell-through/">Sell In vs Sell Through</a></li>
+<li><a href="https://learn.moselle.io/planning-and-execution/forecasting/sell-in-vs-sell-through">Sell - In vs . Sell - Through | Moselle</a></li>
 
 </ul>
 </details>
 
-**Discussion**: Users successfully ported the engine to Linux and confirmed good performance on RTX 4090s, validating its cross-platform utility. Some community members compared it favorably to Qwen 3.8 and expressed surprise that NVIDIA, a sponsor of the Mistral 5 series, has not released a similar optimized solution. Concerns were raised about the sharp drop in speed when using multiple concurrent slots.
+**Tags**: `#hardware`, `#market-analysis`, `#gpu`, `#china`, `#consumer-electronics`
 
-**Tags**: `#LLM Inference`, `#Hardware Optimization`, `#Mistral`, `#Open Source`, `#GPU Performance`
+---
+
+<a id="item-20"></a>
+## [UnhobbleX unlocks multi-threaded CPU PhysX for legacy gaming titles](https://www.tomshardware.com/video-games/pc-gaming/open-source-tool-brings-multi-threaded-physx-effects-to-amd-and-intel-gaming-pcs-boosts-metro-last-light-to-245-fps-and-beats-gpu-acceleration) ⭐️ 5.5/10
+
+An open-source tool called UnhobbleX has been released to enable multi-threaded CPU support for PhysX effects in classic PC games like Batman: Arkham Asylum. It significantly boosts frame rates on AMD and Intel systems by distributing the physics workload across multiple CPU cores. This tool resolves a performance bottleneck for gamers using non-NVIDIA hardware, allowing them to enjoy high-fidelity physics in legacy titles that previously relied on single-threaded CPU processing. It democratizes access to full-quality visual effects without requiring expensive GPU-accelerated setups. UnhobbleX is currently an early preview release that requires keeping the UnhobbleX -files folder next to the executable, and it functions by switching the PhysX processor to CPU mode in the NVIDIA Control Panel if a GPU is present. The tool has been tested to boost games like Metro: Last Light to 245 FPS, outperforming standard GPU acceleration in specific scenarios.
+
+rss · Tom's Hardware · Dec 19, 11:55
+
+**Background**: PhysX is a physics simulation technology originally developed by NVIDIA that is widely used in games for realistic effects like cloth and debris. Traditionally, high-quality PhysX effects were offloaded to NVIDIA GPUs, but they could also run on the CPU, which was historically limited to single-threaded performance. This limitation meant that AMD and Intel users often missed out on these effects or suffered from low frame rates when enabled on the CPU.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://github.com/villevu/UnhobbleX">GitHub - villevu/UnhobbleX: Multithreaded CPU PhysX for classic...</a></li>
+<li><a href="https://news.ycombinator.com/item?id=18595143">It's actual garbage on CPU tho, it's made to be GPU accelerated .</a></li>
+
+</ul>
+</details>
+
+**Discussion**: Community discussions on platforms like Hacker News highlight skepticism regarding the efficiency of PhysX on CPUs compared to GPUs, with some arguing it is inherently less optimized for CPU acceleration. However, there is recognition that the physics engine itself is not locked to specific hardware, allowing tools like UnhobbleX to provide a viable alternative for non-NVIDIA users.
+
+**Tags**: `#gaming`, `#performance`, `#cpu`, `#open-source`, `#physx`
 
 ---
