@@ -5,389 +5,367 @@ date: 2026-12-23
 lang: en
 ---
 
-> From 93 items, 20 important content pieces were selected
+> From 82 items, 20 important content pieces were selected
 
 ---
 
-1. [TSMC Announces 1.4nm A14 Process with Sub-0.017 µm² SRAM Cell](#item-1) ⭐️ 10.0/10
-2. [Hewa Network Reveals Suspected Chinese Operatives Hijacked The Intercept's Signal Tip Line](#item-2) ⭐️ 9.5/10
-3. [US Congress Unanimously Passes Sweeping China AI Chip Restrictions](#item-3) ⭐️ 9.5/10
-4. [SpaceX achieves first double-landing of Starship and Super Heavy Booster](#item-4) ⭐️ 9.0/10
-5. [Google Gemini returns to AI frontier with tiered model access strategy](#item-5) ⭐️ 9.0/10
-6. [US Congress Unanimously Passes Export Control Modernization Act](#item-6) ⭐️ 9.0/10
-7. [US Congress Passes MATCH Act, Threatening ASML's China Sales](#item-7) ⭐️ 8.5/10
-8. [AMD EPYC 9006 SP8 Server CPUs Enter Production with 128-Core Support](#item-8) ⭐️ 8.5/10
-9. [Phison brings NSA-grade post-quantum cryptography to consumer E28 and E37T PCIe 5.0 SSD controllers](#item-9) ⭐️ 8.5/10
-10. [ASML and EU condemn new US bans on chipmaking equipment for China](#item-10) ⭐️ 8.5/10
-11. [Amazon Secures Deal for 12 Small Modular Reactors to Power AI Data Centers](#item-11) ⭐️ 8.5/10
-12. [ShinyHunters Leader Arrested in Netherlands on Hired-Murder Charges](#item-12) ⭐️ 8.3/10
-13. [Mistral AI launches Discovery program for scientific research](#item-13) ⭐️ 8.0/10
-14. [Aurora Linux announces beta release supporting Apple Silicon M1 through M6](#item-14) ⭐️ 8.0/10
-15. [Kit Langton Releases Blood, a Programming Language Designed for AI Accessibility](#item-15) ⭐️ 8.0/10
-16. [Chiplet Integration Bridges Architectural Ambition and Manufacturing Reality](#item-16) ⭐️ 8.0/10
-17. [AI Giants and EDA Leaders Convergence Shapes Semiconductor Design Future](#item-17) ⭐️ 8.0/10
-18. [Infineon explains AI-driven shift to 800V DC power in data centers](#item-18) ⭐️ 8.0/10
-19. [Chinese Hyperscalers Order $20B of Intel Crescent Island GPUs](#item-19) ⭐️ 7.5/10
-20. [DigiTimes: Custom AI Chips to Outsell GPUs in 2027](#item-20) ⭐️ 7.5/10
+1. [Custom AI chips projected to outsell GPUs in 2027 — how AI agents threaten Nvidia’s CUDA moat, why hyperscalers are building their own silicon, and the risk of going custom](#item-1) ⭐️ 9.5/10
+2. [Four Giants and a Wedding](#item-2) ⭐️ 9.0/10
+3. [Shellvetica](#item-3) ⭐️ 8.0/10
+4. [Beating optimized CUDA with ordinary Rust](#item-4) ⭐️ 8.0/10
+5. [Moonshot AI Releases Kimi 3.2 Flash Model](#item-5) ⭐️ 8.0/10
+6. [Telink TL753X Unlocks 7.5 Mbps Bluetooth HDT for High-Bandwidth Applications](#item-6) ⭐️ 8.0/10
+7. [Infineon signs multi-year 200mm SiC supply deal with Resonac](#item-7) ⭐️ 8.0/10
+8. [AI Threats Accelerate PQC Migration by Global Cybersecurity Authorities](#item-8) ⭐️ 8.0/10
+9. [Microsoft Migrates Third-Party Security Vendors From Kernel to User-Mode Platform](#item-9) ⭐️ 7.5/10
+10. [Panmnesia and AMD Collaborate on CXL-Based AI Data Center Memory Expansion](#item-10) ⭐️ 7.5/10
+11. [Samsung and SK Hynix Extend Memory Contract Terms to Seven Years](#item-11) ⭐️ 7.5/10
+12. [SteamOS 3.10.2 update enables native NVIDIA support and mesh shaders](#item-12) ⭐️ 7.5/10
+13. [Samsung Unveils Exynos 2700 Mobile Processor with 2nm Process](#item-13) ⭐️ 7.5/10
+14. [Filings reveal $512 million in restricted Nvidia chips sold to China](#item-14) ⭐️ 7.5/10
+15. [UTM 5.0.8 Adds Snapshots and Disposable VMs to Apple Virtualization](#item-15) ⭐️ 7.0/10
+16. [2027 AI Server Shipment Growth Forecast Cut to 28–29% Amid Tighter U.S. Export Controls and Component Supply Imbalances, Says TrendForce](#item-16) ⭐️ 7.0/10
+17. [Japanese satellite to monitor killer satellites](#item-17) ⭐️ 7.0/10
+18. [Marvell LiquidSecurity 2 HSM Achieves NIST Post-Quantum Cryptography Certification](#item-18) ⭐️ 7.0/10
+19. [Inferrax: Rust-based LLM engine claims 95B MoE model in 23 GiB](#item-19) ⭐️ 6.5/10
+20. [Intel Nova Lake-P Gains FP8 Support in Mesa Drivers](#item-20) ⭐️ 6.5/10
 
 ---
 
 <a id="item-1"></a>
-## [TSMC Announces 1.4nm A14 Process with Sub-0.017 µm² SRAM Cell](https://www.electronicsweekly.com/news/business/tsmc-unveils-1-4nm-a14-process-2026-12/) ⭐️ 10.0/10
+## [Custom AI chips projected to outsell GPUs in 2027 — how AI agents threaten Nvidia’s CUDA moat, why hyperscalers are building their own silicon, and the risk of going custom](https://www.tomshardware.com/tech-industry/artificial-intelligence/custom-ai-chips-projected-to-outsell-gpus-in-2027-how-ai-agents-threaten-nvidias-cuda-moat-why-hyperscalers-are-building-their-own-silicon-and-the-risk-of-going-custom) ⭐️ 9.5/10
 
-TSMC unveiled its next-generation 1.4nm (A14) logic process, which features a sub-0.017 µm² SRAM cell and delivers 10-15% speed gains at the same power compared to its N2 (2nm) node. The company targets volume production of the A14 process for 2028, marking it as the successor to its current cutting-edge technology. This announcement signals the next significant leap in semiconductor scaling, which will directly drive advancements in AI and high-performance computing hardware. For chip designers and cloud infrastructure providers, the A14 process promises improved computational density and power efficiency, impacting the roadmap for future AI accelerators and data center processors. The A14 process is based on TSMC's 2nd Generation GAAFET nanosheet transistors and a new standard cell architecture. Technical disclosures indicate that the sub-0.017 µm² SRAM cell density represents the first major scaling breakthrough in that category since the 5nm era, resuming on-chip cache scaling after an eight-year stagnation.
+The article projects that custom AI chips will outsell GPUs by 2027, analyzing how AI agents threaten Nvidia's CUDA moat and why hyperscalers are developing their own silicon.
 
-rss · Electronics Weekly · Dec 22, 06:15
+rss · Tom's Hardware · Dec 23, 15:00
 
-**Background**: Semiconductor process nodes are named by the approximate gate length of the transistors they produce, but increasingly represent marketing labels for a level of density and performance. TSMC's previous cutting-edge node, N2 (2nm), also used GAAFET architecture, but the transition to A14 requires significant dimensional scaling to achieve 'full-node' gains in power, performance, and area. SRAM cell size is a key metric for chip density because it determines the efficiency of the on-chip memory that supports the processors.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://www.tsmc.com/english/dedicatedFoundry/technology/logic/l_A14">A14 Technology - Taiwan Semiconductor Manufacturing Company ...</a></li>
-<li><a href="https://www.tomshardware.com/tech-industry/tsmc-unveils-1-4nm-technology-2nd-gen-gaa-transistors-full-node-advantages-coming-in-2028">TSMC unveils 1.4nm technology: 2nd Gen GAA transistors, full ...</a></li>
-<li><a href="https://eastasiabrief.com/semiconductors/tsmc-resumes-sram-scaling-sub-0-017-micron-cell-970">TSMC Resumes SRAM Scaling with Sub-0.017 Micron Cell on A14 Node</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#semiconductors`, `#tsmc`, `#process-node`, `#hardware`, `#ai-infrastructure`
+**Tags**: `#custom-silicon`, `#nvidia`, `#ai-infrastructure`, `#gpu`, `#industry-analysis`
 
 ---
 
 <a id="item-2"></a>
-## [Hewa Network Reveals Suspected Chinese Operatives Hijacked The Intercept's Signal Tip Line](https://www.tomshardware.com/tech-industry/cyber-security/decoy-hard-drive-stuffed-with-encrypted-4k-mrbeast-videos-and-a-gps-tracker-unmasks-suspected-chinese-operatives-five-month-sting-unravels-months-long-signal-tip-line-hijack) ⭐️ 9.5/10
+## [Four Giants and a Wedding](https://www.eetimes.com/four-giants-and-a-wedding/) ⭐️ 9.0/10
 
-A five-month counter-espionage investigation by Hewa Network revealed that suspected Chinese state-affiliated operatives hijacked The Intercept's confidential Signal tip line for months. The operation utilized a physical decoy hard drive equipped with a GPS tracker and encrypted MrBeast videos to track locations, while simultaneously exploiting a username vulnerability to pose as journalists. This breach compromised the security of U.S. confidential sources and intelligence operations for several months, representing a significant threat to national security and investigative journalism. The successful exploitation of a popular encrypted messaging protocol's username system by state actors undermines the trust in widely adopted secure communication tools. The operatives established a base in London and used tools associated with Chinese state-affiliated hackers to steal U.S. intelligence documents. The specific technical flaw involved the Signal protocol's username hijacking mechanism, which allowed unauthorized access to The Intercept's official tipline account called TheIntercept.01.
+An analysis of how OpenAI, Anthropic, Synopsys, and Cadence are converging to reshape the AI-EDA market landscape.
 
-rss · Tom's Hardware · Dec 22, 12:26
+rss · EE Times · Dec 23, 01:00
 
-**Background**: The Intercept is a digital news outlet that maintains a secure Signal tipline for receiving confidential tips from whistleblowers without revealing their identities. Signal is an encrypted messaging service that offers pseudonymous usernames and end-to-end encryption, frequently used by journalists and intelligence sources to avoid surveillance. Username vulnerabilities in such systems can allow attackers to hijack accounts or impersonate trusted entities if not properly secured.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://www.theguardian.com/technology/2026/dec/22/chinese-spies-the-intercept-us-national-security-hewa-network">Chinese spies thought to have targeted US news site... | The Guardian</a></li>
-<li><a href="https://www.hewa.is/articles/2026/12/21/chinese-cyber-espionage-operation-targeted-us-journalists.html">Chinese Cyber-Espionage Operation Targeted U.S. Journalists</a></li>
-<li><a href="https://theintercept.com/2026/12/21/an-update-on-the-intercepts-secure-tipline/">An Update on The Intercept ’s Secure Tipline - The Intercept</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#cybersecurity`, `#intelligence`, `#chinese-espionage`, `#signal-vulnerability`, `#geopolitics`
+**Tags**: `#AI`, `#EDA`, `#Semiconductor`, `#Industry Analysis`, `#OpenAI`
 
 ---
 
 <a id="item-3"></a>
-## [US Congress Unanimously Passes Sweeping China AI Chip Restrictions](https://www.tomshardware.com/tech-industry/artificial-intelligence/congress-unanimously-passes-three-bill-china-ai-chip-crackdown-package-targets-asml-chipmaking-tools-adds-smuggling-safeguards-and-curbs-trumps-license-power) ⭐️ 9.5/10
+## [Shellvetica](https://eieio.games/shellvetica/) ⭐️ 8.0/10
 
-The US Congress unanimously passed a three-bill package designed to tighten export controls on semiconductor equipment and chipmaking tools destined for China. The package also incorporates smuggling safeguards and imposes new limits on the President's authority regarding export licenses. This unanimous legislative action significantly complicates current US-China trade negotiations by placing the administration in a difficult position. It fundamentally alters the global semiconductor supply chain and restricts China's capability to develop advanced AI hardware. The new legislation explicitly targets chipmaking tools, such as those utilized by ASML, to prevent indirect access to manufacturing technology. It mandates specific smuggling safeguards to close previous loopholes in enforcement.
+Shellvetica is a creative project that enables a fully functional shell environment to run entirely within a Type 3 font file, demonstrating state management and scripting capabilities without external dependencies.
 
-rss · Tom's Hardware · Dec 22, 11:25
+hackernews · samwho · Dec 23, 17:13 · [Discussion](https://news.ycombinator.com/item?id=51025885)
 
-**Background**: The United States has historically managed chip exports through the Bureau of Industry and Security (BIS), primarily using executive actions and the Entity List. China has recently invested heavily in fostering targeted foreign commercial ties across the semiconductor supply chain to achieve technology independence. The US recently enacted its most expansive export control action in decades to counter this shift.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://en.wikipedia.org/wiki/United_States_New_Export_Controls_on_Advanced_Computing_and_Semiconductors_to_China">United States New Export Controls on Advanced Computing and ...</a></li>
-<li><a href="https://www.congress.gov/crs_external_products/R/PDF/R48642/R48642.6.pdf">U.S. Export Controls and China: Advanced Semiconductors</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#Semiconductors`, `#Geopolitics`, `#Export Controls`, `#AI Hardware`, `#US-China Relations`
+**Tags**: `#font-technology`, `#creative-coding`, `#shell-scripting`, `#web-assembly`, `#technical-demo`
 
 ---
 
 <a id="item-4"></a>
-## [SpaceX achieves first double-landing of Starship and Super Heavy Booster](https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt) ⭐️ 9.0/10
+## [Beating optimized CUDA with ordinary Rust](https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/) ⭐️ 8.0/10
 
-SpaceX successfully executed the first double-landing of its Starship Flight 16, recovering both the fully reusable orbital rocket and its Super Heavy launch platform on the launch tower. This paradigm-shifting milestone significantly lowers the cost per kilogram to Low Earth Orbit, making it possible to build large-scale space infrastructure and conduct interplanetary missions. Booster 23 was successfully caught despite losing a center engine during the landing burn, delivering approximately 60,000 kg to LEO using about one million dollars' worth of liquid methane and oxygen fuel.
+A detailed analysis showing that modern Rust with portable SIMD can achieve performance comparable to or better than optimized CUDA kernels, validated by the community with a C++26 std::simd port.
 
-hackernews · iamronaldo · Dec 22, 19:46 · [Discussion](https://news.ycombinator.com/item?id=51012156)
+hackernews · solaarphunk · Dec 23, 16:29 · [Discussion](https://news.ycombinator.com/item?id=51025260)
 
-**Background**: Starship is a massive, fully reusable orbital spacecraft system developed by SpaceX to enable high-volume payload delivery to Earth orbit and the Moon.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://en.wikipedia.org/wiki/SpaceX_Starship">SpaceX Starship - Wikipedia</a></li>
-<li><a href="https://en.wikipedia.org/wiki/Liquid_rocket_propellant">Liquid rocket propellant - Wikipedia</a></li>
-
-</ul>
-</details>
-
-**Discussion**: Community members overwhelmingly celebrated the achievement as a historic milestone comparable to the Wright brothers' first flight, with several engineers analyzing the economic implications of reusability and its potential to drive down launch costs.
-
-**Tags**: `#Aerospace`, `#SpaceX`, `#Starship`, `#ReusableRockets`, `#Space`
+**Tags**: `#Rust`, `#CUDA`, `#SIMD`, `#Performance`, `#Systems Programming`
 
 ---
 
 <a id="item-5"></a>
-## [Google Gemini returns to AI frontier with tiered model access strategy](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/) ⭐️ 9.0/10
+## [Moonshot AI Releases Kimi 3.2 Flash Model](https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart) ⭐️ 8.0/10
 
-Google's Gemini models have recently returned to the competitive frontier of large language model performance, with specific model tiers like Neon showing strength in business workflow benchmarks. This development significantly impacts the AI industry by challenging OpenAI and Anthropic's dominance and introducing a tiered access model that changes how businesses and consumers interact with frontier-grade AI capabilities. While community observations highlight strong performance in specific business workflows, there is debate over whether Google is at the absolute frontier or merely catching up to mid-tier standards, with pricing tiers reportedly ranging from £20 to £80 per month for access to different models.
+Moonshot AI has released the Kimi 3.2 Flash model, a new offering highlighted for its rapid inference capabilities. This release represents a strategic focus on practical, cost-effective models by Chinese AI labs. The release is significant as it signals a strategic divergence between Chinese and Western AI labs, prioritizing fast, consumer-usable models for immediate utility over expensive frontier research. This makes high-quality AI more accessible to a broader user base. Specific technical details such as the model's size, architecture, and parameter counts remain unconfirmed in the available information. The primary focus of the release is on delivering fast and affordable inference performance.
 
-hackernews · xnx · Dec 22, 19:47 · [Discussion](https://news.ycombinator.com/item?id=51012173)
+hackernews · ma2kx · Dec 23, 06:27 · [Discussion](https://news.ycombinator.com/item?id=51019176)
 
-**Background**: Large language models (LLMs) like Google's Gemini compete on benchmarks to establish their position as 'frontier' models, which represents the state-of-the-art performance in reasoning, coding, and general knowledge. Companies often release models in tiers, where lower-cost versions handle routine tasks and higher-cost, 'premium' versions tackle complex, high-stakes professional workflows.
+**Background**: Moonshot AI, formerly known as Moonshot, is a prominent Chinese AI startup developing large language models (LLMs). The term 'Flash' in their model naming convention typically denotes a lighter, faster variant of their models, designed for high-speed inference and lower cost, similar to other 'flash' tiers in the AI industry.
 
-**Discussion**: The community is divided on whether Google has truly reached the frontier, with some users comparing their progress to AMD's early mid-market phase and others expressing privacy concerns about using Google's AI for professional projects. Additionally, users question why certain models excel in specific benchmarks like business workflows while lagging behind in others, and debate the strategic implications of Google's tiered access approach compared to competitors.
+**Discussion**: The community discussion reflects a mix of enthusiasm for the practical nature of the model and concerns about the underlying compute limitations of Chinese labs. Some users argue that prioritizing affordable, fast models is a smart financial strategy, while others question why the model is announced before it is widely available for use.
 
-**Tags**: `#LLM`, `#Gemini`, `#Google`, `#AI`, `#Hacker News`
+**Tags**: `#LLM`, `#AI-Models`, `#Open-Source`, `#China-AI`, `#Inference`
 
 ---
 
 <a id="item-6"></a>
-## [US Congress Unanimously Passes Export Control Modernization Act](https://www.electronicsweekly.com/news/business/us-congress-votes-for-tough-tech-export-controls-2026-12/) ⭐️ 9.0/10
+## [Telink TL753X Unlocks 7.5 Mbps Bluetooth HDT for High-Bandwidth Applications](https://www.eetimes.com/breaking-the-2mbps-ceiling-bluetooth-hdt-telink-tl753x-unlock-four-major-scenarios/) ⭐️ 8.0/10
 
-The US Congress has passed the Export Control Modernization Act, receiving a 331-0 vote in the House of Representatives. This legislation imposes stricter regulations on the export of advanced technology, which will directly impact global supply chains, semiconductor manufacturers, and AI developers worldwide. The Act passed the House by a 331-0 margin after receiving approval from the Senate earlier in the week.
+Telink has introduced the TL753X SoC, which supports the Bluetooth High Data Throughput (HDT) standard with a physical layer rate of 7.5 Mbps, surpassing the traditional 2 Mbps limit of Bluetooth Low Energy. This advancement enables support for high-bandwidth scenarios such as lossless spatial audio and color-screen wearables. By breaking the 2 Mbps throughput ceiling, this chip allows for significantly faster firmware updates, high-fidelity audio streaming, and improved display performance in IoT devices. It addresses the growing demand for richer user experiences in consumer electronics and edge computing without sacrificing the low-power efficiency of BLE. While the physical layer rate reaches 7.5 Mbps, actual application throughput is reduced by overheads such as inter-frame spaces, packet headers, and acknowledgments. The TL753X integrates Telink's proprietary features alongside the latest Bluetooth Core Specification to unlock four major application scenarios.
 
-rss · Electronics Weekly · Dec 22, 06:16
+rss · EE Times · Dec 23, 15:13
 
-**Background**: The US government regularly updates export controls to restrict the flow of dual-use technologies, particularly semiconductors and computing hardware, to specific foreign countries.
+**Background**: Since Bluetooth 5.0 introduced the LE 2M PHY, the maximum data rate for Bluetooth Low Energy has been capped at 2 Mbps, yielding approximately 1.4 Mbps in real-world conditions after overhead. The new High Data Throughput (HDT) feature in the Bluetooth Core Specification was designed to address the limitations of this legacy rate for data-intensive applications.
 
-**Tags**: `#policy`, `#export-controls`, `#semiconductors`, `#regulation`, `#geopolitics`
+<details><summary>References</summary>
+<ul>
+<li><a href="https://www.bluetooth.com/specifications/specs/high-data-throughput/">High Data Throughput | Bluetooth® Technology Website</a></li>
+<li><a href="https://www.nordicsemi.com/Products/Wireless/Bluetooth-Low-Energy/Bluetooth-HDT">Bluetooth HDT: High Data Throughput for Bluetooth LE ...</a></li>
+<li><a href="https://www.rfwireless-world.com/terminology/bluetooth-1m-2m-coded-phy-differences">Bluetooth LE 1M vs 2M vs Coded PHY: Key Differences</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#Bluetooth`, `#IoT`, `#Embedded Systems`, `#Wireless Communication`, `#Telink`
 
 ---
 
 <a id="item-7"></a>
-## [US Congress Passes MATCH Act, Threatening ASML's China Sales](https://www.techpowerup.com/356044/u-s-congress-passes-match-act-putting-asmls-sales-and-servicing-in-china-at-risk) ⭐️ 8.5/10
+## [Infineon signs multi-year 200mm SiC supply deal with Resonac](https://www.electronicsweekly.com/news/business/infineon-secures-200mm-sic-supply-2026-12/) ⭐️ 8.0/10
 
-The U.S. Congress unanimously passed the MATCH Act, placing it a single presidential signature away from becoming law. This new export control legislation specifically targets ASML's older immersion DUV lithography tools, threatening its ability to sell and service these systems in China. This shift signals a major bipartisan consensus to close loopholes that allowed China to build legacy-node chip capacity for military and AI infrastructure. It directly impacts ASML's revenue, as China accounts for 23% of its total system sales. Upon signing, the Commerce Department will have 90 days to list key chokepoint equipment, including immersion DUV scanners and advanced TSV/hybrid bonding tools used for HBM and LogicFolding. Allies like the Netherlands and Japan have 150 days to align their rules, or face U.S. controls on equipment made there.
+Infineon and Resonac Corporation have signed a multi-year supply agreement for 200mm silicon carbide epitaxial materials. This deal directly supports Infineon's transition to 200mm SiC manufacturing. This transition to 200mm manufacturing is a significant milestone that will likely lower production costs and improve yield for power electronics. It validates Infineon's strategic pivot and impacts the broader supply chain for EVs and renewable energy systems. The agreement specifically covers 200mm SiC epitaxial materials rather than just bulk substrates. This secures a consistent feedstock supply for the new 8-inch production lines.
 
-rss · TechPowerUp News · Dec 22, 16:45
+rss · Electronics Weekly · Dec 23, 06:09
 
-**Background**: DUV lithography uses deep ultraviolet light to print microchip patterns and remains crucial for Chinese fabs producing 7 nm-class chips. The MATCH Act expands previous U.S. restrictions that only covered the most advanced chip-making tools, thereby aiming to multilateralize hardware control globally.
+**Background**: The SiC industry is transitioning from 150mm wafers to 200mm (8-inch) platforms to scale up industrial manufacturing. Moving to larger wafers increases the number of dies per wafer, which significantly reduces the cost per device. These components are crucial for high-efficiency power electronics in electric vehicles.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://effectstory.com/en/articles/match-act-chip-equipment-export-controls-allied-alignment">What Is the MATCH Act? Chip-Equipment Controls and Allied ...</a></li>
-<li><a href="https://www.asml.com/en/products/duv-lithography-systems">DUV lithography systems | Products - ASML</a></li>
-<li><a href="https://informedclearly.com/en/trade-war/58105/match-act-semiconductor-export-controls-2026">MATCH Act 2026: Semiconductor Export Controls Reach Critical ...</a></li>
+<li><a href="https://www.galliumnitridewafer.com/news/sic-wafer-diameter-evolution-why-the-industry-is-shifting-to-300-mm-12-inch-295895.html">SiC Wafer Diameter Evolution: Why the Industry Is Shifting to 300 mm...</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Semiconductor`, `#Export Controls`, `#ASML`, `#Geopolitics`, `#Hardware`
+**Tags**: `#Silicon Carbide`, `#Semiconductor Manufacturing`, `#Power Electronics`, `#Supply Chain`, `#Infineon`
 
 ---
 
 <a id="item-8"></a>
-## [AMD EPYC 9006 SP8 Server CPUs Enter Production with 128-Core Support](https://www.techpowerup.com/356037/amd-epyc-9006-sp8-server-cpus-now-in-production-platforms-shipping-1h-2027) ⭐️ 8.5/10
+## [AI Threats Accelerate PQC Migration by Global Cybersecurity Authorities](https://www.electronicsweekly.com/news/business/accelerated-transition-to-pqc-2026-12/) ⭐️ 8.0/10
 
-AMD EPYC 9006 SP8 server CPUs are now in production, with the lead 128-core SKU reaching production readiness and partner platforms on track to ship in the first half of 2027. The lineup expands the EPYC 9006 Series with configurations ranging from 8 to 128 cores and power envelopes from 130 W to 400 W. These CPUs enable organizations to consolidate workloads onto fewer servers, reducing total cost of ownership while supporting high-thread-density needs for agentic AI and concurrent agent sandbox sessions. The platform's support for faster memory and PCIe Gen 6 helps maintain performance across mixed enterprise workloads under tighter power and budget constraints. The 9006 SP8 line offers standard, high-frequency, and lower-power configurations spanning 130 W to 400 W, allowing teams to size systems for specific workloads and manage licensing costs. High thread density is specifically targeted to support concurrent agent sandbox sessions in enterprise environments.
+Major cybersecurity authorities, including the UK's NCSC, the US's NIST, and Germany's BSI, are accelerating the transition to Post-Quantum Cryptography (PQC) in response to advancements in AI-driven threat detection. This accelerated timeline signals a critical update for industry security standards and migration roadmaps. As AI makes it more feasible to discover weaknesses in current cryptographic systems, accelerating the shift to PQC is vital for long-term data security. This move forces global organizations to integrate cryptographic agility into their infrastructure well before a large-scale, practically usable quantum computer is available. The NCSC has explicitly advised organizations to target the completion of high-priority PQC migration activities by 2031, with the full transition to be finished by 2035. Additionally, authorities note that recent AI-found lattice research remains theoretical and does not immediately invalidate standards like ML-KEM, though it underscores the need for a flexible approach.
 
-rss · TechPowerUp News · Dec 22, 11:04
+rss · Electronics Weekly · Dec 23, 06:04
 
-**Background**: AMD EPYC is a line of high-core-count server processors competing with Intel's Xeon series in data center and enterprise markets. Total cost of ownership (TCO) in server infrastructure considers hardware, power, cooling, and licensing expenses, where higher core density often reduces per-workload costs. PCIe Gen 6 is the latest Peripheral Component Interconnect Express standard, doubling data transfer speeds compared to PCIe Gen 5 to handle modern AI and storage workloads more efficiently.
+**Background**: Post-Quantum Cryptography (PQC) consists of cryptographic algorithms designed to be secure against attacks by powerful quantum computers, which could eventually break the widely used RSA and elliptic curve systems. Global standards bodies like NIST have developed PQC algorithms to help transition the entire digital infrastructure. The traditional migration timeline was years long, but recent AI advancements that can search for mathematical weaknesses are prompting authorities to shorten the window for organizations to upgrade their security protocols.
 
-**Tags**: `#AMD`, `#Server CPU`, `#EPYC`, `#Hardware`, `#AI Infrastructure`
+<details><summary>References</summary>
+<ul>
+<li><a href="https://aisecuritytimes.com/cybersecurity/ncsc-post-quantum-cryptographic-agility">UK NCSC : AI-found lattice research does not threaten ML-KEM, but...</a></li>
+<li><a href="https://www.chathamhouse.org/2026/12/quantum-poses-next-big-cybersecurity-threat-urgent-preparation-needed">Quantum poses the next big cybersecurity threat. Urgent preparation...</a></li>
+<li><a href="https://csrc.nist.gov/projects/post-quantum-cryptography">Post-Quantum Cryptography | CSRC</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#Post-Quantum Cryptography`, `#Cybersecurity`, `#AI Security`, `#Standards`, `#Industry Trends`
 
 ---
 
 <a id="item-9"></a>
-## [Phison brings NSA-grade post-quantum cryptography to consumer E28 and E37T PCIe 5.0 SSD controllers](https://www.tomshardware.com/pc-components/ssds/phison-adds-post-quantum-cryptography-to-its-mainstream-e28-and-e37t-pcie-5-0-ssd-controllers-now-in-mass-production-pcie-6-0-x3-enterprise-controller-gets-it-from-the-start) ⭐️ 8.5/10
+## [Microsoft Migrates Third-Party Security Vendors From Kernel to User-Mode Platform](https://www.techpowerup.com/356075/microsoft-continues-drive-to-remove-third-party-software-from-windows-kernel) ⭐️ 7.5/10
 
-Phison has integrated post-quantum cryptography into its mass-produced E28 and E37T consumer PCIe 5.0 SSD controllers.
+Microsoft has confirmed that major security vendors, including CrowdStrike, ESET, and Bitdefender, have implemented the Windows Endpoint Security Platform, which launched in November 2026, to replace traditional kernel-mode drivers with user-mode APIs. Additionally, Microsoft has expanded its maintained class drivers for audio, USB Ethernet, and I3C into user-space. This architectural shift significantly improves Windows system stability and resilience by reducing the risk of kernel panics caused by third-party software bugs. It sets a new industry standard for security software development, affecting both vendors and enterprise IT administrators who rely on endpoint protection. The Windows Endpoint Security Platform utilizes a user-mode API, such as espclient.dll, alongside the kernel driver wesp.sys to provide security capabilities without full kernel reliance. Several other security vendors have committed to developing on this platform throughout 2027.
 
-rss · Tom's Hardware · Dec 22, 14:40
+rss · TechPowerUp News · Dec 23, 17:50
 
-**Tags**: `#Post-Quantum Cryptography`, `#Storage Hardware`, `#Security`, `#SSD Controllers`, `#Phison`
+**Background**: Traditionally, security software like antivirus and firewalls operates in kernel mode to monitor low-level system events and block malicious activity. However, kernel-mode drivers run with high privileges, meaning a single bug in third-party code can crash the entire operating system. User-mode operations run in a restricted environment, preventing malicious or faulty software from directly modifying critical operating system memory.
+
+**Tags**: `#Windows Kernel`, `#Security`, `#System Architecture`, `#Driver Migration`
 
 ---
 
 <a id="item-10"></a>
-## [ASML and EU condemn new US bans on chipmaking equipment for China](https://www.tomshardware.com/tech-industry/semiconductors/asml-and-eu-condemn-new-us-bans-on-chipmaking-equipment-for-china-warn-servicing-curbs-could-worsen-chip-shortages-and-put-ip-at-risk) ⭐️ 8.5/10
+## [Panmnesia and AMD Collaborate on CXL-Based AI Data Center Memory Expansion](https://www.techpowerup.com/356077/panmnesia-collaborates-with-amd-to-advance-cxl-based-ai-data-centers) ⭐️ 7.5/10
 
-ASML and EU officials condemn new U.S. export bans on chip equipment to China, warning that restrictions could inadvertently accelerate Chinese domestic lithography development and jeopardize global economic security.
+Panmnesia announced a collaboration with AMD to develop CXL-based memory expansion solutions for AI data centers. The partnership focuses on integrating Panmnesia's PCIe 6.4-CXL 3.2 Fusion Switch with AMD EPYC processors. This collaboration addresses a critical memory bottleneck in scaling large AI models by enabling flexible and high-capacity memory expansion. It signifies a significant shift in data center architecture towards modular, CXL-standardized infrastructure. Panmnesia's PanSwitch is noted as the industry's first silicon to fully implement the CXL 3.2 standard with port-based routing support. It acts as a hybrid switch supporting both PCIe 6.4 and CXL 3.2 for ultra-low latency communication.
 
-rss · Tom's Hardware · Dec 22, 13:20
+rss · TechPowerUp News · Dec 23, 17:01
 
-**Tags**: `#semiconductors`, `#geopolitics`, `#lithography`, `#ASML`, `#export-controls`
+**Background**: Compute Express Link (CXL) is an open interconnect standard built on the PCI Express physical layer that allows CPUs to connect to high-speed devices and scalable memory. As AI models grow in size, traditional local memory limits performance, making CXL's ability to pool and expand memory essential for next-generation data centers.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Compute_Express_Link">Compute Express Link - Wikipedia</a></li>
+<li><a href="https://panmnesia.com/product/panswitch/">PanSwitch - Panmnesia</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#CXL`, `#Data Center`, `#Memory Architecture`, `#AMD`, `#AI Infrastructure`
 
 ---
 
 <a id="item-11"></a>
-## [Amazon Secures Deal for 12 Small Modular Reactors to Power AI Data Centers](https://www.tomshardware.com/tech-industry/data-centers/amazon-goes-nuclear-with-deal-for-12-small-modular-reactors-for-ai-data-centers-up-to-960-mw-project-is-amazons-third-nuclear-deal-toward-its-5-gw-goal) ⭐️ 8.5/10
+## [Samsung and SK Hynix Extend Memory Contract Terms to Seven Years](https://www.techpowerup.com/356069/samsung-and-sk-hynix-extend-maximum-memory-contract-terms-to-seven-years) ⭐️ 7.5/10
 
-Amazon has signed an agreement to assess the feasibility of deploying up to 960 MW of small modular reactor capacity at the Beaver Valley Nuclear Power Plant. This deal specifically targets power needs for Amazon's expanding AI data center infrastructure. This move addresses a critical bottleneck in AI infrastructure buildout by securing a reliable, large-scale carbon-free energy source for hyperscalers. It signals a major shift in how tech giants are investing in nuclear power to meet surging data center demands. The project involves 12 small modular reactors to add 960 MW of power at the existing Beaver Valley plant in Pennsylvania. This represents Amazon's third nuclear energy deal as part of its broader goal to secure 5 GW of new carbon-free energy.
+Samsung and SK Hynix have extended the maximum duration of their long-term agreements for memory supply from five to seven years. This change allows customers to secure stable memory allocations until 2034 if signed in 2027. This move signals intense market demand and supply constraints for HBM and DRAM, forcing end buyers to secure long-term access to components vital for AI computing. It serves as a clear indicator that memory shortages may persist through the late 2020s. Major manufacturers have already sold out their 2027 production, and emerging Chinese producers like CXMT and YMTC only supply about 10% of the market. Industry experts predict that a supply and demand balance will not be achieved until the second half of 2028.
 
-rss · Tom's Hardware · Dec 22, 12:55
+rss · TechPowerUp News · Dec 23, 09:57
 
-**Background**: As AI data centers require massive amounts of continuous power, traditional grid energy is often insufficient or lacks the necessary carbon-free profiles. Small modular reactors (SMRs) are advanced nuclear fission systems engineered for factory construction and rapid deployment. Tech companies are increasingly looking to these sources to bypass traditional utility grid limitations and support their growing computational loads.
+**Background**: Long-term agreements (LTAs) are multi-year contracts used by customers to guarantee stable component supply during periods of severe market shortage. High Bandwidth Memory (HBM) is an advanced 3D-stacked DRAM technology that provides high data transfer rates, and is critical for modern AI systems. As AI deployment expands, memory has become a primary bottleneck for hardware availability.
 
-**Tags**: `#Nuclear Energy`, `#AI Data Centers`, `#Amazon`, `#Infrastructure`, `#SMR`
+<details><summary>References</summary>
+<ul>
+<li><a href="https://www.squirepattonboggs.com/insights/publications/long-term-contracting-in-semiconductor-markets-pause-for-thought/">Long-term contracting in semiconductor markets: Pause for ...</a></li>
+<li><a href="https://www.cadence.com/en_US/home/explore/high-bandwidth-memory-hbm.html">Explore all about High Bandwidth Memory (HBM) for AI Systems</a></li>
+<li><a href="https://www.chosun.com/english/industry-en/2026/08/09/JU6BXY5EUZB4XIVK762OYED4GA/">Semiconductor Industry Embraces Long-Term Agreements as AI ...</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#memory`, `#hardware`, `#supply-chain`, `#HBM`, `#DRAM`
 
 ---
 
 <a id="item-12"></a>
-## [ShinyHunters Leader Arrested in Netherlands on Hired-Murder Charges](https://www.solidot.org/story?sid=86232) ⭐️ 8.3/10
+## [SteamOS 3.10.2 update enables native NVIDIA support and mesh shaders](https://www.techpowerup.com/356051/steamos-3-10-update-enables-nvidia-support-with-no-hacky-workarounds) ⭐️ 7.5/10
 
-Pepijn van der Stap, a 24-year-old member and suspected leader of the ShinyHunters data theft and ransomware group, has been arrested in the Netherlands on charges of planning the organization's extortion activities and attempting to hire hitmen to murder its co-founders. The arrest of a key cybercriminal figure in Europe highlights the international reach and internal conflicts within prominent ransomware and data breach groups. It also underscores the legal vulnerabilities faced by cybercriminals who attempt to eliminate rivals or witnesses through violence. Van der Stap allegedly attempted to murder the group's co-founders, Adel Zohair El Mainy and Raphael Lenoir, as well as a former Google security researcher, by offering a bounty of one Bitcoin per target via a Telegram post in August 2025. He has previously served a four-year prison sentence for hacking activities under the alias 'Umbreon' in 2023.
+Valve's SteamOS 3.10.2 preview update introduces native NVIDIA support with Mesh Shader compatibility on Turing and newer GPUs, improving overall stability and performance without the need for traditional workarounds. This update also upgrades to Arch Linux base, Kernel 7.3, and Plasma 6.8.2. This is a significant shift for the PC gaming ecosystem because it allows SteamOS to function more like a mainstream desktop OS on hardware with the largest market share in high-end PCs. It lowers the barrier for gamers to use Valve's Linux-based OS while retaining high-performance gaming features like VRR and ray tracing. While the update enables hardware acceleration for NVIDIA cards, user reports indicate that installation currently requires booting from an Intel system before swapping the SSD to the NVIDIA machine. The update also adds support for HDMI 2.1 features like FRL, ALLM, and VRR to the ASUS ROG Xbox Ally X20 and other compatible hardware.
 
-rss · Solidot · Dec 22, 10:26
+rss · TechPowerUp News · Dec 22, 22:12
 
-**Background**: ShinyHunters is a prominent cybercrime group known for stealing and selling sensitive data and deploying ransomware to extort payments from victims. The organization gained notoriety after targeting major global corporations and government entities with significant data leaks.
+**Background**: SteamOS is a Linux-based operating system developed by Valve, primarily designed for their Steam Deck handheld but also installable on standard PC hardware. NVIDIA has traditionally been the dominant GPU architecture for high-end PC gaming, but its proprietary drivers have historically faced compatibility challenges on the Linux kernel. Mesh shaders are a modern rendering pipeline feature that improves geometry processing efficiency compared to older vertex shader stages.
 
-**Tags**: `#Carbon Capture`, `#Chemistry`, `#Sustainable Materials`, `#Research`, `#CO2 Reduction`
+<details><summary>References</summary>
+<ul>
+<li><a href="https://developer.nvidia.com/blog/introduction-turing-mesh-shaders/">Introduction to Turing Mesh Shaders | NVIDIA Technical Blog</a></li>
+
+</ul>
+</details>
+
+**Discussion**: Reddit users on r/SteamOS have confirmed that the new update makes running SteamOS and Gamescope on NVIDIA GPUs feasible, though one user notes the installation process remains awkward as it cannot be installed directly on the NVIDIA machine. The general sentiment is that while it is no longer 'hacky', the setup still involves manual configuration like enabling hardware acceleration for Gaming mode.
+
+**Tags**: `#SteamOS`, `#Linux Gaming`, `#NVIDIA`, `#Valve`, `#Graphics`
 
 ---
 
 <a id="item-13"></a>
-## [Mistral AI launches Discovery program for scientific research](https://mistral.ai/news/mistral-discovery/) ⭐️ 8.0/10
+## [Samsung Unveils Exynos 2700 Mobile Processor with 2nm Process](https://www.techpowerup.com/356049/samsung-officially-unveils-exynos-2700-mobile-processor) ⭐️ 7.5/10
 
-Mistral AI has launched the 'Mistral Discovery' program, a 12-scientist research team that pairs domain experts with AI engineers to build open-weight tools for scientific reasoning. The initiative partners with major institutions like CERN, INRIA, and Samsung to integrate frontier AI models into fundamental research. This program is significant because it positions Mistral as a key non-US, non-China alternative in the AI-for-Science sector, aiming to make frontier AI capabilities accessible and reproducible for global laboratories. It bridges the gap between high-performance AI and practical scientific applications like clean energy and drug discovery. The program focuses on simulation methods for the physical world, including quantum matter and large molecules, with a specific emphasis on creating open, reproducible tools that can run on consumer hardware like laptops. It complements Mistral's recent release of smaller, highly intelligent 'nano' models that have impressed the community with their efficiency.
+Samsung has officially unveiled the Exynos 2700 mobile processor, its next flagship chip built on a second-generation 2nm GAA process. The chip features a ten-core CPU design and a reworked NPU with up to 33% more performance and 50% better efficiency. This release is a significant competitive move in the mobile semiconductor market as it is expected to power most Galaxy S27 models outside the US and China. It pushes the boundaries of on-device AI processing and power efficiency for next-generation flagship smartphones. The processor supports UFS 4.1/5.0 storage and utilizes Side-by-Side packaging, which Samsung claims reduces thermal resistance by up to 20%. Additionally, the Xclipse 970 GPU incorporates a new matrix accelerator that enables Exynos Neural Super Sampling (ENSS) 2.0 for improved frame upscaling.
 
-hackernews · notfried · Dec 22, 15:58 · [Discussion](https://news.ycombinator.com/item?id=51008586)
+rss · TechPowerUp News · Dec 22, 20:47
 
-**Background**: Frontier AI models are large-scale systems trained on massive datasets that can reason across domains without task-specific retraining, often used for complex scientific simulations. The AI-for-Science movement involves leveraging these advanced models to accelerate discovery in fields like chemistry, physics, and biology, where traditional computational methods face bottlenecks.
+**Background**: Gate-All-Around (GAA) is an advanced transistor architecture where the gate surrounds the channel on all four sides, which is a major shift from traditional FinFET designs in the 2nm generation. Samsung's Exynos chips have historically been the standard for global Galaxy flagship models, though the US and China markets usually receive the competing Snapdragon platform. Side-by-Side packaging places the processor and memory next to each other rather than stacking them, a thermal optimization for sustained performance.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.unite.ai/mistral-ai-launches-discovery-team-to-build-open-ai-for-science/">Mistral AI Launches Discovery Team to Build Open AI for ...</a></li>
-<li><a href="https://paktechstan.com/article/mistral-is-building-a-bell-labs-for-open-ai-a-dozen-scientists-cern-and-models-that-run-on-a-laptop">Mistral Is Building a Bell Labs for Open AI — a Dozen ...</a></li>
-<li><a href="https://www.datacamp.com/blog/frontier-models">Frontier Models Explained: What Defines AI in 2026 | DataCamp</a></li>
+<li><a href="https://semirai.com/en/glossary/2nm-process">What Is the 2 nm Process? GAA Transistors and What Else... | Semirai</a></li>
+<li><a href="https://www.headlinne.com/articles/samsung-exynos-2700-chip-for-galaxy-s27-goes-official-with-33-faster-gpu-sammobile">Samsung Exynos 2700 chip for Galaxy S27 goes official... — Headlinne</a></li>
+<li><a href="https://wccftech.com/samsung-announces-2nm-exynos-2700-and-4nm-exynos-modem-2700/">Exynos 2700 Goes Official With New SbS Packaging To Reduce...</a></li>
 
 </ul>
 </details>
 
-**Discussion**: The community expresses enthusiasm for Mistral as a viable alternative between US and Chinese AI ecosystems, noting the impressive intelligence of its smaller 'nano' models. Many draw comparisons to OpenAI's similar research initiatives, while others highlight the potential for scientific breakthroughs in fields like computational chemistry and structural biology.
-
-**Tags**: `#Mistral AI`, `#AI for Science`, `#Open Research`, `#Frontier Models`
+**Tags**: `#Hardware`, `#Mobile Processors`, `#Semiconductors`, `#Samsung`, `#2nm`
 
 ---
 
 <a id="item-14"></a>
-## [Aurora Linux announces beta release supporting Apple Silicon M1 through M6](https://aurorasilicon.org/) ⭐️ 8.0/10
+## [Filings reveal $512 million in restricted Nvidia chips sold to China](https://www.tomshardware.com/tech-industry/policy/chinese-firms-signed-deals-for-over-usd512-million-of-restricted-nvidia-chips-from-2023-to-2026-public-stock-exchange-filings-reveal-continued-demand-for-ai-chips-despite-export-controls) ⭐️ 7.5/10
 
-Aurora announced the beta release of its Linux distributions, which support Apple Silicon chips ranging from M1 to M6. This update allows users to run a stable and fast daily-drivable Linux system as an alternative to macOS on these devices. This release significantly broadens hardware support for Linux on Apple Silicon, giving users a viable alternative for daily use on a wide range of Mac hardware. It also marks a positive step for the ARM Linux ecosystem, which has historically received less attention in the Linux community. Users report that the alpha and beta versions are fast, offer great battery life, and support features like deep sleep on various M-series models. However, some models like the M3 are noted as not being great for gaming, and the distros can be installed next to macOS for dual booting.
+An investigation of public stock exchange filings shows that Chinese companies have secured over $512 million worth of restricted Nvidia AI chips between 2023 and 2026 despite ongoing export controls. This reveals continued high-volume acquisition of advanced technology by Chinese firms. These findings suggest that current US export control mechanisms may be insufficient to fully prevent the transfer of advanced AI hardware to China. The data highlights significant geopolitical and economic tensions surrounding the global AI chip supply chain. The report specifically notes that the acquisitions occurred over a three-year period leading up to 2026, demonstrating sustained demand for restricted technology. It is based on standard document investigation rather than novel technical research, relying on publicly available financial disclosures.
 
-hackernews · jgoyvaerts · Dec 22, 13:38 · [Discussion](https://news.ycombinator.com/item?id=51006486)
+rss · Tom's Hardware · Dec 23, 16:40
 
-**Background**: Aurora is a Linux distribution that is based on Asahi Linux, which pioneered Linux support for Apple Silicon. The Asahi project has a strict policy of not allowing the use of LLM code. Other communities are building forks like Omarchy that aim to raise the bar for hardware support and integrate newer model capabilities.
+**Background**: US export controls on advanced semiconductors aim to limit China's access to cutting-edge AI chips to restrict its technological capabilities. While specific models like the H 20 have faced licensing restrictions and political scrutiny, supply chain leaks remain a critical challenge for enforcement agencies. These regulations require businesses to track chip movements to prevent smuggling into restricted nations.
 
-**Discussion**: The community is generally positive and excited about the stability and real-world usability of the beta versions. Some users praise the team's hard work but point out that Asahi's strict stance on LLM code may hinder its long-term progress compared to other forks. A few users are already considering buying MacBooks specifically to use Linux alongside macOS.
+<details><summary>References</summary>
+<ul>
+<li><a href="https://www.bbc.com/news/articles/cedy6gl99eno">Nvidia , the chip giant caught between the US and China</a></li>
+<li><a href="https://www.cnbc.com/2025/07/31/china-probes-nvidia-h20-chips-for-tracking-risks.html">Nvidia denies H 20 AI chips have 'backdoors' after China flags risks</a></li>
+<li><a href="https://www.extremetech.com/computing/china-frets-over-nvidia-h20-ai-chips-nvidia-denies-any-backdoors-or-tracking">China Frets Over Nvidia H 20 AI Chips , Nvidia Denies... | Extremetech</a></li>
 
-**Tags**: `#Linux`, `#Apple Silicon`, `#ARM64`, `#Aurora`, `#Asahi Linux`
+</ul>
+</details>
+
+**Tags**: `#Geopolitics`, `#Export Controls`, `#Nvidia`, `#AI Chips`, `#Supply Chain`
 
 ---
 
 <a id="item-15"></a>
-## [Kit Langton Releases Blood, a Programming Language Designed for AI Accessibility](https://github.com/anomalyco/blood) ⭐️ 8.0/10
+## [UTM 5.0.8 Adds Snapshots and Disposable VMs to Apple Virtualization](https://github.com/utmapp/UTM/releases/tag/v5.0.8) ⭐️ 7.0/10
 
-Kit Langton has launched Blood, a new programming language designed to make software more accessible to AI systems, featuring a fast incremental type checker. This project is significant because it bridges language design and AI interoperability, aiming to create formally verifiable code that AI agents can process more effectively. The language features a fast incremental checker and is backed by a prominent systems and AI researcher, with technical discussions highlighting its compatibility with AI workflows.
+UTM 5.0.8 introduces snapshot support and disposable VMs specifically for the Apple Virtualization framework. This release enhances the virtualization workflow on Apple Silicon Macs, benefiting developers who require reliable state management for testing and isolation. The update also includes improvements to DirectX, Vulkan, and OpenGL support alongside the new snapshot features.
 
-hackernews · closetheloopdev · Dec 22, 20:37 · [Discussion](https://news.ycombinator.com/item?id=51013015)
+hackernews · BOOSTERHIDROGEN · Dec 23, 04:44 · [Discussion](https://news.ycombinator.com/item?id=51018472)
 
-**Background**: An incremental type checker optimizes performance by re-evaluating only affected parts of code, contrasting with traditional batch checkers that re-analyze entire codebases. Designing programming languages for AI accessibility focuses on creating syntax and semantics that are more convenient and interpretable for machine learning models.
+**Background**: UTM is a powerful virtualization tool built on top of the QEMU emulator, offering a user-friendly alternative for running virtual machines on macOS. Apple Virtualization is a native framework provided by Apple that enables the creation of virtual machines optimized for both Apple Silicon and Intel-based Macs.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://subvolts.com/glossary/incremental-type-checker/">Incremental type checker: what it means in AI, explained ...</a></li>
-<li><a href="https://research.google/blog/how-ai-agents-can-redefine-universal-design-to-increase-accessibility/">How AI tools can redefine universal design to increase ...</a></li>
+<li><a href="https://getutm.app/">UTM | Virtual machines on Apple devices</a></li>
+<li><a href="https://computingforgeeks.com/utm-macos-vm-apple-silicon/">UTM macOS VM on Apple Silicon: IPSW and Ubuntu ...</a></li>
 
 </ul>
 </details>
 
-**Discussion**: Developers responded positively to the launch, noting that the language includes essential features for modern systems and expressing interest in its potential for AI integration. Some contributors shared enthusiasm about related language designs and formal verification goals.
+**Discussion**: Users report that creating snapshots in UTM can lead to permanently increasing storage usage due to the generation of new intermediate disk images. Some users appreciate the tool but suggest it remains a young project compared to the mature QEMU, while others prefer simpler custom alternatives for their specific needs.
 
-**Tags**: `#programming-languages`, `#compiler-design`, `#ai-integration`, `#type-checking`, `#systems`
+**Tags**: `#virtualization`, `#apple-silicon`, `#macos`, `#developer-tools`
 
 ---
 
 <a id="item-16"></a>
-## [Chiplet Integration Bridges Architectural Ambition and Manufacturing Reality](https://semiwiki.com/chiplet/377465-chiplet-integration-from-architectural-ambition-to-manufacturing-reality/) ⭐️ 8.0/10
+## [2027 AI Server Shipment Growth Forecast Cut to 28–29% Amid Tighter U.S. Export Controls and Component Supply Imbalances, Says TrendForce](https://www.dramexchange.com/WeeklyResearch/Post/2/12933.html) ⭐️ 7.0/10
 
-SemiWiki published an in-depth analysis exploring the transition of chiplet technology from conceptual architecture to practical manufacturing challenges. Addressing manufacturing hurdles in chiplet technology is critical for realizing the cost and performance benefits of heterogeneous integration in AI systems. The article highlights how functional specialization, technology-node optimization, and intellectual property reuse serve as key drivers for this architectural shift.
+TrendForce has reduced its 2027 AI server shipment growth forecast to 28-29% due to increased risks in U.S. data center construction, tighter export controls, and component supply imbalances.
 
-rss · SemiWiki · Dec 22, 16:00
+rss · DRAMeXchange (TrendForce) · Dec 23, 04:03
 
-**Background**: Chiplets are smaller semiconductor components that can be connected to create larger, complex systems. This approach allows manufacturers to combine different types of silicon, optimizing performance and reducing costs.
-
-**Tags**: `#Chiplet`, `#Semiconductor`, `#AI Hardware`, `#Manufacturing`, `#Heterogeneous Integration`
+**Tags**: `#AI Infrastructure`, `#Market Forecast`, `#Export Controls`, `#Supply Chain`, `#TrendForce`
 
 ---
 
 <a id="item-17"></a>
-## [AI Giants and EDA Leaders Convergence Shapes Semiconductor Design Future](https://www.eetimes.com/four-giants-and-a-wedding/) ⭐️ 8.0/10
+## [Japanese satellite to monitor killer satellites](https://www.electronicsweekly.com/news/business/japan-to-monitor-killer-satellites-2026-12/) ⭐️ 7.0/10
 
-OpenAI, Anthropic, Synopsys, and Cadence are actively converging in the AI-EDA space, significantly squeezing out smaller startups. Success in this newly formed ecosystem will hinge on the ability to leverage defensible data, formal proofs, and physics-based models. This consolidation marks a high-stakes shift in the semiconductor industry, as major AI labs now directly compete with or partner with the essential EDA tool providers. The strategic differentiation through rigorous proofs and physics-based models will determine which entities control the critical infrastructure for advanced chip design. The key differentiators for survival in this crowded market are specifically identified as defensible data, formal mathematical proofs, and physics-based simulations. These elements are critical because modern chip designs are too complex for traditional methods, requiring automated and verified AI-driven processes.
+Japan plans to launch a Space Domain Awareness satellite next February to monitor Chinese and Russian anti-satellite capabilities.
 
-rss · EE Times · Dec 23, 01:00
+rss · Electronics Weekly · Dec 23, 06:08
 
-**Background**: Electronic Design Automation (EDA) software, dominated by giants like Synopsys and Cadence, simulates the circuits of semiconductor chips and automates complex layout tasks that were previously done by hand. The integration of AI into EDA is revolutionizing the profession by providing engineers with improved insights and automating intricate operations, driving significant market growth and investment.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://www.datagravity.dev/p/synopsys-and-cadence-the-160b-unsung">Synopsys and Cadence: The $160B Unsung Giants of ...</a></li>
-<li><a href="https://www.verifiedmarketreports.com/blog/top-7-eda-software-trends/">Top Eda Software Trends - Verified Market Reports [2025]</a></li>
-<li><a href="https://en.wikipedia.org/wiki/Comparison_of_EDA_software">Comparison of EDA software - Wikipedia</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#AI-for-EDA`, `#Semiconductors`, `#Industry Analysis`, `#AI Strategy`, `#Synopsys`
+**Tags**: `#SpaceTech`, `#NationalSecurity`, `#Aerospace`, `#Geopolitics`
 
 ---
 
 <a id="item-18"></a>
-## [Infineon explains AI-driven shift to 800V DC power in data centers](https://www.eetimes.com/pcim-asia-new-delhi-ai-data-centers-spur-changes-in-rack-level-and-gpu-power-delivery/) ⭐️ 8.0/10
+## [Marvell LiquidSecurity 2 HSM Achieves NIST Post-Quantum Cryptography Certification](https://www.electronicsweekly.com/news/business/upgraded-pqc-certification-for-marvell-module-2026-12/) ⭐️ 7.0/10
 
-At PCIM Asia New Delhi, Infineon's Gerald Deboy outlined how the escalating power demands of AI data centers are driving a transition from the traditional 48 V DC architecture to 800 V DC. This shift moves power delivery much closer to the GPUs to accommodate single-rack loads approaching 1 MW. This architectural change is critical for the AI hardware ecosystem, as it significantly reduces power conversion losses and allows for more efficient rack-level energy distribution. It forces systems engineers and semiconductor vendors to rapidly adapt their designs to support next-generation AI workloads. The primary technical challenge is that each new generation of GPUs concentrates massive power into fewer physical units, with current rack requirements already at 120–142 kW and projected to exceed 200 kW. The 800 V DC edge distribution model replaces traditional central power supplies with direct, high-voltage delivery at the GPU level.
+Marvell's LiquidSecurity 2 (LS2) hardware security module has achieved certification from the US National Institute of Standards and Technology (NIST) for two post-quantum cryptography algorithms. This upgrade enhances the module's quantum-resistant security capabilities for commercial deployment. NIST certification for PQC algorithms in a commercial HSM represents a significant milestone for the adoption of quantum-resistant hardware in the industry. It enables organizations to meet future compliance requirements as traditional cryptographic systems become vulnerable to quantum computing threats. The certification specifically covers two distinct post-quantum cryptography algorithms, providing a multi-layered defense against potential quantum attacks. As a hardware security module, the LS2 integrates these algorithms directly into secure hardware rather than relying solely on software implementations.
 
-rss · EE Times · Dec 22, 08:55
+rss · Electronics Weekly · Dec 23, 06:02
 
-**Background**: Data centers have historically used a 48 V DC bus to power server racks, which is efficient for standard computing but struggles to scale for high-density AI training clusters. As AI accelerators consume 6 to 8 times more energy than conventional hardware, the industry is moving wide-bandgap power electronics and higher voltage DC busbars down to the edge of the rack.
+**Background**: Post-quantum cryptography refers to cryptographic algorithms designed to be secure against attacks by quantum computers, which could break widely used systems like RSA and elliptic curve cryptography. Hardware security modules are specialized hardware devices that manage digital keys and execute cryptographic operations, and NIST certification ensures that products adhere to established federal standards for data protection.
 
-<details><summary>References</summary>
-<ul>
-<li><a href="https://datacenterscope.com/ai-infrastructure/gpu-rack-power/">GPU Rack & Cluster Power Requirements: 120–142 kW per Rack ...</a></li>
-<li><a href="https://www.chatsworth.com/en-us/assets-proxy/public/asset/raw/663b2857ae13c25e14022b2b/82f5087f/68e96a72e673f340cc00003f/POWERING_AI_INFRASTRUCTURE_WP.pdf">Powering AI Infrastructure: Rethinking Rack-Level Strategy ...</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#AI Infrastructure`, `#Power Electronics`, `#Data Centers`, `#Hardware Design`, `#EE Times`
+**Tags**: `#Post-Quantum Cryptography`, `#Hardware Security`, `#NIST`, `#Marvell`, `#Compliance`
 
 ---
 
 <a id="item-19"></a>
-## [Chinese Hyperscalers Order $20B of Intel Crescent Island GPUs](https://www.techpowerup.com/356035/chinese-hyperscalers-order-two-million-intel-crescent-island-gpus-worth-usd-20-billion) ⭐️ 7.5/10
+## [Inferrax: Rust-based LLM engine claims 95B MoE model in 23 GiB](https://github.com/erfanzar/inferrex) ⭐️ 6.5/10
 
-Chinese tech giants including ByteDance, Alibaba, and Tencent have collectively ordered about two million of Intel's 'Crescent Island' D270 GPUs in a deal worth $20 billion. This massive procurement is intended to replace NVIDIA hardware that is currently restricted in the region. This order signals a major shift in the AI chip market, as Chinese hyperscalers actively seek alternatives to NVIDIA's banned hardware to maintain their AI development capabilities. It also represents a significant commercial win for Intel, validating its data center GPU strategy. Intel's D270 GPU is based on the Xe 3P architecture and is specifically optimized for inference in enterprise and agentic AI workloads. The D270 is positioned to directly compete with NVIDIA's RTX PRO and H100 GPUs in high-performance computing and data center environments.
+Inferrax is a Rust-based LLM inference engine leveraging Metal 4.1 that claims to run a 95B Mixture-of-Experts model within 23 GiB of memory. It also supports advanced features like MXFP4 DFlash2 speculative decoding to achieve high token generation rates. This is significant because it demonstrates the potential to run massive language models on consumer-grade hardware, which could democratize local inference and reduce dependence on expensive cloud services. The use of Rust and Metal 4.1 highlights trends in high-performance, memory-efficient AI engineering on Apple's architecture. Notable limitations include the lack of detailed implementation documentation, which has led to community skepticism about the realism of its performance benchmarks. The specific claim of running a 95B MoE model in just 23 GiB suggests aggressive quantization or expert routing, though details are sparse.
 
-rss · TechPowerUp News · Dec 22, 08:40
+hackernews · erfanzar · Dec 23, 13:43 · [Discussion](https://news.ycombinator.com/item?id=51022963)
 
-**Background**: Intel's 'Crescent Island' refers to its line of data center GPUs, with the D270 being an inference-optimized chip that supports native precision formats from FP4 to FP64. In late December 2026, US export controls led to NVIDIA suspending shipments of chips like the RTX PRO 5500 to China. Consequently, Chinese companies, known as hyperscalers, had to find new sources of high-end AI silicon to continue their massive computing operations.
+**Background**: Mixture-of-Experts (MoE) models are a type of neural network architecture that uses specialized sub-networks to improve efficiency, often allowing larger models to run on smaller devices through quantization. Rust is a systems programming language known for memory safety and performance, while Metal is Apple's graphics and machine learning framework, with version 4.1 introducing newer APIs for AI workloads.
 
-<details><summary>References</summary>
-<ul>
-<li><a href="https://www.intel.com/content/www/us/en/products/details/discrete-gpus/data-center-gpu/d-series.html">Intel GPU D270 │ Inference-Optimized Data Center GPU</a></li>
-<li><a href="https://www.techpowerup.com/355841/nvidia-halts-rtx-pro-5500-and-rtx-pro-6000d-shipments-to-china">NVIDIA Halts RTX PRO 5500 and RTX PRO 6000D Shipments to China</a></li>
+**Discussion**: Community members are skeptical about the benchmark realism and the lack of specific model download instructions, with some comparing it unfavorably to existing tools like Omlx which reportedly offer better speeds on similar hardware. One commenter described the repo as containing "traps" typical of "vibecoded" engines, noting a gap between jargon-heavy claims and verifiable details.
 
-</ul>
-</details>
-
-**Tags**: `#AI Hardware`, `#Intel`, `#Semiconductors`, `#China Tech`
+**Tags**: `#LLM`, `#Inference Engine`, `#Rust`, `#Metal`, `#Optimization`
 
 ---
 
 <a id="item-20"></a>
-## [DigiTimes: Custom AI Chips to Outsell GPUs in 2027](https://www.tomshardware.com/tech-industry/artificial-intelligence/google-tpus-will-close-in-on-nvidias-hbm-share-for-ai-accelerators-next-year-report-claims-the-two-companies-will-consume-71-9-percent-of-global-hbm-supply-in-2027) ⭐️ 7.5/10
+## [Intel Nova Lake-P Gains FP8 Support in Mesa Drivers](https://www.techpowerup.com/356070/intels-nova-lake-p-xe3p-graphics-gain-fp8-support-in-mesa-drivers) ⭐️ 6.5/10
 
-A DigiTimes Research report projects that shipments of custom AI accelerators built for major cloud providers will exceed those of Nvidia and AMD GPUs in 2027. This marks the first time dedicated custom silicon is predicted to outsell general-purpose AI GPUs. This shift signals a major change in the AI hardware market, reducing reliance on Nvidia and increasing influence for chip designers like Broadcom and Marvell. It reflects how hyperscalers optimize for long-term cost efficiency at massive scale. Hyperscalers like Google and Amazon continue to buy Nvidia GPUs for training, but increasingly deploy custom ASICs like TPUs and Trainiums for cost-sensitive inference workloads. Nvidia's dominance and custom chip makers' backlogs are expected to grow in parallel.
+Intel has enabled FP8 support for its upcoming consumer-oriented "Nova Lake-P" graphics in the open-source Mesa Linux drivers. This hardware features the Xe3P architecture, which is similar to the company's "Crescent Island" data center GPU. This driver update signals a strong commitment from Intel to enable local AI workloads on consumer hardware, allowing developers to run AI models more efficiently. The addition of FP8 support is a key requirement for modern, low-precision artificial intelligence computations. While the consumer Nova Lake-P initially supports FP8, speculation exists that it may later gain support for FP4, a lower-precision format found in the higher-end Crescent Island GPU. Using FP4 would allow local AI enthusiasts to run significantly larger models within the same memory capacity.
 
-rss · Tom's Hardware · Dec 22, 13:40
+rss · TechPowerUp News · Dec 23, 10:12
 
-**Background**: GPUs are flexible, general-purpose processors backed by the mature CUDA software ecosystem, ideal for diverse workloads. Custom AI chips, or ASICs, are designed for specific tasks, offering higher power efficiency and lower cost at large scale.
+**Background**: FP8 (8-bit floating point) and FP4 (4-bit floating point) are low-precision data types widely used in machine learning to improve inference speed and reduce memory requirements. The Mesa library is an open-source 3D graphics library used in operating systems like Linux to provide hardware acceleration. The Xe3P architecture is Intel's latest graphics architecture, currently known for powering the high-end "Crescent Island" GPU for data centers.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://blockwest.co/learn/gpus-vs-custom-ai-chips-whats-the-difference/">GPUs vs custom AI chips: what is the difference? - BlockWest</a></li>
-<li><a href="https://epignosisinsights.com/blog/ai-chip-wars-custom-silicon-vs-gpus">AI Chip Wars: Custom Silicon vs. General-Purpose GPUs</a></li>
-<li><a href="https://www.vistashares.com/gpus-vs-custom-ai-chips/">GPUs vs. Custom AI Chips: Key Differences | VistaShares</a></li>
+<li><a href="https://www.tomshardware.com/pc-components/cpus/intel-reportedly-cans-12xe-option-for-nova-lake-s-desktop-gaming-apu-design-said-to-resurface-with-razor-lake">Intel reportedly cans 12Xe option for Nova... | Tom's Hardware</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#AI Hardware`, `#Market Trends`, `#Custom Silicon`, `#Semiconductors`
+**Tags**: `#Intel`, `#Graphics Drivers`, `#Linux`, `#AI Hardware`, `#Mesa`
 
 ---
