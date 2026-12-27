@@ -5,200 +5,338 @@ date: 2026-12-27
 lang: en
 ---
 
-> From 39 items, 10 important content pieces were selected
+> From 47 items, 18 important content pieces were selected
 
 ---
 
-1. [Laptop-sized open models close in on frontier AI within 11 months](#item-1) ⭐️ 8.0/10
-2. [Proxmox VE flaw lets container console users run root commands on host](#item-2) ⭐️ 8.0/10
-3. [Microsoft OneDrive and SharePoint Teams Embrace AI Agents for Code Development](#item-3) ⭐️ 7.5/10
-4. [Moore Threads Lushan GPU to Deliver 64 GB VRAM and Major Ray Tracing Boost](#item-4) ⭐️ 7.5/10
-5. [Researchers develop non-antibiotic vaccine preventing H. pylori-induced gastric cancer in mice](#item-5) ⭐️ 7.3/10
-6. [Qwen3-32B shows clean signal for buffer overflow detection on synthetic data](#item-6) ⭐️ 7.0/10
-7. [Tell HN: Everyone is building something and no one is using anything](#item-7) ⭐️ 7.0/10
-8. [The bitter lesson of biology: Compute doesn’t always win](#item-8) ⭐️ 7.0/10
-9. [Steam Deck Sales Estimated to Fall 76% in 2026 Amid Price Hike](#item-9) ⭐️ 5.5/10
-10. [Firmware developers run Doom 3 and Quake III on 3D printer hardware](#item-10) ⭐️ 5.5/10
+1. [Nvidia plans to become frontier AI model company](#item-1) ⭐️ 9.5/10
+2. [Practical collision attacks on 37-38 step SHA-512 published](#item-2) ⭐️ 8.0/10
+3. [Asahi Linux Progress Linux 7.4](#item-3) ⭐️ 8.0/10
+4. [Dav1d 1.6.0 Concorde](#item-4) ⭐️ 8.0/10
+5. [(PR) Samsung Display to Unveil the First 1,100Hz QD-OLED for Monitors at CES 2027](#item-5) ⭐️ 7.5/10
+6. [Indie dev runs full neural path tracing at 60 FPS on an RTX 4070](#item-6) ⭐️ 7.5/10
+7. [Critics Warn AI Labs Are Locking Down Public Access to Frontier Models](#item-7) ⭐️ 7.0/10
+8. [Nvidia's AI Chips Consume 6–9% of Global EUV Capacity](#item-8) ⭐️ 7.0/10
+9. [MIT Media Lab Algorithm for Procedural Floral Pattern Generation](#item-9) ⭐️ 7.0/10
+10. [Google DeepMind restricts Gemini from performing cryptanalysis](#item-10) ⭐️ 7.0/10
+11. [Largest-Ever Meta-Review Identifies Effective Strategies for Reducing Crime and Violence](#item-11) ⭐️ 7.0/10
+12. [MiniMax M4 Designs 55nm AI Accelerator Using Chinese EDA Tools](#item-12) ⭐️ 7.0/10
+13. [Microsoft OneDrive and SharePoint Team Adopts AI Agents for Development](#item-13) ⭐️ 6.5/10
+14. [PS5 Homebrew Payload Unlocks DisplayPort Output on Front USB-C Port](#item-14) ⭐️ 6.5/10
+15. [Asus server motherboard ditches onboard PCIe slots entirely for copper cables](#item-15) ⭐️ 6.5/10
+16. [Modder shrinks Xbox Series S into a coat-pocket handheld that runs GTA VI](#item-16) ⭐️ 6.5/10
+17. [Developer Packs Bootable Linux and Doom into 4.1MB PNG](#item-17) ⭐️ 6.5/10
+18. [Japan's Sanseido selects 'gyurareru' as its 2026 word of the year](#item-18) ⭐️ 6.0/10
 
 ---
 
 <a id="item-1"></a>
-## [Laptop-sized open models close in on frontier AI within 11 months](https://epoch.ai/data-insights/laptop-open-models-eci-gap) ⭐️ 8.0/10
+## [Nvidia plans to become frontier AI model company](https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers) ⭐️ 9.5/10
 
-Epoch AI analysis reveals that open laptop-sized models are now reaching the performance levels of frontier closed models within an average lag of approximately 11 months. This trend is evidenced by the capability of models like Mistral 5 Nano to run competitively on high-memory Apple Silicon hardware. The narrowing gap accelerates the adoption of local, private AI by making frontier-class capabilities available on affordable consumer hardware. This shifts the AI landscape from reliance on centralized cloud servers to distributed on-device inference for privacy and cost-sensitive users. Mistral 5 Nano operates with 95B total parameters and 7B active parameters, featuring a 1M-token context window optimized for latency-sensitive and agentic workloads. On M3 Max MacBooks, running such models via omlx or MLX has become a significant performance benchmark, though prompt processing speed remains a bottleneck on pre-M5 chips.
+Nvidia is transitioning into a frontier AI model company that rents out hardware, competing with cloud providers. The company will also use fleet tracking to monitor its chips for decades. This strategy shift creates massive recurring revenue by selling services instead of just chips. It directly challenges AWS and major AI labs in the AI infrastructure market. Fleet Intelligence tracking forces cloud providers in regions like Southeast Asia to monitor chip deployment for partner status. The focus on renting out hardware positions Nvidia to control the AI ecosystem rather than just supply the silicon.
 
-hackernews · ksec · Dec 26, 16:19 · [Discussion](https://news.ycombinator.com/item?id=51062875)
+rss · Tom's Hardware · Dec 27, 14:00
 
-**Background**: The Epoch Capabilities Index (ECI) is an aggregate measure used by Epoch AI to track the capability progress of models over time, comparing open-weights and closed-source architectures. The concept of "laptop-sized" models refers to models small and optimized enough to run on local consumer laptops using quantization, shifting from massive data center GPUs to accessible personal hardware.
+**Background**: Frontier models represent the highest-performing, cutting-edge AI systems that typically run on massive, distributed machine clusters. Traditionally, chip manufacturers like Nvidia sell GPUs to cloud providers, which then rent out compute to end users. By moving up the stack, Nvidia is entering direct competition with its own customers.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://docs.mistral.ai/models/mistral-5-nano">Mistral 5 Nano | Mistral documentation</a></li>
-<li><a href="https://machinelearning.apple.com/research/mlx-distributed-inference">Local and Distributed Large LLM Inference with MLX and RDMA ...</a></li>
+<li><a href="https://www.nvidia.com/en-us/glossary/frontier-models/">What Are Frontier AI Models and How They Work - NVIDIA</a></li>
+<li><a href="https://decryptingtech.com/frontier-models/ai-chip-system-architecture/">AI-chip system architecture - decryptingtech</a></li>
+<li><a href="https://www.narumiai.com/research/jensens-13-billion-tollbooth-why-nvidia-just-bought-the-ai-commons">Jensen’ s $13 Billion Tollbooth: Why Nvidia Just... - Narumi AI Research</a></li>
 
 </ul>
 </details>
 
-**Discussion**: Community members debate the accuracy of equating smaller open models like Qwen 3.8 with GPT-5, pointing out flaws in context windows and function calling. While some users highlight that RAM shortages constrain realistic local model sizes to the 30B range, others report that Mistral 5 Nano on M3 Max systems successfully matches frontier closed models in real-world agentic tasks.
-
-**Tags**: `#open-source-ai`, `#llm-benchmarks`, `#local-llm`, `#epoch-ai`
+**Tags**: `#Nvidia`, `#AI Hardware`, `#Frontier Models`, `#Cloud Computing`, `#AI Industry Strategy`
 
 ---
 
 <a id="item-2"></a>
-## [Proxmox VE flaw lets container console users run root commands on host](https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root) ⭐️ 8.0/10
+## [Practical collision attacks on 37-38 step SHA-512 published](https://eprint.iacr.org/2026/3595) ⭐️ 8.0/10
 
-Proxmox VE versions up to 9.3 contain a critical vulnerability (CVE-2026-157312) that allows users with only read console permission on a container to execute commands as root on the underlying hypervisor. This flaw is not a container escape but a privilege escalation issue via the SPICE console interface. Given the widespread use of Proxmox VE in both production environments and homelabs, this vulnerability poses a significant security risk as it bypasses the intended isolation of virtualization. The incident is sparking a broader industry debate about whether microVMs should replace LXC containers to provide stronger security guarantees. The vulnerability affects Proxmox VE in its default configuration, where an account with just the console right can escalate to a root user on the host. It is important to note that this is not a standard container escape but rather a flaw in the host's console management service.
+Researchers have presented practical collision attacks on 37- and 38-step reduced versions of SHA-512, demonstrating that the cost to find a 38-step collision has dropped to 2^53.58 operations. This advancement narrows the security margin of SHA-512, sparking a broader discussion in the cryptographic community about the need for larger security parameters and the accelerating impact of AI on cryptanalysis. The attacks are limited to step-reduced versions (37-38 steps) and do not break the full 80-step SHA-512 algorithm; however, the methods are also shown to apply to SHA-256 with 38-39 steps.
 
-hackernews · acossta · Dec 26, 17:35 · [Discussion](https://news.ycombinator.com/item?id=51063954)
+hackernews · quantumauditlab · Dec 27, 11:10 · [Discussion](https://news.ycombinator.com/item?id=51072633)
 
-**Background**: Proxmox VE is an open-source virtualization platform that utilizes Linux Containers (LXC) and KVM for virtual machines. LXC provides lightweight, OS-level virtualization but shares the host's kernel, which can lead to higher-risk privilege escalation if management interfaces are vulnerable. MicroVMs, in contrast, utilize hardware virtualization to create stronger isolation boundaries between the guest and host.
+**Background**: SHA-512 is a cryptographic hash function standardized by NIST that uses 80 processing steps to produce a 512-bit digest. A collision attack involves finding two different inputs that produce the same hash output, which can undermine digital signatures and integrity checks. Researchers often analyze reduced-round versions to measure the security margin remaining against theoretical attacks.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root">Proxmox VE CVE-2026-157312: Console Flaw Lets Container Users...</a></li>
-<li><a href="https://johnjean.io/advisories/proxmox-ve-hypervisor-takeover-from-console/">CVE-2026-157312 | Proxmox VE <= 9.3: hypervisor... | John Jean</a></li>
+<li><a href="https://eprint.iacr.org/2026/3595">New Collision Attacks on SHA-512</a></li>
+<li><a href="https://en.wikipedia.org/wiki/SHA-2">SHA-2 - Wikipedia</a></li>
+<li><a href="https://tools.town/learn/security/sha-512/">SHA-512 Hash Explained — 128-Character Output & Strongest SHA ...</a></li>
 
 </ul>
 </details>
 
-**Discussion**: Community members expressed concern over the potential for malware to exploit this vulnerability to infect the hypervisor, emphasizing the risks of using LXC for sandboxing. Many participants argued that microVMs should eventually replace LXC containers, particularly in the AI era where automated exploitation becomes more common, although others noted that this specific bug might not be a major issue for most production deployments.
+**Discussion**: While some users express concern about the rapid progress of attacks, particularly the role of AI in accelerating cryptanalysis, others clarify that full 80-step SHA-512 remains secure and has not been broken in 25 years. A common theme is the advocacy for "cryptomaxxing" by using larger keys and internal states to maintain robust security margins.
 
-**Tags**: `#security`, `#virtualization`, `#proxmox`, `#root-escape`
+**Tags**: `#cryptography`, `#hash-functions`, `#security-research`, `#ai-cryptanalysis`, `#sha-512`
 
 ---
 
 <a id="item-3"></a>
-## [Microsoft OneDrive and SharePoint Teams Embrace AI Agents for Code Development](https://www.techpowerup.com/356145/microsofts-onedrive-and-sharepoint-team-now-codes-with-ai-agents) ⭐️ 7.5/10
+## [Asahi Linux Progress Linux 7.4](https://asahilinux.org/2026/12/progress-report-7-4/) ⭐️ 8.0/10
 
-Microsoft's OneDrive and SharePoint teams are adopting "human-agent software development" workflows, following the recent AI-driven rewrite of the Windows 11 Photos app which involved 1,021 commits over five weeks. The team is now using AI agents for core software development tasks beyond simple code completion. This internal shift in a major enterprise software team signals a significant transition in corporate engineering practices, moving AI from an auxiliary tool to a central part of the software development lifecycle at scale. It provides early indicators of how large-scale engineering teams are integrating AI agents to accelerate delivery of complex enterprise products. In a specific test upgrading a SharePoint Framework project, AI agents initially passed only 30 of 80 configuration checks, a score that improved to 75 out of 80 only after a human developer intervened and instructed the agent to use an existing command-line tool. Despite all five attempts producing a working project, the initial automated results contained outdated dependencies and settings that were easily missed during a basic review.
+A progress report on the Asahi Linux 7.4 release, highlighting Linux support for Apple hardware and the project's commitment to detailed technical transparency.
 
-rss · TechPowerUp News · Dec 27, 00:59
+hackernews · hjun1052 · Dec 27, 10:13 · [Discussion](https://news.ycombinator.com/item?id=51072336)
 
-**Background**: OneDrive and SharePoint are core Microsoft enterprise services; OneDrive provides personal cloud storage, while SharePoint handles team collaboration and enterprise intranets. The term "human-agent software development" refers to the emerging paradigm where AI coding agents act as autonomous software engineers under human oversight, rather than just acting as autocomplete tools. The "SharePoint Framework" is the specific platform developers use to build custom add-ons and applications for SharePoint.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://learn.microsoft.com/en-us/sharepoint/onedrive-overview">Overview of OneDrive in Microsoft 365 - SharePoint in ...</a></li>
-<li><a href="https://www.cloudwards.net/sharepoint-vs-onedrive/">SharePoint vs OneDrive: What Is the Difference in 2026</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#AI`, `#Software Development`, `#Microsoft`, `#AI Agents`, `#DevTools`
+**Tags**: `#Linux`, `#Apple Silicon`, `#Asahi Linux`, `#Open Source`
 
 ---
 
 <a id="item-4"></a>
-## [Moore Threads Lushan GPU to Deliver 64 GB VRAM and Major Ray Tracing Boost](https://www.techpowerup.com/356135/moore-threads-teases-new-gaming-gpu-with-50x-ray-tracing-performance-and-64-gb-vram) ⭐️ 7.5/10
+## [Dav1d 1.6.0 Concorde](https://jbkempf.com/blog/2026/dav1d-1.6.0/) ⭐️ 8.0/10
 
-Moore Threads is set to unveil its Lushan gaming GPU at the MUSA Developer Conference in December 2026. The card promises a 50-fold increase in ray tracing and 64 GB of VRAM compared to its previous MTT S80 model. This announcement represents a major leap in consumer memory capacity, reaching levels previously reserved for professional data center GPUs. It provides Chinese AI developers with a high-capacity domestic alternative for local inference tasks that require large context windows. The Lushan GPU is expected to feature 64 GB of VRAM, likely sourced from Chinese manufacturer CXMT. Additionally, it is projected to deliver a 15-fold increase in traditional game rendering and a 64-fold increase in AI performance.
+Release 1.6.0 of the Dav1d AV1 decoder includes significant performance improvements to thread synchronization, discussed by experts comparing its architecture to PostgreSQL's LISTEN/NOTIFY optimizations and debating future AV1 assembly implementations.
 
-rss · TechPowerUp News · Dec 26, 18:03
+hackernews · ksec · Dec 27, 06:48 · [Discussion](https://news.ycombinator.com/item?id=51071146)
 
-**Background**: Moore Threads is a Chinese GPU company developing the MUSA architecture as a domestic alternative to products from US firms. The MTT S80, its previous-generation consumer graphics card, was equipped with 16 GB of GDDR6 memory and a full spring-chip core. High-capacity consumer VRAM is increasingly important as local AI models require significant memory to run efficiently.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://www.techpowerup.com/gpu-specs/mtt-s80.c4259">Moore Threads MTT S80 Specs | TechPowerUp GPU Database</a></li>
-<li><a href="https://web3.bitget.com/en/academy/what-is-moore-threads-and-why-china-thinks-it-could-be-the-next-nvidia">What Is Moore Threads and Why China Thinks It Could Be the Next...</a></li>
-<li><a href="https://en.mthreads.com/product/S80">MTT S80 | Moore Threads</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#GPU`, `#Moore Threads`, `#Hardware`, `#Ray Tracing`, `#VRAM`
+**Tags**: `#AV1`, `#Video Coding`, `#Performance Optimization`, `#FFmpeg`, `#Systems Programming`
 
 ---
 
 <a id="item-5"></a>
-## [Researchers develop non-antibiotic vaccine preventing H. pylori-induced gastric cancer in mice](https://www.solidot.org/story?sid=86263) ⭐️ 7.3/10
+## [(PR) Samsung Display to Unveil the First 1,100Hz QD-OLED for Monitors at CES 2027](https://www.techpowerup.com/356155/samsung-display-to-unveil-the-first-1-100hz-qd-oled-for-monitors-at-ces-2027) ⭐️ 7.5/10
 
-Researchers published in *Science Translational Medicine* identified that natural IgG antibodies block H. pylori attachment to gastric mucosa by mimicking sugar chains to bind BabA. Based on this, they developed a vaccine that successfully prevented gastric cancer in mouse models. This offers a novel non-antibiotic strategy to prevent gastric cancer, a leading cause of cancer death linked to H. pylori, addressing the rising antibiotic resistance problem. It significantly shifts the focus from treating established infections to proactive prevention. The study found that levels of these blocking antibodies vary up to 100-fold between individuals, with lower levels correlating to higher risks of duodenal ulcers and gastric cancer. The vaccine's key innovation was enhancing antigen stability to effectively trigger protective antibody production.
+Samsung Display will showcase a new QD-OLED monitor lineup at CES 2027, featuring a 1,100Hz refresh rate and a Triple Mode gaming panel.
 
-rss · Solidot · Dec 26, 13:01
+rss · TechPowerUp News · Dec 27, 11:47
 
-**Background**: H. pylori is a bacterium that causes chronic infection, which can lead to gastric ulcers and cancer by injecting the CagA protein into stomach cells. While antibiotics can treat the infection, widespread use leads to resistance, and asymptomatic carriers often do not seek treatment.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5489429/">Structure and function of Helicobacter pylori CagA , the first-identified...</a></li>
-<li><a href="https://www.researchgate.net/publication/51762420_Molecular_mechanisms_of_gastric_epithelial_cell_adhesion_and_injection_of_CagA_by_Helicobacter_pylori">(PDF) Molecular mechanisms of gastric epithelial cell adhesion and...</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#Biomedical`, `#Gastroenterology`, `#Vaccine`, `#Immunology`, `#H. pylori`
+**Tags**: `#Display Technology`, `#QD-OLED`, `#Monitors`, `#CES 2027`
 
 ---
 
 <a id="item-6"></a>
-## [Qwen3-32B shows clean signal for buffer overflow detection on synthetic data](https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b) ⭐️ 7.0/10
+## [Indie dev runs full neural path tracing at 60 FPS on an RTX 4070](https://www.tomshardware.com/video-games/pc-gaming/indie-dev-runs-full-neural-path-tracing-at-60-fps-on-an-rtx-4070-neushade-engine-shades-3d-scenes-with-tiny-10-000-weight-neural-networks) ⭐️ 7.5/10
 
-A LessWrong analysis tested whether the Qwen3-32B model exhibits a clean, linearly separable activation pattern for detecting buffer overflow vulnerabilities. The study found a distinct signal on synthetic code samples, though it did not observe this pattern in real-world scenarios. Identifying specific safety-critical vulnerabilities like buffer overflows in LLMs is crucial for AI interpretability and secure coding. This work highlights the gap between performance on contrived benchmarks and real-world code review capabilities. The investigation was conducted exclusively on short, synthetic code samples using a single model, Qwen3-32B. A notable limitation is that the observed detection signal disappeared when the researchers tested it on actual, complex code.
+An indie developer demonstrates a custom game engine that uses small neural networks to perform full neural path tracing at 60 FPS on an RTX 4070 GPU.
 
-hackernews · dguard · Dec 26, 21:18 · [Discussion](https://news.ycombinator.com/item?id=51066798)
+rss · Tom's Hardware · Dec 27, 11:20
 
-**Background**: Qwen3-32B is Alibaba's 32.8-billion-parameter dense text model designed for coding and reasoning tasks. Interpretability research often looks for 'clean' signals, where specific model neurons or linear probes activate predictably when processing certain types of data or logic.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://llms.ninja/qwen/models/qwen3-32b">Qwen 3 - 32 B : Open-Weight Reasoning and Coding Model</a></li>
-<li><a href="https://en.wikipedia.org/wiki/LessWrong">LessWrong - Wikipedia</a></li>
-
-</ul>
-</details>
-
-**Discussion**: Commenters critiqued the study's reliance on synthetic data, arguing the results may be useless without real-world validation. Others discussed whether improved code review capabilities lead to 'anxious' defensive programming or over-engineering, and questioned the terminology of calling these activations 'neurons'.
-
-**Tags**: `#LLM`, `#Code Security`, `#AI Safety`, `#Model Interpretability`, `#Software Engineering`
+**Tags**: `#Neural Rendering`, `#Path Tracing`, `#RTX 4070`, `#Game Engines`, `#Real-time Graphics`
 
 ---
 
 <a id="item-7"></a>
-## [Tell HN: Everyone is building something and no one is using anything](https://news.ycombinator.com/item?id=51061881) ⭐️ 7.0/10
+## [Critics Warn AI Labs Are Locking Down Public Access to Frontier Models](https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/) ⭐️ 7.0/10
 
-Tell HN: Everyone is building something and no one is using anything
+The post argues that leading AI labs are increasingly restricting access to advanced models, effectively 'locking down' the future of AI research and innovation for the general public and smaller entities. This centralization of control is presented as a major threat to the open development of artificial intelligence. This trend could lead to the G7 treating AI model access as a sovereign issue, meaning that the ability to use frontier AI may soon be governed by political boundaries and corporate policies rather than open availability. This raises fundamental questions about who controls the most powerful technologies of the next century. The discussion highlights that frontier model access is becoming a governance issue, with organizations assuming the most capable models will arrive via restricted previews rather than ordinary public availability. Additionally, the article notes that targeted suspensions of access to certain frontier models have already exposed how they function as controlled infrastructure.
 
-hackernews · thelamer · Dec 26, 15:10
+hackernews · joshstrange · Dec 27, 15:02 · [Discussion](https://news.ycombinator.com/item?id=51074546)
 
-**Tags**: `#AI`, `#Software Engineering`, `#AI Agents`, `#Tech Industry`, `#Discussion`
+**Background**: Frontier AI models refer to the most advanced and capable artificial intelligence systems currently available. 'Model gating' is a strategy used by companies to restrict access to certain features or models to ensure compliance, safety, or commercial control. Recent events, such as targeted suspensions of access to specific AI models, have highlighted the increasing control that major tech companies exert over who can use these powerful tools.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://octetproof.com/blog/frontier-ai-access-is-a-location-problem/">Frontier AI access is a location problem · Octet</a></li>
+<li><a href="https://windowsforum.com/news/gpt-5-6-sol-restricted-access-what-windows-it-teams-must-plan-next.431349/">GPT-5.6 Sol Restricted Access : What Windows IT Teams Must Plan</a></li>
+<li><a href="https://theaifeed.com/en/ai-news/g7-ai-sovereignty-model-access-2026/">G7 AI talks turn model access into a sovereignty issue</a></li>
+
+</ul>
+</details>
+
+**Discussion**: Community reactions vary significantly: some users express pessimism about research becoming exclusive to major corporations, while others argue that 'independence' through being able to switch providers is a more realistic goal than equality of access. The author participated in the discussion, noting that they cut out nuances regarding why frontier models deserve to be in the public domain.
+
+**Tags**: `#AI Policy`, `#Open Source`, `#AI Ethics`, `#Market Structure`, `#Innovation`
 
 ---
 
 <a id="item-8"></a>
-## [The bitter lesson of biology: Compute doesn’t always win](https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology) ⭐️ 7.0/10
+## [Nvidia's AI Chips Consume 6–9% of Global EUV Capacity](https://epoch.ai/data-insights/nvidia-euv-capacity-share) ⭐️ 7.0/10
 
-An essay arguing that biological systems require domain-specific inductive biases rather than pure compute scaling, supported by a robust community discussion involving experts in synthetic biology, chronobiology, and neuroscience.
+Data from Epoch AI reveals that Nvidia's AI chips now use 6–9% of the world's extreme ultraviolet lithography capacity, a sharp increase from just 1% in 2023. This rapid growth highlights a significant concentration of semiconductor manufacturing resources in a single company's AI hardware. This statistic underscores a critical supply chain vulnerability in the AI industry, as the entire ecosystem relies heavily on ASML's EUV machines and Nvidia's chip production. Any disruption to this concentrated supply chain could significantly slow down global AI development and deployment. EUV lithography uses 13.5 nm light and is essential for manufacturing the most advanced semiconductor nodes used in AI accelerators. The data indicates that less than 10% of the global EUV capacity is dedicated to Nvidia, yet this small slice of production drives a massive portion of the world's computing power.
 
-hackernews · JohnHammersley · Dec 26, 14:51 · [Discussion](https://news.ycombinator.com/item?id=51061657)
+hackernews · acossta · Dec 27, 13:29 · [Discussion](https://news.ycombinator.com/item?id=51073598)
 
-**Tags**: `#AI`, `#Biology`, `#Inductive Bias`, `#System Design`, `#Interdisciplinary`
+**Background**: EUV lithography is the dominant technology for producing cutting-edge chips, where ASML holds a global monopoly as the sole supplier of EUV machines. These machines are large, complex systems that use extreme ultraviolet light to etch intricate patterns onto silicon wafers, enabling the high performance required by modern AI workloads.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/EUV_lithography">EUV lithography - Wikipedia</a></li>
+<li><a href="https://cacm.acm.org/opinion/the-asml-monopoly-platform-and-ecosystem-leadership-in-euv-lithography/">The ASML Monopoly : Platform and Ecosystem Leadership in EUV ...</a></li>
+
+</ul>
+</details>
+
+**Discussion**: Community members expressed concern that the AI industry's reliance on a single Dutch company, ASML, creates a significant geopolitical and supply chain risk. Some users were surprised by the relatively small percentage of EUV capacity Nvidia consumes, while others speculated about China's future capabilities in semiconductor manufacturing.
+
+**Tags**: `#AI-Hardware`, `#Supply-Chain`, `#Semiconductors`, `#Nvidia`
 
 ---
 
 <a id="item-9"></a>
-## [Steam Deck Sales Estimated to Fall 76% in 2026 Amid Price Hike](https://www.techpowerup.com/356139/steam-deck-sales-down-an-estimated-76-in-2026) ⭐️ 5.5/10
+## [MIT Media Lab Algorithm for Procedural Floral Pattern Generation](https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/) ⭐️ 7.0/10
 
-Third-party estimates from Boiling Steam suggest that Valve's Steam Deck sales dropped by approximately 76% in 2026, falling to an estimated 270,000 units from 1.13 million in the previous year. This decline follows a significant price increase in May 2026, where the 512 GB OLED model's price rose from $549 to $789. The drastic drop in sales indicates that price sensitivity remains a major factor for consumers of portable gaming devices, impacting Valve's market position. It also highlights how supply chain issues, such as component shortages and stock availability, can significantly disrupt the sales cycle of popular hardware. The estimates are derived from Steam's weekly top sellers chart with a wide margin of error, ranging between 200,000 and 340,000 units for 2026. Sales were further hindered by periods where the device was out of stock in several regions, with weekly sales plummeting to as low as 500 units in late September.
+The MIT Media Lab has presented a novel algorithm that fills arbitrary shapes with interlocking, procedurally generated floral patterns. The technique also includes applications in typography and a notable bad apple illustration. This breakthrough offers a powerful new tool for computational artists and game developers looking to generate seamless, organic textures without manual tiling. It significantly advances the field of procedural content generation for complex, non-rectangular layouts. The algorithm explicitly relies on interlocking floral motifs rather than the constraint-solving approach used by wavefunction collapse. A prominent application is a typography tool that integrates the generated patterns into letterforms.
 
-rss · TechPowerUp News · Dec 26, 22:01
+hackernews · ndr · Dec 26, 20:01 · [Discussion](https://news.ycombinator.com/item?id=51065904)
 
-**Background**: Valve does not release official hardware sales figures, so third-party sites use Steam's top sellers chart to model their estimates. The Steam Deck is a popular Linux-based handheld gaming PC designed by Valve, which has faced market fluctuations due to the global semiconductor supply chain environment.
+**Background**: Procedural generation creates computer graphics and game assets using algorithms rather than manual work, which is highly useful for games and digital art. A related foundational technique is the 'Computer-Generated Floral Ornament' algorithm developed by Wong, Zongker, and Salesin and presented at SIGGRAPH 1998, which mathematically constructs interlocking, non-overlapping flower shapes.
 
-**Tags**: `#Steam Deck`, `#Hardware Sales`, `#Valve`, `#Gaming`, `#Market Trends`
+<details><summary>References</summary>
+<ul>
+<li><a href="https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/">Overview ‹ Filling Arbitrary Shapes with Non-Overlapping Procedural ...</a></li>
+<li><a href="https://news.ycombinator.com/item?id=51065904">Filling arbitrary shapes with non-overlapping procedural floral patterns</a></li>
+
+</ul>
+</details>
+
+**Discussion**: Commenters noted that the algorithm is heavily inspired by Oskar Ställberg's past work and the 1998 SIGGRAPH paper by Wong et al. Users shared their own implementations, including a Godot flower generator and a LaTeX tool for floral patterns. Overall, the technical community expressed enthusiasm for the application and offered practical tips on modifying the underlying shapes.
+
+**Tags**: `#procedural-generation`, `#computational-geometry`, `#graphics`, `#siggraph`, `#computer-art`
 
 ---
 
 <a id="item-10"></a>
-## [Firmware developers run Doom 3 and Quake III on 3D printer hardware](https://www.tomshardware.com/3d-printing/3d-printer-running-doom-3-at-30-fps-is-a-different-kind-of-3dbenchy-snapmakers-arm-mali-g52-gpu-powers-built-in-480-x-320-display-quake-iii-and-diablo-also-playable-via-usb-controller) ⭐️ 5.5/10
+## [Google DeepMind restricts Gemini from performing cryptanalysis](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/) ⭐️ 7.0/10
 
-Firmware developers have enabled classic PC games like Doom 3, Quake III, and Diablo with Hellfire to run on a 3D printer's System on Chip and built-in display. This achievement allows these games to run at playable frame rates, such as Doom 3 at 30 FPS. This project demonstrates the unexpected processing power of embedded systems in modern 3D printers, pushing the boundaries of firmware development. It serves as a unique technical benchmark for hobbyists and embedded developers who are interested in resource-constrained optimization. The gaming functionality is powered by the ARM Mali G52 GPU and a built-in 480 x 320 display on the printer. Users can control the games using a USB controller connected to the device.
+Google DeepMind announced an update to its Generative AI Prohibited Use Policy, explicitly prohibiting the use of its Gemini models to reduce the security of widely used cryptography. This new safeguard specifically targets the use of AI to reduce computational complexity gaps that impact cryptographic systems. This policy marks a significant step in AI governance, illustrating how model providers are proactively limiting capabilities that could have dual-use security implications. It raises critical questions about the boundaries between legitimate cryptographic research and prohibited cryptanalysis in the AI era. The policy update specifically mentions updating the Generative AI Prohibited Use Policy to make it explicit that reducing the security of widely used cryptography is prohibited. The restriction extends to preventing the reduction of the gap between computational complexity classes in ways that impact cryptography, which critics argue is overly broad.
 
-rss · Tom's Hardware · Dec 26, 11:00
+hackernews · rbinv · Dec 27, 15:01 · [Discussion](https://news.ycombinator.com/item?id=51074534)
 
-**Background**: System on Chips (SoCs) are integrated circuits that combine various computer components, such as a central processing unit and graphics processing unit, onto a single chip. Modern 3D printers rely on these SoCs to control their movement and heating, which often include enough processing power to handle embedded operating systems and graphical user interfaces.
+**Background**: Cryptanalysis is the study of analyzing information systems to identify hidden weaknesses, while cryptography research often involves breaking existing schemes to strengthen them. The ambiguity between using AI for cryptanalysis (attacking security) versus cryptographic research (improving security) is a key concern in this policy. Computational complexity classes are theoretical frameworks that define the resources required to solve problems, and finding faster algorithms can fundamentally change the security landscape.
 
-**Tags**: `#Embedded Systems`, `#3D Printing`, `#Game Development`, `#Hardware`, `#Firmware`
+**Discussion**: Community members debated the practical implications of the ban, with some arguing that breaking existing cryptographic schemes is essential for strengthening them, making the policy potentially contradictory. Others noted that the ban on reducing complexity gaps effectively restricts AI-driven algorithmic discovery for hard problems. Concerns were also raised about government influence on AI safety policies and the relative performance of Gemini in reducing false positives in security tasks.
+
+**Tags**: `#AI Safety`, `#Cryptography`, `#Policy`, `#Google`, `#Algorithm Research`
+
+---
+
+<a id="item-11"></a>
+## [Largest-Ever Meta-Review Identifies Effective Strategies for Reducing Crime and Violence](https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and) ⭐️ 7.0/10
+
+A comprehensive meta-review, identified as the largest of its kind, has been conducted to evaluate the efficacy of various interventions in reducing community crime and violence. The review examines multiple strategies, distinguishing between those that show significant positive effects and those that do not. This synthesis provides evidence-based guidance for policymakers and public safety practitioners, helping to shift resources away from ineffective tactics toward proven solutions. It contributes to a more data-driven approach in criminology and public policy, potentially improving outcomes for communities affected by violence. The review specifically defines 'community violence' by excluding bullying, family/intimate partner violence, organized criminal violence, terrorism, and state-level violence. The scope focuses on distinguishable forms of community and gang violence, acknowledging that no typology is perfect but providing a necessary boundary for analysis.
+
+hackernews · gmays · Dec 27, 03:47 · [Discussion](https://news.ycombinator.com/item?id=51070087)
+
+**Background**: A meta-review is a high-level synthesis that aggregates and evaluates findings from multiple previous meta-analyses or systematic reviews on a specific topic. In criminology, identifying which interventions—such as cognitive-behavioral therapy or restorative justice—actually reduce recidivism and community violence is crucial for designing effective crime prevention strategies. This type of research moves beyond individual studies to provide a broader, more reliable picture of what works in practice.
+
+**Discussion**: Community discussion highlights that the review may underplay the role of social contagion, particularly regarding adolescent group crime where disrupting networks of influential offenders is key. Commentators also share historical anecdotes about judicial alternatives like military service and reference data showing a small percentage of the population accounts for a large share of violent crime convictions.
+
+**Tags**: `#criminology`, `#public-policy`, `#data-analysis`, `#social-science`
+
+---
+
+<a id="item-12"></a>
+## [MiniMax M4 Designs 55nm AI Accelerator Using Chinese EDA Tools](https://www.tomshardware.com/tech-industry/semiconductors/chinese-minimax-ai-model-designed-a-55nm-ai-accelerator-with-china-made-chip-software-claims-up-to-7-86-times-the-energy-efficiency-of-nvidias-rtx-pro-6000-though-it-has-only-run-on-fpgas) ⭐️ 7.0/10
+
+China's MiniMax utilized its M4 AI model along with seven domestic EDA tools to design a 55nm AI accelerator, which has been tested on FPGA hardware. The company claims the accelerator offers up to 7.86 times better energy efficiency than Nvidia's RTX Pro 6000. This development is significant because it demonstrates Chinese AI companies are expanding into hardware design while attempting to reduce reliance on foreign electronic design automation software. It highlights efforts to build a domestic semiconductor supply chain, though the lack of commercial ASIC deployment limits its immediate industry impact. The accelerator design is currently verified only on FPGAs, which are commonly used for prototyping and research before finalizing an ASIC. The 55nm process node is a mature technology, significantly older than the cutting-edge nodes typically used in high-performance AI accelerators.
+
+rss · Tom's Hardware · Dec 27, 12:40
+
+**Background**: EDA tools are specialized software used to design and simulate complex electronic circuits and integrated circuits, forming a critical part of the semiconductor supply chain. FPGAs are reconfigurable hardware chips frequently used to test circuit designs before committing to expensive, custom silicon manufacturing. The 55nm process refers to the physical size of transistors on a chip, a technology that has largely been superseded by smaller nodes like 5nm or 3nm in modern high-performance computing.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/EDA_tool">EDA tool</a></li>
+<li><a href="https://en.wikipedia.org/wiki/FPGA">FPGA</a></li>
+<li><a href="https://baike.baidu.com/en/item/55-nanometer+semiconductor+manufacturing+process/2565953">55-nanometer semiconductor manufacturing process_Baiduwiki</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#AI Hardware`, `#Semiconductors`, `#China Tech`, `#EDA Tools`, `#MiniMax`
+
+---
+
+<a id="item-13"></a>
+## [Microsoft OneDrive and SharePoint Team Adopts AI Agents for Development](https://www.techpowerup.com/356145/microsofts-onedrive-and-sharepoint-team-now-codes-with-ai-agents) ⭐️ 6.5/10
+
+Jeff Teper, the executive in charge of OneDrive and SharePoint, announced that his team has embraced human-agent software development workflows using AI agents for coding. This confirms that the team is formally using AI to write code, following the recent rewrite of the Windows 11 Photos app. This announcement is a significant industry signal that Microsoft's major cloud and productivity teams are fully integrating AI into their core development processes. It reinforces the trend of AI coding agents becoming standard tools in enterprise software engineering. The Windows 11 Photos app was rewritten from scratch using 1,021 commits in five weeks. However, internal testing of AI agents upgrading a SharePoint project showed they passed only 30 of 80 checks, highlighting that agents still require human supervision to catch subtle configuration errors.
+
+rss · TechPowerUp News · Dec 27, 00:59
+
+**Background**: AI coding agents are advanced tools that use large language models to write, debug, and test software. Microsoft has previously shared that its new Windows 11 Photos app was mostly built using AI, establishing a precedent for AI-assisted development within the company.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://arstechnica.com/information-technology/2025/12/how-do-ai-coding-agents-work-we-look-under-the-hood/">How AI coding agents work—and what to remember if you use ...</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#AI in Software Development`, `#Microsoft`, `#AI Coding Agents`, `#Industry Trends`
+
+---
+
+<a id="item-14"></a>
+## [PS5 Homebrew Payload Unlocks DisplayPort Output on Front USB-C Port](https://www.tomshardware.com/video-games/playstation/ps5-homebrew-unlocks-displayport-output-on-the-front-usb-c-port-native-payload-lets-users-add-custom-adapters-beyond-vr-headsets) ⭐️ 6.5/10
+
+A new PS5 homebrew payload allows users to add custom devices to the system's allowed negotiation list, enabling DisplayPort output on the front USB-C port. This hack significantly expands the peripheral compatibility of the PS5 console, allowing the front port to support custom video adapters beyond its original VR headset restrictions. The modification relies on modifying the device negotiation whitelist to enable DP Alt Mode on a port that Sony restricts for video signal transmission.
+
+rss · Tom's Hardware · Dec 27, 15:40
+
+**Background**: The PS5 front USB-C port is designed primarily for VR headsets and typically restricts DisplayPort signal output to unauthorized peripherals. DisplayPort Alternate Mode (DP Alt Mode) is a USB-C feature that enables a single cable to transmit high-speed video and audio signals. Homebrew payloads are custom software modifications that exploit vulnerabilities in consoles to run non-authorized applications and modify system behaviors.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://www.dell.com/support/kbdoc/en-us/000141328/displayport-over-usb-type-c">Guide to DisplayPort over USB-C | Dell US What is DP Alt Mode? Unlocking Your USB-C Port's Display ... Top Stories DisplayPort over USB-C - DisplayPort VESA DisplayPortTM Alternate Mode on USB-C® USB Type-C and Power Delivery DisplayPort Alternate Mode DisplayPort Alt Mode Explained: Which USB-C Cables Support ...</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Homebrew_(video_games)">Homebrew (video games) - Wikipedia</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#PS5`, `#Homebrew`, `#Hardware Modification`, `#USB-DisplayPort`
+
+---
+
+<a id="item-15"></a>
+## [Asus server motherboard ditches onboard PCIe slots entirely for copper cables](https://www.tomshardware.com/pc-components/motherboards/asus-server-motherboard-ditches-onboard-pcie-slots-entirely-for-copper-cables-amd-epyc-venice-server-uses-mcio-and-mxio-to-route-192-pcie-6-0-lanes-instead) ⭐️ 6.5/10
+
+An Asus server motherboard for AMD Epyc Venice processors replaces onboard PCIe slots with MCIO and MXIO connectors to route 192 PCIe 6.0 lanes, representing an early adoption of copper cabling standards in high-end server hardware.
+
+rss · Tom's Hardware · Dec 27, 15:20
+
+**Tags**: `#Hardware Architecture`, `#Server Systems`, `#PCIe 6.0`, `#Connectivity`, `#AMD Epyc`
+
+---
+
+<a id="item-16"></a>
+## [Modder shrinks Xbox Series S into a coat-pocket handheld that runs GTA VI](https://www.tomshardware.com/video-games/handheld-gaming/modder-shrinks-xbox-series-s-into-a-coat-pocket-handheld-that-runs-gta-vi-packs-a-7-inch-1080p-amoled-screen-and-dual-nvme-ssds) ⭐️ 6.5/10
+
+A modder has built a custom pocket-sized handheld device based on Xbox Series S hardware, featuring a 7-inch 1080p AMOLED screen and dual NVMe SSDs capable of running GTA VI.
+
+rss · Tom's Hardware · Dec 27, 15:00
+
+**Tags**: `#Hardware Modding`, `#Gaming`, `#Xbox`, `#Embedded Systems`, `#DIY Projects`
+
+---
+
+<a id="item-17"></a>
+## [Developer Packs Bootable Linux and Doom into 4.1MB PNG](https://www.tomshardware.com/software/linux/developer-packs-entire-bootable-linux-and-doom-into-a-4-1mb-png-image-just-rename-it-to-html-to-run-it-in-your-browser) ⭐️ 6.5/10
+
+A developer created a 4.1MB PNG image containing a bootable Linux OS and the game Doom, which can be executed in a web browser by simply renaming the file to HTML. This creative technical hack demonstrates the extreme flexibility of modern web browsers and file formats by encapsulating a full operating system experience within a standard image container. The project utilizes the Dope OS engine to package the operating system and game into a single file, and it can also be output as a GIF image that boots in the browser.
+
+rss · Tom's Hardware · Dec 27, 11:40
+
+**Background**: Modern web browsers are capable of running virtual machines and emulators through web technologies like WebAssembly, allowing complex operating systems to be simulated within a web page. File formats like PNG and GIF can be obfuscated or embedded in ways that web developers can intercept and execute.
+
+**Tags**: `#Linux`, `#Gaming`, `#Browser`, `#Creative Coding`, `#Retro`
+
+---
+
+<a id="item-18"></a>
+## [Japan's Sanseido selects 'gyurareru' as its 2026 word of the year](https://www.nippon.com/en/articles/-/58275) ⭐️ 6.0/10
+
+The Japanese dictionary publisher Sanseido selected 'gyurareru' (ギュられる), a slang term derived from 'singularity', as its top word of the year for 2026. The word specifically describes the experience of being overtaken or having one's job taken by AI. This linguistic selection reflects a growing societal anxiety in Japan regarding AI's impact on the labor market, particularly in a country facing severe demographic decline and labor shortages. It highlights how everyday language evolves to process the psychological impact of technological disruption on workers. The term is constructed from 'gyu' (short for singularity) and the Japanese passive verb ending '-rareru', translating essentially to 'to be singularitied'. While widely reported, it is a Sanseido dictionary entry and may not be as universally used in daily conversation as Shogakukan's trending word lists.
+
+hackernews · DeepLogin · Dec 27, 09:16 · [Discussion](https://news.ycombinator.com/item?id=51072023)
+
+**Background**: In Japan, the concept of 'singularity' is often associated with advanced AI capabilities that surpass human intellect. Dictionary publishers in Japan, such as Sanseido and Shogakukan, have a long tradition of selecting words that capture cultural shifts. The country's aging population makes it particularly susceptible to the need for labor-saving automation.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://www.nippon.com/en/articles/-/58275">Outsmarted by AI? “Gyurareru” Selected as One of Japan’s ...</a></li>
+<li><a href="https://www.explainx.ai/blog/gyurareru-japan-word-of-the-year-losing-your-job-to-ai-sanseido-december-2026">Gyurareru: Japan's 2026 Word for Losing to AI | explainx.ai Blog</a></li>
+
+</ul>
+</details>
+
+**Discussion**: Community members clarified that 'gyurareru' is a niche dictionary entry rather than a universally spoken colloquialism, noting that it may be less common than Shogakukan's trending words. The discussion also contrasted Japan's demographic constraints, which drive AI adoption, with countries like India, where AI might face different social or economic disruptions.
+
+**Tags**: `#AI & Society`, `#Labor Economics`, `#Linguistics`, `#Japan`
 
 ---
