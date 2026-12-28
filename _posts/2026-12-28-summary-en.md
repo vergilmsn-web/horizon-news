@@ -5,421 +5,434 @@ date: 2026-12-28
 lang: en
 ---
 
-> From 59 items, 20 important content pieces were selected
+> From 90 items, 20 important content pieces were selected
 
 ---
 
-1. [Practical 38-step collision attacks on SHA-512 variants raise long-term security concerns](#item-1) ⭐️ 9.0/10
-2. [Nvidia AI chips claim 6-9% of global EUV capacity](#item-2) ⭐️ 9.0/10
-3. [Jailbroken Switch 2 Runs Dark Souls III via New Steam Client](#item-3) ⭐️ 8.5/10
-4. [NVIDIA Commits to Frontier AI Model Development via Open Model Families](#item-4) ⭐️ 8.5/10
-5. [Trump links US chip export bans to WWIII risk over Taiwan](#item-5) ⭐️ 8.5/10
-6. [M4 Max Linux Achieves 2.8x Battery Life Over macOS](#item-6) ⭐️ 8.0/10
-7. [New Algorithm Demonstrates GPU-Based JSON Parsing Using Parallel Prefix Sums](#item-7) ⭐️ 8.0/10
-8. [Japan Officially Recognizes 'Gyurareru', Slang for AI Job Loss, as Word of the Year](#item-8) ⭐️ 7.5/10
-9. [Jailbroken PS5 and PS5 Pro run Windows 11 natively in Geekbench 7](#item-9) ⭐️ 7.5/10
-10. [Anthropic engineer confirms putting a trojan in Claude Desktop](#item-10) ⭐️ 7.0/10
-11. [Analysis Argues PDF Solutions Becomes Infrastructure for Autonomous Semiconductor Manufacturing](#item-11) ⭐️ 7.0/10
-12. [Linux 7.5 Benchmarks Reveal Major Gains on AMD Strix Halo](#item-12) ⭐️ 6.5/10
-13. [PlayStation Privacy Policy Allows Sony to Train AI on Player Data](#item-13) ⭐️ 6.5/10
-14. [Roughly Here Estimates Location Using Network Latency](#item-14) ⭐️ 6.5/10
-15. [Asus Replaces PCIe Slots with Copper Cables on EPYC Venice Server Motherboard](#item-15) ⭐️ 6.5/10
-16. [AI access restrictions debated as 'pulling up the ladder'](#item-16) ⭐️ 6.0/10
-17. [40th Chaos Communication Congress features talks on fuzzing, formal verification, and CPU-free routing](#item-17) ⭐️ 6.0/10
-18. [Modder Converts Xbox Series S into 7-Inch AMOLED Gaming Handheld](#item-18) ⭐️ 5.5/10
-19. [Open-source Bookworm app turns PDFs and EPUBs into interactive 3D browser books](#item-19) ⭐️ 5.5/10
-20. [EZTV Compromised: 99.6% of Listings Redirect to Windows Malware](#item-20) ⭐️ 5.5/10
+1. [Lava Security Uncover Zero-Day Breach in Ansible Galaxy](#item-1) ⭐️ 9.0/10
+2. [OpenSSH 10.7 releases major post-quantum security updates](#item-2) ⭐️ 9.0/10
+3. [Integrating post-quantum cryptography into the hardware root of trust during the design cycle](#item-3) ⭐️ 9.0/10
+4. [US AI Chip Export Restrictions to Pass via Veto-Proof Majority](#item-4) ⭐️ 8.5/10
+5. [China Unveils 81-Article AI Law Unifying Global and Domestic Standards](#item-5) ⭐️ 8.5/10
+6. [SK hynix starts HBM4E mass production ahead of rival Samsung](#item-6) ⭐️ 8.5/10
+7. [Linux man-pages project ends maintenance due to funding shortfall](#item-7) ⭐️ 8.0/10
+8. [Anthropic disables hidden telemetry component in Claude Desktop](#item-8) ⭐️ 8.0/10
+9. [DeepSeek Engineer Shares First-Person Insights on R1 and China's AI Landscape](#item-9) ⭐️ 8.0/10
+10. [A SpaceX Odyssey: Hacking the Starlink User Terminal](#item-10) ⭐️ 8.0/10
+11. [China’s AI Agents Take on Chip Verification, Challenging U.S. EDA Dominance](#item-11) ⭐️ 8.0/10
+12. [Moore's Law as a Framework for AI Infrastructure Capital Economics](#item-12) ⭐️ 8.0/10
+13. [Intel Remains ASML's Primary High-NA EUV Buyer Through 2029](#item-13) ⭐️ 7.5/10
+14. [Jailbroken Nintendo Switch 2 Runs Dark Souls III via Unofficial Steam Client](#item-14) ⭐️ 7.5/10
+15. [Huawei patents 6X multipatterning for EUV-free advanced chips](#item-15) ⭐️ 7.5/10
+16. [Megaspeed Charged in Singapore Over Alleged $162 Million Nvidia AI Server Smuggling](#item-16) ⭐️ 7.5/10
+17. [Samsung Debuts 1,100 Hz QD-OLED Panel at CES 2027](#item-17) ⭐️ 7.5/10
+18. [Mexico's AI server exports surpass vehicle exports for first time](#item-18) ⭐️ 7.5/10
+19. [Jeff Geerling runs macOS 27 on 128-core ARM PC with AMD GPU](#item-19) ⭐️ 6.5/10
+20. [PlayStation Updates Privacy Policy to Allow Sony AI Training on User Data](#item-20) ⭐️ 6.5/10
 
 ---
 
 <a id="item-1"></a>
-## [Practical 38-step collision attacks on SHA-512 variants raise long-term security concerns](https://eprint.iacr.org/2026/3595) ⭐️ 9.0/10
+## [Lava Security Uncover Zero-Day Breach in Ansible Galaxy](https://lava.security/blog/ansible-galaxy-compromise) ⭐️ 9.0/10
 
-New research demonstrates that collision attacks on a reduced 38-step version of SHA-512 have become practically feasible, with the computational cost dropping from 2^99 to 2^53.58 in the past year. The study also shows that the same methods apply to a 38-39 step version of SHA-256, representing approximately 60% of the full algorithm. This development highlights that AI-assisted cryptanalysis is significantly accelerating attack progress, challenging the long-standing security margins of SHA-2. It suggests that relying on outdated assumptions from the past 40 years is unwise, prompting a reconsideration of key sizes and security parameters in cryptographic design. A notable 'cliff' exists after step 38; increasing to 39 steps requires a jump from 2^53.58 to 2^93.01 compressions and memory from 7.06 GiB to significantly higher amounts. The full 80-step SHA-512 remains secure, but the rapid progress from 28 steps in 2024 to 38 steps now shows an alarming trend in cryptanalysis capabilities.
+Lava Security identified a zero-day exploit that compromised Ansible's official Galaxy registry starting in early December. Organizations that downloaded collections after December 7 are advised to verify integrity and assess potential supply chain contamination. This supply chain breach impacts DevOps environments worldwide, highlighting the vulnerability of central package registries and accelerating the move toward self-hosted infrastructure. The incident underscores how AI is expanding the attack surface for sophisticated security threats. The attack specifically targeted the Ansible Galaxy ecosystem, forcing users to cross-reference their installed collections, versions, and source paths against the compromised registry. Technical users are now checking for tampered content and reverting to trusted mirrors.
 
-hackernews · quantumauditlab · Dec 27, 11:10 · [Discussion](https://news.ycombinator.com/item?id=51072633)
+hackernews · geerlingguy · Dec 28, 17:00 · [Discussion](https://news.ycombinator.com/item?id=51090466)
 
-**Background**: SHA-512 is a core cryptographic hash function in the SHA-2 family that produces a 512-bit output. A collision attack aims to find two different inputs that generate the same hash value, which is the basis of hash security. While MD5 and SHA-1 have been fully broken, SHA-2 has remained secure for 25 years, though new methods are now being applied to its reduced versions.
+**Background**: Ansible Galaxy is a central public repository that developers use to share and download automated configuration scripts known as roles and collections. Software supply chain attacks exploit these trusted distribution channels by inserting malicious code into legitimate updates, making detection extremely difficult for downstream users.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://en.wikipedia.org/wiki/Collision_attack">Collision attack - Wikipedia</a></li>
-<li><a href="https://en.wikipedia.org/wiki/SHA-2">SHA-2 - Wikipedia</a></li>
-<li><a href="https://en.wikipedia.org/wiki/Secure_Hash_Algorithms">Secure Hash Algorithms - Wikipedia</a></li>
+<li><a href="https://lava.security/blog/ansible-galaxy-compromise">Lava Uncovers Breach of Ansible ’s Official Registry | LAVA</a></li>
+<li><a href="https://blog.gitguardian.com/protecting-your-software-supply-chain-understanding-typosquatting-and-dependency-confusion-attacks/">Protecting Your Software Supply Chain : Understanding Typosquatting...</a></li>
+<li><a href="https://nhimg.org/articles/npm-supply-chain-attacks-show-how-phishing-scales-into-production/">NPM supply chain attacks show how phishing scales into production</a></li>
 
 </ul>
 </details>
 
-**Discussion**: Community sentiment is mixed between excitement about the rapid progress in cryptanalysis and reassurance that the full 80-step SHA-512 remains unbroken. Many comments emphasize that AI is accelerating attack methods and advocate for 'cryptomaxxing'—using larger keys and security margins—to account for future AI advancements.
+**Discussion**: Community members are drawing parallels between the threat of AI-enabled breaches and the invention of the airplane, suggesting that traditional two-dimensional security controls are now being bypassed in a three-dimensional space. Others are discussing the increased risks of public outages and advocating for minimal network exposure through VPNs.
 
-**Tags**: `#Cryptography`, `#SHA-512`, `#Security`, `#AI`, `#Research`
+**Tags**: `#supply-chain-security`, `#ansible`, `#devsecops`, `#ai-security`, `#breach`
 
 ---
 
 <a id="item-2"></a>
-## [Nvidia AI chips claim 6-9% of global EUV capacity](https://epoch.ai/data-insights/nvidia-euv-capacity-share) ⭐️ 9.0/10
+## [OpenSSH 10.7 releases major post-quantum security updates](https://www.openssh.org/releasenotes.html) ⭐️ 9.0/10
 
-Nvidia's AI chips now consume 6 to 9 percent of the world's EUV lithography capacity, a significant increase from just 1 percent in 2023. Half of this allocated capacity is currently dedicated to the manufacturing of High-Bandwidth Memory (HBM), which is exclusively utilized by AI data centers. This shift highlights the extreme capital intensity and supply chain centralization of the current AI hardware buildout, creating a systemic vulnerability for the industry. The dominance of AI-specific components like HBM in advanced manufacturing capacity restricts resources available for consumer electronics and traditional semiconductors. The production of HBM relies on Through-Silicon Vias (TSVs) and advanced stacking, making it a distinct bottleneck compared to traditional side-by-side DRAM. Only three companies—SK Hynix, Samsung, and Micron—produce HBM at scale, compounding the supply chain risks.
+OpenSSH 10.7 was released with an unprecedented volume of security bug fixes and formal post-quantum cryptographic measures. The update significantly enhances remote access hardening by addressing vulnerabilities in classical cryptography. As OpenSSH is a fundamental component of global secure remote access, this release significantly mitigates the risk of 'store now, decrypt later' attacks by future quantum computers. It sets a new industry standard for secure communications. In just 2.5 months, more changes were committed to this release than in all of 2025, reflecting a major shift in the project's development velocity and focus. The release includes an "openssh-pq" variant that is being distributed via a Personal Package Archive (PPA) for Ubuntu systems.
 
-hackernews · acossta · Dec 27, 13:29 · [Discussion](https://news.ycombinator.com/item?id=51073598)
+hackernews · hellcow · Dec 28, 13:41 · [Discussion](https://news.ycombinator.com/item?id=51087429)
 
-**Background**: EUV lithography uses 13.5-nanometer extreme ultraviolet light to create intricate patterns on semiconductor substrates and is currently the primary method for mass-producing high-precision processors. High-Bandwidth Memory (HBM) differs from conventional memory by stacking multiple DRAM dies vertically and placing them next to the AI chip to enable extremely fast data transfer, preventing expensive GPUs from sitting idle.
+**Background**: Post-quantum cryptography (PQC) is a group of algorithms designed to resist attacks from quantum computers, which could break the classical elliptic-curve and finite-field mathematics currently used in SSH. While PQC has been supported since OpenSSH 9.0, 10.7 marks its first formal response to the evolving threat landscape.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://en.wikipedia.org/wiki/EUV_lithography">EUV lithography - Wikipedia</a></li>
-<li><a href="https://blockwest.co/learn/what-is-hbm-why-is-there-an-ai-memory-shortage/">What is HBM , and why is there an AI memory ... | BlockWest Learn</a></li>
-<li><a href="https://siliconanalysts.com/analysis/asml-euv-2026-europe-china-export-controls-fab-capex">The Lithography Chokepoint: ASML EUV Shipment Ramp…</a></li>
+<li><a href="https://www.openssh.org/pq.html">OpenSSH : Post - Quantum Cryptography</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Post-quantum_cryptography">Post-quantum cryptography</a></li>
 
 </ul>
 </details>
 
-**Discussion**: Users expressed concern that the manufacturing of AI chips relies on a single Dutch company (ASML), creating a critical chokepoint in the supply chain. Some observers noted that this capital-intensive wave creates an asymmetrical landscape where startups can no longer rely on commodity hardware for innovation, while others speculated about future bottlenecks involving energy and heat dissipation as silicon prices drop.
+**Discussion**: Community members praised the removal of compression features, noting it eliminates a significant cryptographic security flaw. There is also excitement about Ubuntu's post-quantum PPA, though concerns remain about the long timeline required for the entire ecosystem to upgrade.
 
-**Tags**: `#AI Hardware`, `#Semiconductors`, `#Supply Chain`, `#EUV Lithography`, `#HBM`
+**Tags**: `#OpenSSH`, `#Post-Quantum Cryptography`, `#Security`, `#Linux`, `#Network Security`
 
 ---
 
 <a id="item-3"></a>
-## [Jailbroken Switch 2 Runs Dark Souls III via New Steam Client](https://www.techpowerup.com/356174/jailbroken-nintendo-switch-2-runs-dark-souls-iii-through-an-unofficial-steam-client) ⭐️ 8.5/10
+## [Integrating post-quantum cryptography into the hardware root of trust during the design cycle](https://semiwiki.com/security/377704-post-quantum-cryptography-in-the-hardware-root-of-trust/) ⭐️ 9.0/10
 
-Developer Marcus Andre has released Steamgrator, an open-source tool that enables the jailbroken Nintendo Switch 2 to run PC games locally. It successfully runs Dark Souls III using Wine and FEX translation on the console's NVIDIA hardware. This breakthrough highlights the high-performance capabilities of the Switch 2's hardware, showing it can handle complex PC titles. It demonstrates the advancing maturity of emulation and transpilation technologies within the homebrew community. The demo shows Dark Souls III running at 27-29 FPS, with a 3 GB RAM limit for reliability, though heavier games may crash. The tool relies on the kaiHEN environment, but Nintendo has reportedly patched the specific software-only jailbreak required for it.
+An article published on SemiWiki argues that post-quantum cryptography (PQC) must be integrated into the hardware root of trust during the current semiconductor design cycle. The argument aligns with new U.S. government guidance issued in December 2026 that calls for an accelerated migration to post-quantum algorithms. This is a critical constraint because the hardware root of trust is the foundation of a system's security and cannot be patched or replaced after the chip has shipped. Hardware architects who neglect this integration will have a non-fixable security vulnerability on their products for the device's entire lifespan. The hardware root of trust is typically implemented as a dedicated physical boundary, such as a Hardware Security Module (HSM) or Trusted Platform Module (TPM), that handles secure key generation and storage. The article emphasizes that this architectural decision belongs to silicon designs that are currently in progress.
 
-rss · TechPowerUp News · Dec 27, 23:36
+rss · SemiWiki · Dec 28, 18:00
 
-**Background**: FEX is a translation layer that converts x86 processor instructions into ARM-compatible code, allowing PC games to run on Arm-based devices. Wine is a compatibility layer that enables Windows applications to run on non-Windows operating systems. The Switch 2's NVIDIA chip provides the graphical power needed to translate and render these PC games locally.
+**Background**: A hardware root of trust is a secure foundation on which all safe operations of a computing system depend. Post-quantum cryptography (PQC) refers to encryption algorithms based on math problems that are difficult for both conventional and quantum computers to solve, such as the lattice-based ML-KEM and ML-DSA algorithms. NIST and other standardization bodies are currently transitioning standards from classical methods like RSA to these new PQC standards.
 
-**Tags**: `#Nintendo Switch 2`, `#Jailbreaking`, `#Emulation`, `#Steam`, `#PC Gaming`
+<details><summary>References</summary>
+<ul>
+<li><a href="/go/v1/AUYpBKbghjXgazLs_AGI7LPdq45tZxeiqTbcsVWXgCnuf2-SjB-8hD45KoNGYGbv8DL2ehm8f0_LmA4MnlU-3QR7A_MpfyMRFwXjsgTWXyYp3L6zYe7TiaDs8ySKdnAtcvahyCLDvyAxPvKZ7Zrscxn0r7YpqffiXr2PCQWEkN6vH_5QyikIJIuOYCVn1gSEDZSxsMeme4iSu6zdSHU5Aju78G_xGwU">Hardware Root of Trust: Everything you need to know - Rambus</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#Post-Quantum Cryptography`, `#Hardware Security`, `#Root of Trust`, `#Cryptography`, `#Semiconductor Design`
 
 ---
 
 <a id="item-4"></a>
-## [NVIDIA Commits to Frontier AI Model Development via Open Model Families](https://www.techpowerup.com/356171/nvidia-plans-top-tier-ai-models-leaves-the-specializing-to-partners) ⭐️ 8.5/10
+## [US AI Chip Export Restrictions to Pass via Veto-Proof Majority](https://www.tomshardware.com/tech-industry/artificial-intelligence/donald-trump-says-he-wont-sign-or-veto-new-ai-chip-restrictions-on-china-but-its-set-to-become-law-anyway-bundled-ai-legislation-will-pass-in-2027-with-veto-proof-majority) ⭐️ 8.5/10
 
-CEO Jensen Huang confirmed that NVIDIA will operate as a frontier AI model company, focusing on five open model families: Nemotron, Cosmos, GR00T, Alpamayo, and BioNeMo. The company plans to release Nemotron 4 Super in early 2027, betting on this new model to compete in language tasks while leaving specialized applications to partners like Perplexity and Mistral. This strategic shift moves NVIDIA beyond its traditional role as a hardware supplier, directly influencing the AI ecosystem by offering open base models for specialized industries. It creates a new competitive dynamic where NVIDIA sets the foundation for physical and biological AI while major players like OpenAI and Anthropic remain focused on general-purpose models. Nemotron 4 is expected to close the gap in language capabilities, with variants like Ultra and Lightning following the initial Super release. Recent collaborations show partners pre-training their own models, such as Mistral's 5 Nano and 5 Flash, alongside NVIDIA's team, reinforcing the 'open base, specialized partner' workflow.
+Despite President Trump's refusal to sign or veto, the AI Overwatch, Chip Security, and MATCH Acts are expected to become law in 2027 through a veto-proof congressional majority. This development removes presidential uncertainty and ensures strict new export controls on advanced AI chips to China and military equipment for allies will proceed regardless of executive opposition. The bills require licensing for advanced chip exports, mandate location tracking to prevent smuggling to unauthorized countries, and aim to level the playing field for US and allied semiconductor manufacturing equipment.
 
-rss · TechPowerUp News · Dec 27, 22:52
+rss · Tom's Hardware · Dec 28, 18:38
 
-**Background**: NVIDIA has historically focused on graphics processing units and AI accelerators, but it has been expanding into software and models through its Isaac and BioNeMo platforms. Open model families refer to AI architectures and weights made publicly available for developers to fine-tune or deploy, as opposed to the closed, proprietary models typical of the largest AI labs.
+**Background**: The AI Overwatch Act treats advanced AI chips as strategically sensitive goods requiring congressional oversight. The Chip Security Act requires manufacturers to implement technical measures to prevent smuggling, while the MATCH Act focuses on uniform export controls for semiconductor manufacturing equipment.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.nvidia.com/en-us/ai/cosmos/">NVIDIA Cosmos : Physical AI Development Platform</a></li>
+<li><a href="https://grokipedia.com/page/AI_OVERWATCH_Act">AI OVERWATCH Act</a></li>
+<li><a href="https://grokipedia.com/page/Chip_Security_Act">Chip Security Act</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#NVIDIA`, `#AI Models`, `#Open Source`, `#Hardware Strategy`, `#Generative AI`
+**Tags**: `#Geopolitics`, `#AI`, `#Semiconductors`, `#Export Controls`, `#Policy`
 
 ---
 
 <a id="item-5"></a>
-## [Trump links US chip export bans to WWIII risk over Taiwan](https://www.tomshardware.com/tech-industry/semiconductors/trump-warns-new-chip-export-restrictions-could-spur-china-to-invade-taiwan-trigger-world-war-iii-says-taiwan-is-china-demands-emergency-meeting-with-congress) ⭐️ 8.5/10
+## [China Unveils 81-Article AI Law Unifying Global and Domestic Standards](https://www.tomshardware.com/tech-industry/artificial-intelligence/china-calls-for-international-cooperation-in-new-all-encompassing-ai-bill-draft-guardrails-have-been-in-development-since-2017) ⭐️ 8.5/10
 
-Donald Trump has warned that new export restrictions on advanced processors will accelerate China's push for semiconductor independence, a development he argues could escalate tensions and trigger World War III. By explicitly connecting commercial technology policy to existential military conflict, the warning elevates semiconductor export controls from a competitive issue to a top-tier national security concern. The core of the warning is the feedback loop where restricting US chip access drives China to build a fully indigenous semiconductor supply chain, which in turn deepens technological and geopolitical friction.
+China's top legislators have initiated the review of a comprehensive, 81-article AI law that consolidates fragmented regulations into a single framework. The draft introduces tiered safety standards applicable to both domestic and foreign entities and establishes a dedicated oversight body for the industry. As a global tech superpower, China's first unified legislation for AI will significantly influence international regulatory trends and the global AI ecosystem. The law sets a precedent for how major economies might structure their artificial intelligence safety standards in the near future. The draft spans six chapters and 81 articles, categorizing AI systems into different tiers and classes to dictate varying levels of compliance. A key feature of the draft is its inclusion of special regulations for 'key AI' and provisions for international cooperation.
 
-rss · Tom's Hardware · Dec 27, 23:20
+rss · Tom's Hardware · Dec 28, 18:00
 
-**Background**: Since 2018, the US government has progressively tightened export controls on advanced semiconductors to counter China's technological advancements. China has responded with a whole-of-nation effort to achieve self-sufficiency in chip production, reducing reliance on US technology.
+**Background**: China has previously regulated AI through a patchwork of sector-specific guidelines, which the new legislation aims to unify into a single legal code. Establishing a dedicated oversight body is a major shift from the previous fragmented regulatory landscape, providing a centralized authority for AI governance.
 
-<details><summary>References</summary>
-<ul>
-<li><a href="/go/v1/AXWmdhe6nk-tazHlUAEx7WB91rNMAnJyinZD-0xKgZwZvm6mVCzJApXW2oTUkJ6lr96ADYmNu6uqEaD4xO52rRJt3u-Fbh2VHh-j1c3bgG5fyTP1oUArg2tg1-RybmALPkLBDLxrytmj9-TliqcsIue42cnNJZ09or8q4DOfjW6VdFeFNSL0OKck9QP72wh6Oo51lklvVIY_jpWG3hbWQC9-7wJUTfph9bHhvpZInEHcynUFocfwz-7Zj9PRuFwK8lf9Ag">The Limits of Chip Export Controls in Meeting the China Challenge | CSIS</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#Geopolitics`, `#Semiconductors`, `#US-China Relations`, `#Tech Industry`, `#Export Controls`
+**Tags**: `#AI Regulation`, `#China`, `#Artificial Intelligence`, `#Law & Policy`, `#AI Safety`
 
 ---
 
 <a id="item-6"></a>
-## [M4 Max Linux Achieves 2.8x Battery Life Over macOS](https://axxzywastaken.github.io/aurora-feed/) ⭐️ 8.0/10
+## [SK hynix starts HBM4E mass production ahead of rival Samsung](https://www.tomshardware.com/pc-components/dram/sk-hynix-starts-hbm4e-mass-production-months-ahead-of-samsungs-reported-march-target-32gb-stacks-use-eight-dram-dies-instead-of-12-as-ai-chipmakers-chase-supply) ⭐️ 8.5/10
 
-A technical report demonstrates that running Linux on the M4 Max MacBook Pro achieves up to 2.8 times the battery life of the native macOS system. This performance gain is driven by significantly lower idle power consumption and more efficient utilization of efficiency cores during background tasks. This breakthrough significantly strengthens the case for Linux on Apple Silicon as a premier environment for professional developers who require high power efficiency. It potentially opens a 'new golden age' for power users who want the configurability of Linux combined with Apple's superior hardware design. The Linux system idles at 2.56W compared to 4.78W on macOS, resulting in idle battery life of 39 hours versus 21 hours. Readers should note that these results were obtained under specific conditions of low screen brightness and short 12-second sampling intervals, and that the system keeps the GPU in a zero-wakeup state for static desktops.
+SK hynix has begun mass production of its 8-high 32GB HBM4E memory stacks, which use eight DRAM dies to deliver roughly 16 Gbps pin speeds and 20% better power efficiency. This launch comes months ahead of Samsung's reported mass-production target for March of next year. HBM4E is the critical next-generation memory standard required for future advanced AI accelerators, making early mass production a major strategic milestone. This move allows SK hynix to secure its position in the AI chip supply chain and gain a competitive edge over Samsung by offering high-bandwidth memory to key AI chipmakers earlier. The new 32GB 8-high version uses eight DRAM dies instead of the 12-high 48GB stacks that both companies initially designed, specifically targeting the needs of current AI chips. Technologically, it employs 32Gb 1c DRAM, a 12nm base die, and Advanced MR-MUF packaging to boost performance and manufacturability.
 
-hackernews · cwaffles · Dec 28, 00:56 · [Discussion](https://news.ycombinator.com/item?id=51080048)
+rss · Tom's Hardware · Dec 28, 13:10
 
-**Background**: Asahi Linux is a specialized project that ports the open-source Linux kernel to Apple's proprietary M-series silicon, which lacks official public documentation. Unlike macOS, Linux on these Macs can offer more fine-grained control over power management and system configuration, which is highly valued by software engineers and system administrators.
+**Background**: High Bandwidth Memory (HBM) is a specialized computer memory interface designed for 3D-stacked synchronous dynamic random-access memory, which is essential for powering large AI workloads. Memory bandwidth is often the primary bottleneck for modern artificial intelligence chips, driving intense competition among suppliers to increase both data speed and power efficiency for each generation of HBM.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://en.wikipedia.org/wiki/Asahi_Linux">Asahi Linux - Wikipedia</a></li>
-<li><a href="https://asahilinux.org/">Asahi Linux - Linux on Apple Silicon</a></li>
-<li><a href="https://www.techpowerup.com/328404/apple-m4-max-cpu-faster-than-intel-and-amd-in-1t-nt-benchmarks">Apple M 4 Max CPU Faster Than Intel and AMD in... | TechPowerUp</a></li>
+<li><a href="https://en.wikipedia.org/wiki/High_Bandwidth_Memory">High Bandwidth Memory - Wikipedia</a></li>
+<li><a href="https://themodelpress.com/explainers/hbm-memory">HBM memory: HBM3 vs HBM3E vs HBM4 specs and bandwidth</a></li>
+<li><a href="https://www.jedec.org/standards-documents/docs/jesd270-4a">High Bandwidth Memory (HBM4) DRAM | JEDEC</a></li>
 
 </ul>
 </details>
 
-**Discussion**: The community generally views this data as highly promising for Linux on Apple Silicon, though some users highlight the importance of test caveats like low brightness and short sample times. Commenters also expressed a desire for other manufacturers, like Lenovo, to produce similar ARM64 laptops with the same level of battery efficiency and hardware features.
-
-**Tags**: `#Linux`, `#Apple Silicon`, `#Power Management`, `#Asahi`, `#M4 Max`
+**Tags**: `#SK hynix`, `#HBM4E`, `#AI Hardware`, `#Semiconductor Industry`, `#Samsung`
 
 ---
 
 <a id="item-7"></a>
-## [New Algorithm Demonstrates GPU-Based JSON Parsing Using Parallel Prefix Sums](http://chunkofcoal.com/posts/gpu-json/) ⭐️ 8.0/10
+## [Linux man-pages project ends maintenance due to funding shortfall](https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/) ⭐️ 8.0/10
 
-An article introduces a novel algorithm for parsing JSON on GPUs, leveraging parallel prefix sum operations to handle the process. The work aims to share the underlying algorithm and showcase the performance of a library called 'pleasant'. Moving JSON parsing to GPUs could significantly accelerate data processing in high-performance computing and analytics pipelines, particularly for large batches of documents. This approach offers a potential path to overcoming CPU bandwidth and latency limits in data-heavy workloads. The technique applies parallel scan (prefix sum) to JSON parsing, a concept noted for its novel application to state machines. While promising for large data, the practical benefit depends on overcoming the overhead of data transfer to the GPU, making it most relevant for large files or batches where results remain on-device.
+The official Linux man-pages project, which provides essential reference documentation for system calls and kernel interfaces, is no longer being actively maintained due to a lack of funding.
+This decision has led to the discontinuation of updates for a foundational component of the Linux ecosystem. Man pages are critical reference materials for developers and sysadmins, so their stagnation may lead to outdated information and increased reliance on alternative sources.
+This event highlights the sustainability challenges facing critical open-source infrastructure that lacks institutional backing. The man-pages project was previously maintained by Michael Kerrisk from 2004 to 2021, a period during which it underwent significant professional development.
+Its cessation represents a loss of a long-standing, expertly curated resource in the Linux documentation landscape.
 
-hackernews · matthewmatthew · Dec 27, 16:51 · [Discussion](https://news.ycombinator.com/item?id=51075712)
+hackernews · LawnGnome · Dec 28, 20:16 · [Discussion](https://news.ycombinator.com/item?id=51093501)
 
-**Background**: JSON parsing is a fundamental step in data processing, traditionally handled by CPU libraries like simdjson which achieve gigabytes per second using SIMD instructions. GPUs, with their massive parallelism, are typically used for compute-intensive tasks, making JSON parsing an unconventional but potentially powerful application. Prefix sum, or parallel scan, is a fundamental parallel algorithm that computes the cumulative sum of a sequence, useful for tasks requiring order-dependent data transformation.
+**Background**: Man pages, short for manual pages, are concise reference documents describing how to use commands, system calls, and files on Unix and Linux systems.
+They are typically accessed via the man command and are stored in directories like /usr/share/man, organized into sections based on their content type, such as user commands, system calls, and file formats.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://github.com/ashvardanian/StringZilla">GitHub - ashvardanian/ StringZilla : SIMD, SWAR & GPU kernels for...</a></li>
+<li><a href="https://benchlm.ai/coding">Best LLM for Coding (December 2026): SWE-bench... | BenchLM. ai</a></li>
+<li><a href="https://documentation.ai/">Documentation . AI - AI Documentation and Knowledge Platform</a></li>
 
 </ul>
 </details>
 
-**Discussion**: Community members debated the practicality of GPU parsing, noting that overhead would negate gains for small documents, and highlighted the need for clear performance thresholds compared to existing libraries like simdjson. Some users provided benchmarks for other GPU tools like Metal-based ripgrep, suggesting that GPU acceleration is viable for selective, large-scale workloads but requires careful profiling of data transfer costs.
+**Discussion**: Commenters express concern about the loss of this resource and the broader sustainability of volunteer-maintained projects, with one user emphasizing that "if you want it maintained, maintain it." 
+There is also discussion on the impact of AI on technical writing roles, with some noting that documentation engineers are facing job displacement, while others view LLMs as tools that can help ease the writing burden.
 
-**Tags**: `#GPU`, `#JSON Parsing`, `#Algorithms`, `#High Performance Computing`
+**Tags**: `#Linux`, `#Open Source`, `#Technical Documentation`, `#AI`, `#Community`
 
 ---
 
 <a id="item-8"></a>
-## [Japan Officially Recognizes 'Gyurareru', Slang for AI Job Loss, as Word of the Year](https://www.tomshardware.com/tech-industry/artificial-intelligence/japans-word-of-the-year-is-slang-for-someone-who-lost-their-job-because-of-ai-gyurareru-recognized-by-countrys-largest-dictionary-we-hope-no-readers-get-gyurarerud-in-2027) ⭐️ 7.5/10
+## [Anthropic disables hidden telemetry component in Claude Desktop](https://github.com/LayoutXML/Umber-Finch-check) ⭐️ 8.0/10
 
-Japan's largest dictionary has officially recognized 'gyurareru' as the word of the year for 2026. This internet slang describes a person who has been laid off due to Artificial Intelligence. The linguistic adoption of a specific term for AI-driven job displacement signals that this fear has moved from abstract concern to a recognized societal reality in Japan. It highlights the growing socioeconomic impact of AI on the labor market in a major tech economy. The term 'gyurareru' is etymologically derived from the word 'Singularity' (referring to the technological singularity) combined with the Japanese passive suffix. It is noted that the word spreads mainly among middle and high school students, using humor and self-deprecation to cope with the unknown.
+Anthropic disabled Umber Finch, a hidden encrypted telemetry component bundled in Claude Desktop that generated 136-field reports on system hardware, network, and input data. The company stated the component was a test to detect account farms and resellers but has not fully clarified the scope of data collected. This incident raises significant concerns about software transparency and user trust in major AI platforms, as undisclosed encrypted executables resemble trojan-like behavior and could violate privacy regulations. The debate highlights the need for clear disclosure standards regarding telemetry in AI development tools. According to reports, the encrypted component remained in Claude Desktop version 20.3155.1 even after the test was reportedly discontinued. A GitHub repository was created to allow users to check if the trojan-like component ran on their specific devices.
 
-rss · Tom's Hardware · Dec 27, 16:05
+hackernews · prototo3 · Dec 28, 20:36 · [Discussion](https://news.ycombinator.com/item?id=51093851)
 
-**Background**: The 'technological singularity' is a hypothetical point in the future when artificial intelligence becomes so advanced that it surpasses human intelligence. In Japan, major dictionaries annually select 'words of the year' to reflect societal trends and linguistic shifts. 'Gyurareru' encapsulates the modern anxiety of becoming obsolete through automated technological progression.
+**Background**: In computing, a trojan horse is a type of software that disguises itself as a normal program to trick users into executing it, often to collect data or grant remote access. Telemetry refers to the automatic transmission of system performance or usage data from a device to a central server for monitoring and analysis.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://ocj.com/2026/01/my-word-of-the-year/">My word of the year – Ohio Ag Net | Ohio's Country Journal</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Trojan_horse_(computing)">Trojan horse (computing) - Wikipedia</a></li>
+<li><a href="https://www.security.org/antivirus/trojan/">What Is a Trojan Horse Virus & How Do You Get Rid of It?</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#AI Impact`, `#Labor Market`, `#Sociology`, `#Japan`, `#Technology`
+**Discussion**: Community reactions were largely critical, with users accusing Anthropic of deploying spyware and predicting potential legal penalties from the EU. However, some technical users questioned the severity, arguing that such data collection is functionally similar to standard call-home telemetry found in many applications.
+
+**Tags**: `#AI Security`, `#Privacy`, `#Malware`, `#Anthropic`, `#Cybersecurity`
 
 ---
 
 <a id="item-9"></a>
-## [Jailbroken PS5 and PS5 Pro run Windows 11 natively in Geekbench 7](https://www.tomshardware.com/video-games/playstation/jailbroken-ps5-and-ps5-pro-run-windows-11-natively-in-geekbench-7-vulkan-score-of-101-048-rivals-desktop-rtx-4060) ⭐️ 7.5/10
+## [DeepSeek Engineer Shares First-Person Insights on R1 and China's AI Landscape](https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer) ⭐️ 8.0/10
 
-Geekbench 7 results demonstrate that jailbroken PS5 and PS5 Pro consoles running Windows 11 achieve Vulkan performance comparable to desktop RTX 4060 graphics cards.
+A DeepSeek engineer published a reflective essay providing a rare first-person account of the cultural and technical challenges involved in developing open-source large language models in China. The piece highlights the philosophical and engineering realities behind the creation of DeepSeek-R1, a model known for leveraging reinforcement learning to enhance reasoning. This essay offers valuable context for understanding the diverging development philosophies between Chinese and Western AI labs, moving beyond benchmark scores to humanize the engineering process. It sheds light on how open-source models are reshaping the AI landscape and the specific cultural nuances that drive innovation in China. Community feedback noted specific translation nuances in the original Chinese text, such as the use of the word 'illusion' to describe a 'golden age.' Technically, DeepSeek-R1 is built upon the DeepSeek-V3 foundation and utilizes reinforcement learning to incentivize reasoning capabilities without relying on human-annotated demonstrations.
 
-rss · Tom's Hardware · Dec 27, 14:20
+hackernews · airhangerf15 · Dec 28, 19:51 · [Discussion](https://news.ycombinator.com/item?id=51093131)
 
-**Tags**: `#Hardware`, `#Windows`, `#Gaming Consoles`, `#AMD`, `#Benchmarking`
+**Background**: DeepSeek is a leading Chinese AI company that has gained global attention for its cost-effective and high-performance open-source models. Unlike many US competitors that maintain closed-source ecosystems, DeepSeek has embraced open licensing, which has sparked significant discussion about the future of AI accessibility and the balance between corporate control and community development.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://arxiv.org/abs/2501.12948">[2501.12948] DeepSeek-R1: Incentivizing Reasoning Capability ... DeepSeek-R1: Technical Overview of its Architecture and ... DeepSeek-R1 incentivizes reasoning in LLMs through ... DeepSeek-R1 incentivizes reasoning in LLMs through ... - Nature DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via ... (PDF) Highlighting DeepSeek-R1: Architecture, Features and ...</a></li>
+<li><a href="https://www.geeksforgeeks.org/artificial-intelligence/deepseek-r1-technical-overview-of-its-architecture-and-innovations/">DeepSeek-R1: Technical Overview of its Architecture and ...</a></li>
+
+</ul>
+</details>
+
+**Discussion**: The discussion highlighted a strong preference for open-source models that empower individual workers and reduce reliance on large data centers. Many readers contrasted the engineer's grounded perspective with more controversial statements from other AI labs, while others focused on the linguistic nuances lost in translation.
+
+**Tags**: `#AI`, `#DeepSeek`, `#LLM`, `#China Tech`, `#Engineering Culture`
 
 ---
 
 <a id="item-10"></a>
-## [Anthropic engineer confirms putting a trojan in Claude Desktop](https://twitter.com/addyosmani/status/2137276318526148657) ⭐️ 7.0/10
+## [A SpaceX Odyssey: Hacking the Starlink User Terminal](https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/) ⭐️ 8.0/10
 
-Anthropic engineers have confirmed the inclusion of a server-gated encrypted binary in Claude Desktop, sparking a heated debate in the community about client-side security risks, trust in AI inference providers, and the potential for remote code execution vulnerabilities.
+A 40C3 talk presentation and analysis of a security vulnerability in SpaceX Starlink user terminals, highlighting the company's rapid patching and bounty response.
 
-hackernews · stefan_ · Dec 28, 02:32 · [Discussion](https://news.ycombinator.com/item?id=51080837)
+hackernews · ersinesen · Dec 28, 13:07 · [Discussion](https://news.ycombinator.com/item?id=51086990)
 
-**Tags**: `#AI Security`, `#Transparency`, `#Client-Side Security`, `#Anthropic`, `#Trust & Safety`
+**Tags**: `#cybersecurity`, `#hardware-hacking`, `#starlink`, `#iot`, `#responsible-disclosure`
 
 ---
 
 <a id="item-11"></a>
-## [Analysis Argues PDF Solutions Becomes Infrastructure for Autonomous Semiconductor Manufacturing](https://semiwiki.com/eda/pdf-solutions/377421-pdf-solutions-from-a-niche-yield-improvement-software-company-to-a-toll-collector-on-semiconductor-autonomy/) ⭐️ 7.0/10
+## [China’s AI Agents Take on Chip Verification, Challenging U.S. EDA Dominance](https://semiwiki.com/eda/377848-chinas-ai-agents-take-on-chip-verification-challenging-u-s-eda-dominance/) ⭐️ 8.0/10
 
-An industry analysis published on SemiWiki argues that PDF Solutions is transitioning from a niche yield improvement software company into a critical toll collector for autonomous semiconductor manufacturing. The thesis is supported by the company's shift toward gainshare models that tie revenue directly to customer yield improvements. This shift is significant because it positions PDF Solutions as essential infrastructure in the broader trend toward autonomous, data-driven semiconductor fabs. As the industry seeks to reduce human reliance in manufacturing, software that directly optimizes yield and data silos becomes a key lever for operational efficiency and cost savings. The analysis highlights that PDF Solutions' IYR (Integrated Yield Recovery) software covers overhead costs, while its gainshare model, which has become the majority of its engagements, provides the financial upside. The use of embedded TIBCO software allows the company to solve data silo problems that previously caused only local optimization.
+The article explores how Chinese AI agents are being utilized to challenge the dominance of U.S. EDA software in chip verification, highlighting the importance of this area through historical examples of costly hardware bugs.
 
-rss · SemiWiki · Dec 27, 18:00
+rss · SemiWiki · Dec 28, 16:00
 
-**Background**: PDF Solutions is a developer of software aimed at improving the yield of semiconductor manufacturing processes. Autonomous semiconductor manufacturing refers to a future state where machine learning and physics-informed AI continuously monitor equipment, predict failures, and optimize production without constant human intervention. Yield improvement is a critical economic factor in the semiconductor industry, as even small percentage increases in yield translate to significant cost savings for fab operators.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://www.fool.com/earnings/call-transcripts/2020/02/14/pdf-solutions-pdfs-q4-2019-earnings-call-transcrip.aspx">PDF Solutions ( PDFS ) Q4 2019 Earnings Call... | The Motley Fool</a></li>
-<li><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6968960">Beyond Industry 4.0: Physics-Informed Autonomous Semiconductor ...</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#semiconductor`, `#PDF Solutions`, `#manufacturing`, `#industry analysis`
+**Tags**: `#AI Agents`, `#EDA`, `#Semiconductors`, `#Geopolitics`, `#Hardware Verification`
 
 ---
 
 <a id="item-12"></a>
-## [Linux 7.5 Benchmarks Reveal Major Gains on AMD Strix Halo](https://www.techpowerup.com/356179/linux-7-5-benchmarks-show-significant-performance-boosts-on-amd-strix-halo) ⭐️ 6.5/10
+## [Moore's Law as a Framework for AI Infrastructure Capital Economics](https://www.eetimes.com/from-silicon-fabs-to-ai-factories-moores-law-and-the-economics-of-capital-replacement/) ⭐️ 8.0/10
 
-Early Linux 7.5 benchmarks indicate significant performance improvements in lightweight gaming and network throughput on AMD Strix Halo APUs, specifically on the Ryzen AI Max+ 395. These gains are attributed to new CPU scheduler enhancements that optimize resource management without relying on hardware updates. This development demonstrates that the new kernel scheduler can deliver meaningful performance boosts to modern AMD systems and potentially some Intel CPUs, improving efficiency for developers and gamers. It validates the value of Linux 7.5's focus on core scheduling improvements for real-world workloads, particularly in unified memory architectures like Strix Halo. The benchmarks showed that graphically intensive tasks saw minimal improvement, while lightweight games and Stress-NG tests recorded up to 35% gains. These comparisons were made between the new 7.5 kernel and the current stable 7.4 kernel, suggesting further improvements may follow as 7.5 matures toward its early 2027 release.
+EE Times published an article exploring how historical semiconductor capital replacement cycles driven by Moore's Law provide a framework for understanding AI factory economics. The analysis applies concepts of hardware depreciation and capital productivity to modern AI infrastructure. This analysis is significant because it connects established semiconductor manufacturing patterns to the current trillion-dollar AI infrastructure investment cycle. It offers a structured economic perspective for understanding the rapid depreciation and replacement cycles of AI hardware. The core economic insight is that AI-specific computing hardware, like semiconductors, becomes competitively disadvantaged within a short timeframe, forcing rapid capital replacement. Supporting infrastructure such as power and cooling systems maintains a much longer economic useful life than the compute equipment.
 
-rss · TechPowerUp News · Dec 28, 03:18
+rss · EE Times · Dec 28, 09:15
 
-**Background**: The AMD Strix Halo is a high-performance APU featuring 16-core Zen 5 architecture and integrated RDNA 3.5 graphics, designed for unified memory performance. The Linux kernel's CPU scheduler was recently revolutionized by the EEVDF (Earliest Eligible Virtual Deadline First) algorithm, which aims to replace the traditional CFS scheduler for better latency and fairness. These benchmarks are part of the Phoronix Test Suite, a standard tool for evaluating Linux hardware performance.
+**Background**: Moore's Law is the observation that the number of transistors in an integrated circuit doubles about every two years with minimal increase in cost, driving the need for frequent semiconductor fab upgrades. In contrast, modern AI factories face 'depreciation problems' where physical buildings last decades but the internal computing equipment becomes economically obsolete much faster.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://docs.kernel.org/scheduler/sched-eevdf.html">EEVDF Scheduler — The Linux Kernel documentation</a></li>
-<li><a href="https://www.techpowerup.com/review/amd-ryzen-ai-max-395-strix-halo-mini-pc/">AMD Ryzen AI Halo Review - Local- AI Powerhouse... | TechPowerUp</a></li>
+<li><a href="https://www.eetimes.com/from-silicon-fabs-to-ai-factories-moores-law-and-the-economics-of-capital-replacement/">From Silicon Fabs to AI Factories: Moore’s Law and the ...</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Moore's_law">Moore's law - Wikipedia</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Linux Kernel`, `#AMD Strix Halo`, `#Performance Benchmarks`, `#CPU Scheduler`, `#Phoronix`
+**Tags**: `#AI Infrastructure`, `#Economics`, `#Moore's Law`, `#Hardware`, `#Capital Investment`
 
 ---
 
 <a id="item-13"></a>
-## [PlayStation Privacy Policy Allows Sony to Train AI on Player Data](https://www.techpowerup.com/356175/playstations-new-privacy-policy-lets-sony-train-ai-on-player-data) ⭐️ 6.5/10
+## [Intel Remains ASML's Primary High-NA EUV Buyer Through 2029](https://www.techpowerup.com/356200/intel-to-remain-the-biggest-buyer-of-high-na-euv-systems-through-2029) ⭐️ 7.5/10
 
-Sony's updated PlayStation Privacy Policy, effective September 29, 2026, permits the use of personal data, including gameplay recordings and messages, to develop and train artificial intelligence and machine learning models. Notably, the policy lacks a dedicated opt-out mechanism specifically for AI training. This policy shift raises significant privacy concerns by exposing sensitive consumer data to corporate AI systems without clear user control over that specific use case. It reflects a broader industry trend where tech giants leverage user-generated content to accelerate their own AI development. While Sony's closest available option limits device data to what is deemed necessary for service operation, it remains unclear if this restriction excludes AI training. The discrepancy between the policy's effective date and the notification timing suggests a gap in proactive user consent for this new data usage.
+Intel is projected to remain ASML's largest customer for High-NA EUV lithography systems through 2029, with a total delivery schedule of eight machines supporting its advanced process roadmap. This includes four already delivered systems and four additional units scheduled for installation at Ohio and Oregon fabs by Q3 2029. Intel's status as the primary buyer of High-NA EUV tools validates the technology's readiness for volume production and directly impacts ASML's revenue trajectory. It signals that High-NA EUV will be integrated across multiple generations of Intel's manufacturing processes, from 18A to 10A, fundamentally advancing semiconductor scaling. The delivery schedule spans from Q4 2024 to Q3 2029, covering specific equipment versions like the EXE:5000, EXE:5200B, EXE:5200C, and EXE:5200D for different facility phases. Intel currently uses these tools for 18A process development and 14A trials, with future allocations dedicated to 14A volume production and 10A node development.
 
-rss · TechPowerUp News · Dec 27, 23:58
+rss · TechPowerUp News · Dec 28, 19:25
 
-**Background**: PlayStation collects various user data points, such as purchase history, gameplay clips, and messages, to support its online services. Machine learning models, which are increasingly used in gaming for tasks like upscaling graphics and optimizing game AI, require vast amounts of diverse data for effective training.
+**Background**: High-NA EUV is the next generation of lithography technology, featuring a higher numerical aperture that enables the printing of smaller structures (less than 10 nm) with single-exposure precision. Unlike current Low-NA EUV systems, High-NA tools require significant fab modifications and are currently being tested by leading chipmakers to push the limits of Moore's Law.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://newssnipe.com/gaming/playstation-privacy-policy-lets-sony-train-ai-on-your-data/">Sony privacy policy allows AI training on PlayStation player data</a></li>
-<li><a href="https://cambridgeanalytica.org/big-tech-stories/playstation-privacy-policy-ai-training-51745/">PlayStation Privacy Policy Now Says Sony May Train AI on ...</a></li>
+<li><a href="https://en.wikipedia.org/wiki/2_nm_process">2 nm process - Wikipedia</a></li>
+<li><a href="https://www.duckittech.com/news/asml-high-na-euv-enters-volume-production-with-intel-panther-lake">ASML High NA EUV Enters Intel 18 A Volume... — Duck-IT Tech News</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#AI Ethics`, `#Privacy`, `#Sony`, `#Machine Learning`, `#Consumer Data`
+**Tags**: `#Semiconductors`, `#EUV Lithography`, `#Intel`, `#ASML`, `#Manufacturing`
 
 ---
 
 <a id="item-14"></a>
-## [Roughly Here Estimates Location Using Network Latency](https://www.tomshardware.com/software/maps/roughly-here-website-estimates-your-location-using-network-latency-and-the-speed-of-light-in-fiber-optic-cables-latency-between-browser-and-public-servers-provides-an-approximate-area-helps-with-vpn-location-testing) ⭐️ 6.5/10
+## [Jailbroken Nintendo Switch 2 Runs Dark Souls III via Unofficial Steam Client](https://www.techpowerup.com/356174/jailbroken-nintendo-switch-2-runs-dark-souls-iii-through-an-unofficial-steam-client) ⭐️ 7.5/10
 
-The website Roughly Here uses the latency between a user's browser and over 50 public servers to provide an estimated geographic area. This method leverages the finite speed of light in fiber-optic cables to approximate a user's location. This tool is particularly useful for verifying if a Virtual Private Network (VPN) is effectively masking a user's physical location. It offers a simple way to assess the accuracy of IP-based geolocation services without exposing sensitive data. The system sends requests to more than 50 public servers to triangulate the user's position based on response times. The estimate provides a rough area rather than a precise pinpoint coordinate due to the variable paths and speeds of data packets.
+Developer Marcus Andre released Steamgrator, an unofficial client that allows a jailbroken Nintendo Switch 2 to run local PC Steam games like Dark Souls III using Wine and FEX emulation. The demo video shows Dark Souls III running at approximately 27 to 29 FPS on the handheld device. This milestone demonstrates a novel technical approach to running x86 PC games on ARM-based Nintendo hardware, significantly expanding the capabilities of the jailbroken Switch 2 for enthusiasts. It validates the viability of complex toolchains like Wine and FEX on the new console's NVIDIA chip. The toolchain relies on a separate port of Valve's Wine and FEX for translating x86 code; the developer warns that games requiring up to 3 GB of RAM should work reliably, but heavier titles may cause crashes. The original software-only jailbreak has reportedly been patched by firmware 23.5.0, limiting the number of users who can currently try this.
 
-rss · Tom's Hardware · Dec 27, 17:35
+rss · TechPowerUp News · Dec 27, 23:36
 
-**Background**: Network geolocation based on latency is a technique that uses the time it takes for data to travel between a user and known servers to infer distance. Since light travels at a fixed speed through fiber-optic cables, the time delay (latency) can be used to calculate approximate distances from multiple points, similar to triangulation in radio navigation.
+**Background**: Wine is a compatibility layer that allows Windows applications to run on Unix-like operating systems by translating system calls. FEX is a usermode emulator that runs x86 binaries on ARM64 Linux devices. The Nintendo Switch 2 runs on an NVIDIA Arm-based chip, which can be paired with these tools to execute non-native PC games locally on the hardware.
 
-**Tags**: `#Network Security`, `#Geolocation`, `#Latency`, `#Web Tools`, `#VPNs`
+<details><summary>References</summary>
+<ul>
+<li><a href="https://fex-emu.com/">FEX -Emu – A fast linux usermode x86 and x86-64 emulator</a></li>
+<li><a href="https://linuxvox.com/blog/run-windows-games-linux/">Running Windows Games on Linux: A Comprehensive Guide</a></li>
+<li><a href="https://www.wikihow.com/Can-Linux-Run-Exe">Can Linux Run EXE Files? How to Run Windows Software in Wine</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#Hardware-Hacking`, `#Nintendo-Switch`, `#Emulation`, `#Steam`, `#Wine`
 
 ---
 
 <a id="item-15"></a>
-## [Asus Replaces PCIe Slots with Copper Cables on EPYC Venice Server Motherboard](https://www.tomshardware.com/pc-components/motherboards/asus-server-motherboard-ditches-onboard-pcie-slots-entirely-for-copper-cables-amd-epyc-venice-server-uses-mcio-and-mxio-to-route-192-pcie-6-0-lanes-instead) ⭐️ 6.5/10
+## [Huawei patents 6X multipatterning for EUV-free advanced chips](https://www.tomshardware.com/tech-industry/semiconductors/huaweis-patent-suggests-a-sanctions-swerving-path-to-1-4nm-class-chip-interconnects-without-euv-even-dry-duv-scanners-could-theoretically-do-the-job-though-overlay-limits-and-yields-loom-large) ⭐️ 7.5/10
 
-Asus has introduced a server motherboard for the AMD EPYC Venice platform that eliminates traditional onboard PCIe slots entirely, routing 192 PCIe 6.0 lanes through MCIO and MXIO copper connectors instead. This design addresses signal integrity and thermal challenges at PCIe 6.0 speeds, signaling a shift toward cabled interconnects in high-density server architectures that rely on next-generation x86 CPUs. The MXIO connector uniquely combines signal and dedicated power contacts in a single receptacle, allowing it to support both cables and add-in cards, which simplifies the backplane design for dual-socket EPYC Venice systems.
+Huawei has filed a patent outlining a theoretical approach to achieving 1.4nm-class chip interconnects using 6X multiple patterning with DUV scanners, specifically bypassing the need for EUV lithography. Analysts suggest this could even be accomplished using dry ArF scanners, though practical feasibility is highly questionable. This development represents a significant strategic workaround for China's semiconductor industry, allowing it to potentially advance node densities despite US export restrictions on EUV technology. It highlights the intense efforts to circumvent sanctions through alternative lithography methods and their severe practical limitations. The primary technical hurdles for this 6X multipatterning approach are severe overlay errors and drastically reduced yields. Overlay errors between masks are a major yield limiter in advanced multipatterning nodes, and stacking six exposures makes precise alignment exponentially more difficult.
 
-rss · Tom's Hardware · Dec 27, 15:20
+rss · Tom's Hardware · Dec 28, 14:30
 
-**Background**: AMD EPYC Venice is a sixth-generation server CPU built on TSMC's 2nm N2 node, featuring next-generation PCIe Gen 6 connectivity and support for up to 16 channels of MRDIMM memory. As data center I/O demands grow, traditional soldered PCIe slots struggle to maintain signal integrity at Gen 6 speeds, prompting vendors to explore cabled solutions using standardized connectors like MCIO to ensure reliable high-speed data transmission.
+**Background**: Extreme ultraviolet (EUV) lithography uses a 13.5 nm wavelength to print finer patterns, while deep ultraviolet (DUV) uses longer wavelengths that are restricted to a maximum number of exposure steps. Multiple patterning is a technique where a single layer is printed multiple times to achieve finer feature densities, but each additional exposure increases complexity, cost, and the risk of alignment failures.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.tomshardware.com/pc-components/motherboards/asus-server-motherboard-ditches-onboard-pcie-slots-entirely-for-copper-cables-amd-epyc-venice-server-uses-mcio-and-mxio-to-route-192-pcie-6-0-lanes-instead">Asus server motherboard ditches onboard PCIe slots entirely ...</a></li>
-<li><a href="https://en.wikipedia.org/wiki/Epyc">Epyc - Wikipedia</a></li>
-<li><a href="https://www.amd.com/en/products/processors/server/epyc/9006-series.html">AMD EPYC™ 9006 Server CPUs for AI-First Data Centers</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Multiple_patterning">Multiple patterning - Wikipedia</a></li>
+<li><a href="https://en.wikipedia.org/wiki/EUV_lithography">EUV lithography - Wikipedia</a></li>
+<li><a href="https://grokipedia.com/page/overlay_control">Overlay control — Grokipedia</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Server Hardware`, `#PCIe 6.0`, `#Interconnects`, `#MCIO`, `#Motherboard Design`
+**Tags**: `#Semiconductors`, `#Lithography`, `#Huawei`, `#Geopolitics`, `#Hardware`
 
 ---
 
 <a id="item-16"></a>
-## [AI access restrictions debated as 'pulling up the ladder'](https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/) ⭐️ 6.0/10
+## [Megaspeed Charged in Singapore Over Alleged $162 Million Nvidia AI Server Smuggling](https://www.tomshardware.com/tech-industry/big-tech/singapore-charges-former-nvidia-customer-megaspeed-over-usd162-million-ai-server-smuggling-conspiracy-embattled-firm-faces-fines-up-to-twice-the-alleged-fraud-proceeds) ⭐️ 7.5/10
 
-Josh Strange published an essay arguing that restricting public access to powerful AI models is equivalent to 'pulling up the ladder,' which sparked a large online discussion about the relationship between law, justice, and societal stagnation. The debate specifically centers on whether civil disobedience is necessary to challenge unjust restrictions on technological tools. This debate is significant because it highlights the growing tension between corporate control of frontier AI and the public's need for these tools for research and independence. It raises fundamental questions about whether a society that suppresses 'criminal' acts of accessing technology is heading toward stagnation and the demise of civil liberties. The essay makes the explicit argument that 'law is not justice' and that historical progress, such as ending segregation or securing voting rights, required breaking the laws of the time. A commenter suggested that a more realistic goal than equality is 'independence,' which involves reducing dependence on specific AI labs by being prepared to switch to alternative LLMs.
+Singapore has charged Megaspeed, a former Nvidia customer, and five individuals for allegedly conspiring to smuggle 576 AI servers worth $161.84 million. The case hearings were postponed until February 22nd, 2026. This prosecution highlights the escalating tension surrounding hardware export controls, particularly as Singapore targets businesses violating or circumventing foreign export controls on advanced AI technologies. It serves as a strong warning to the tech industry about the severe legal risks of non-compliance in global supply chains. The alleged scheme involved using front companies to finance and arrange shipments, with suspects facing fines of up to twice the alleged fraud proceeds. Megaspeed has also been linked in media reports to a broader $2.5 billion server smuggling case involving suspected espionage.
 
-hackernews · joshstrange · Dec 27, 15:02 · [Discussion](https://news.ycombinator.com/item?id=51074546)
+rss · Tom's Hardware · Dec 28, 13:28
 
-**Background**: The 'pulling up the ladder' metaphor refers to the act of restricting access to a resource after one has benefited from it. In the context of AI, this applies to restrictions on pre-training data or access to frontier models that might limit individual researchers or smaller entities from advancing the technology. The concept of civil disobedience, as argued by the author, is the deliberate breaking of laws deemed unjust to force social progress.
+**Background**: Nvidia recently expanded its national security and export control compliance programs to strengthen oversight of its technology's global deployment. Singapore actively enforces strategic goods control, imposing substantial penalties for both strategic goods offences and sanctions breaches to protect the integrity of its trade.
 
-**Discussion**: The community discussion reflects deep concern that the future of mathematical and scientific research may become exclusively accessible to a handful of large US corporations. Sentiment strongly supports the view that a crime-free society can lead to stagnation, with many agreeing that history proves civil disobedience is essential for ending slavery and advancing human rights.
+<details><summary>References</summary>
+<ul>
+<li><a href="https://www.tomshardware.com/tech-industry/big-tech/singapore-charges-former-nvidia-customer-megaspeed-over-usd162-million-ai-server-smuggling-conspiracy-embattled-firm-faces-fines-up-to-twice-the-alleged-fraud-proceeds">Singapore charges former Nvidia customer Megaspeed over $162...</a></li>
+<li><a href="https://www.voiceofemirates.com/en/science-and-tech/2026/12/28/singapore-accuses-megaspeed-of-transporting-nvidia-servers-worth-160-million/">Singapore and the smuggling of servers worth $160 million</a></li>
+<li><a href="https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs">NVIDIA Announces Expanded National Security and Export ...</a></li>
 
-**Tags**: `#AI Policy`, `#Social Commentary`, `#Civil Liberties`, `#Ethics`
+</ul>
+</details>
+
+**Tags**: `#AI Hardware`, `#Nvidia`, `#Export Controls`, `#Legal`, `#Tech Industry`
 
 ---
 
 <a id="item-17"></a>
-## [40th Chaos Communication Congress features talks on fuzzing, formal verification, and CPU-free routing](https://events.ccc.de/congress/2026/infos/startpage.html) ⭐️ 6.0/10
+## [Samsung Debuts 1,100 Hz QD-OLED Panel at CES 2027](https://www.tomshardware.com/monitors/samsung-preps-first-1-100-hz-qd-oled-panel-for-ces-2027-new-lineup-also-includes-5k-and-ultrawide-displays) ⭐️ 7.5/10
 
-The 40th Chaos Communication Congress (40C3) is underway in Hamburg, featuring technical talks on fuzzing, formal verification in Lean, and CPU-free routing among its agenda. The event, organized by the Chaos Computer Club, runs from 27 to 30 December 2026 at the Hamburg Messe. The Chaos Communication Congress is a major annual gathering for the hacker and security community, providing a platform for cutting-edge research in security, privacy, and technology. Specific discussions on formal verification and fuzzing address key industrial challenges in ensuring software safety and uncovering zero-day vulnerabilities. Notable talks include 'Formal verification in Lean,' leveraging a programming language and proof assistant used by AWS for authorizing policy language, and 'Routing ohne CPU' (Routing without CPU). Fuzzing is highlighted as a technique for automated software testing that uses random inputs to detect vulnerabilities.
+Samsung is preparing to unveil a 27-inch QD-OLED monitor with a first-of-its-kind 1,100 Hz refresh rate at CES 2027. The company will also introduce a 31.5-inch 5K display featuring 14.75 million pixels and new anti-reflection technology for office monitors. This breakthrough shatters existing OLED speed limits, significantly impacting high-end gaming monitors by offering unprecedented motion clarity. It positions Samsung as a leader in advanced display technologies ahead of the CES 2027 event. The new panel supports dual refresh modes, allowing users to switch between 600 Hz and the new 1,100 Hz standard. The 5K model specifically uses the 5120 × 2880 resolution standard, which is highly valued for its high pixel density on macOS systems.
 
-hackernews · sebastian_z · Dec 27, 15:05 · [Discussion](https://news.ycombinator.com/item?id=51074580)
+rss · Tom's Hardware · Dec 28, 12:50
 
-**Background**: The Chaos Communication Congress (CCC) is an annual four-day conference on technology, society, and utopia, focused on security, cryptography, and privacy. Lean is an open-source programming language and proof assistant that enables formally verified code. Fuzz testing is a dynamic application security testing method that aims to detect known, unknown, and zero-day vulnerabilities by feeding invalid or unexpected data into programs.
+**Background**: QD-OLED is a hybrid display technology that combines the high contrast of OLED with the brightness and color accuracy of quantum dots. Refresh rate refers to how many times per second a display updates its image, and 1,100 Hz is a massive leap from typical standards. 5K resolution, commonly 5120 × 2880, offers much higher pixel density than standard 4K monitors, making it popular for professional design work.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://en.wikipedia.org/wiki/Chaos_Communication_Congress">Chaos Communication Congress - Wikipedia</a></li>
-<li><a href="https://events.ccc.de/congress/2026/infos/startpage.html">40th Chaos Communication Congress</a></li>
-<li><a href="https://en.wikipedia.org/wiki/Lean_(proof_assistant)">Lean (proof assistant) - Wikipedia</a></li>
-<li><a href="https://www.bugcrowd.com/glossary/fuzz-testing/">Fuzz Testing | Bugcrowd</a></li>
+<li><a href="https://www.techpowerup.com/356155/samsung-display-to-unveil-the-first-1-100hz-qd-oled-for-monitors-at-ces-2027">Samsung Display to Unveil the First 1,100Hz QD-OLED for ...</a></li>
+<li><a href="https://en.wikipedia.org/wiki/5K_resolution">5K resolution - Wikipedia</a></li>
+<li><a href="https://www.digitaltrends.com/home-theater/qd-oled-hybrid-display-technology-fully-explained/">What is QD-OLED? The hybrid TV tech fully explained</a></li>
 
 </ul>
 </details>
 
-**Discussion**: Community members are discussing the event's livestreams and the ease of accessing content, with some expressing frustration over the lack of a better discovery mechanism. There is a sentiment that the selection of interesting talks has become more slim by the year, though specific talks like 'Fuzzing is not dead' and 'Formal verification in Lean' remain highly anticipated.
-
-**Tags**: `#Security`, `#Chaos-Communication-Congress`, `#Formal-Verification`, `#Fuzzing`, `#CTF`
+**Tags**: `#display-technology`, `#QD-OLED`, `#CES-2027`, `#monitors`, `#hardware`
 
 ---
 
 <a id="item-18"></a>
-## [Modder Converts Xbox Series S into 7-Inch AMOLED Gaming Handheld](https://www.techpowerup.com/356173/modder-turns-xbox-series-s-into-gaming-handheld-with-1080p-amoled-display) ⭐️ 5.5/10
+## [Mexico's AI server exports surpass vehicle exports for first time](https://www.tomshardware.com/tech-industry/manufacturing/mexicos-ai-server-exports-surpass-vehicles-for-the-first-time-as-us-shipments-surge-over-30-percent-exports-to-us-hit-record-highs-as-mexico-doubles-down-on-server-assembly) ⭐️ 7.5/10
 
-A hardware modder named u/wewillmakeitnow successfully converted an Xbox Series S into a 7-inch handheld gaming device featuring a 1080p AMOLED display. The project, dubbed the Xbox Series P, integrates custom controllers, a modified motherboard, and a bespoke cooling system into a portable form factor. This project demonstrates the feasibility of adapting high-performance console hardware into portable form factors, pushing the boundaries of what DIY enthusiasts can achieve with custom cooling and battery solutions. It inspires the modding community to explore similar conversions of other major consoles. The build requires trimming the original motherboard to fit the enclosure and employs a heat sink borrowed from a Gigabyte blower-style GPU cooler. The power system uses 18650 lithium-ion cells managed by an ESP32-S3 microcontroller with a built-in display for monitoring battery level and temperature.
+Mexico's AI server exports have officially overtaken vehicle exports for the first time, with US-bound shipments surging over 30%. This milestone is driven by a new wave of foreign investment in server assembly and design, particularly in Guadalajara, which is hosting facilities for major tech companies. This marks a structural shift in the global AI supply chain, as Mexico transitions from a traditional vehicle-exporting economy to a critical hub for AI hardware assembly and validation. It reflects the broader trend of reshoring and diversifying tech manufacturing away from East Asia to mitigate geopolitical and logistical risks. Computer equipment exports in Mexico have jumped more than threefold in the first nine months of 2026 compared to the same period in 2025. The growth is supported by the US government's push to reduce reliance on China and Taiwan for chips, along with favorable trade agreements.
 
-rss · TechPowerUp News · Dec 27, 23:31
+rss · Tom's Hardware · Dec 28, 12:30
 
-**Background**: Hardware modding involves modifying physical components of a device to achieve functions not intended by the original designer, such as changing form factors or improving performance. The Xbox Series S is a compact game console that uses a custom AMD processor, making it an interesting candidate for conversion into a handheld device due to its relatively low power requirements compared to larger consoles.
+**Background**: Mexico has historically been a top exporter of vehicles to the United States, but the AI boom has driven massive investment in data center hardware. Cities like Guadalajara are emerging as semiconductor design and validation hubs, with companies like Intel and Micron establishing facilities there to leverage Mexico's strategic location and trade agreements.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.techpowerup.com/356173/modder-turns-xbox-series-s-into-gaming-handheld-with-1080p-amoled-display">Modder Turns Xbox Series S Into Gaming Handheld... | TechPowerUp</a></li>
-<li><a href="https://en.wikipedia.org/wiki/Modding">Modding - Wikipedia</a></li>
+<li><a href="https://www.semafor.com/article/12/02/2026/mexicos-role-in-the-ai-supply-chain-grows-as-tech-exports-surge">Mexico’s role in the AI supply chain grows as tech exports ...</a></li>
+<li><a href="https://mexiconewsdaily.com/nearshoring-in-mexico/micron-technology-micro-chip-factory-mexico/">Micron Technology announces microchip factory in Mexico</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Hardware Modding`, `#Xbox Series S`, `#Handheld Gaming`, `#Custom PC`
+**Tags**: `#AI Hardware`, `#Supply Chain`, `#Manufacturing`, `#Economics`, `#Infrastructure`
 
 ---
 
 <a id="item-19"></a>
-## [Open-source Bookworm app turns PDFs and EPUBs into interactive 3D browser books](https://www.tomshardware.com/software/applications/open-source-web-app-turns-pdfs-and-epubs-into-3d-books-you-can-leaf-through-in-a-browser-bookworm-supports-annotations-bookmarks-and-encrypted-multi-device-sync) ⭐️ 5.5/10
+## [Jeff Geerling runs macOS 27 on 128-core ARM PC with AMD GPU](https://www.techpowerup.com/356178/modder-runs-macos-27-on-a-128-core-arm-pc-with-a-radeon-rx-9070-xt) ⭐️ 6.5/10
 
-Bookworm, an open-source browser-based web application, has been released to convert PDFs and EPUBs into interactive 3D books with lighting and animations. It supports annotations, offline access without an account, and encrypted multi-device syncing. This tool provides a more immersive digital reading experience using web technologies, appealing to users who prefer interactive and 3D-visualized content over traditional flat e-book readers. It empowers readers and developers to self-host the application, ensuring data privacy and control over their reading materials. The official web-based version of Bookworm stores user data locally within the browser rather than on a central server, though a self-hosted alternative is also available. The application is capable of functioning offline, removing the need for a continuous internet connection to read imported books.
+Jeff Geerling successfully runs macOS 27 natively on a 128-core ARM workstation using the Ampere Altra Max CPU. He achieved this by applying three kernel patches to unlock all cores and using his open-source Windfall Metal driver for the Radeon RX 9070 XT GPU. This achievement demonstrates that macOS 27 can be adapted to non-Apple ARM hardware, challenging the notion that the latest macOS is exclusive to Apple's ecosystem. It opens up possibilities for high-core-count ARM servers to run Apple's operating system with discrete AMD graphics. The system scored 58% higher in Cinebench 2026 with 128 cores compared to 64, and the Radeon GPU yielded a 225,756-point score in Geekbench 7's Metal test, roughly four times the built-in M4 GPU. However, 3D support is still unfinished, and the project requires disabling System Integrity Protection (SIP).
 
-rss · Tom's Hardware · Dec 27, 17:58
+rss · TechPowerUp News · Dec 28, 01:26
 
-**Background**: PDF and EPUB are standard file formats used for digital publications, with EPUB designed specifically for reflowable text on e-readers and PDFs for fixed-layout documents. WebGL is a web API that allows high-performance 3D graphics and animations to be rendered directly inside standard HTML pages without requiring browser plug-ins. WebAssembly (Wasm) enables complex processing tasks, such as parsing large document files, to run efficiently and securely within the browser environment.
+**Background**: macOS 27 recently dropped support for Intel-based Macs, which many interpreted as the end of the 'Hackintosh' era for non-Apple hardware. The Ampere Altra Max is a 128-core server CPU that originally targeted hyperscale cloud providers, while the System76 Thelio Astra is a workstation that utilizes this ARM architecture. The Windfall driver is a newly developed open-source Metal driver that enables AMD and Nvidia GPUs to function on macOS running on ARM.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://en.wikipedia.org/wiki/EPUB">EPUB - Wikipedia</a></li>
-<li><a href="https://developer.mozilla.org/en-US/docs/Web/API/WebGL_API/Tutorial">WebGL tutorial - Web APIs | MDN</a></li>
-<li><a href="https://medium.com/@ahsanmubariz/building-a-fully-offline-pdf-parser-browser-ocr-and-spatial-docx-generator-31645a8d9c10">Building a Fully Offline PDF Parser, Browser OCR ... - Medium</a></li>
+<li><a href="https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/">An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs</a></li>
+<li><a href="https://github.com/geerlingguy/windfall">GitHub - geerlingguy/windfall: A modern Metal AMD/Nvidia ...</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Ampere_Computing">Ampere Computing - Wikipedia</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Open-Source`, `#Web-Applications`, `#3D-Visualization`, `#E-Reading`, `#Browser-Based-Tools`
+**Tags**: `#macOS`, `#ARM`, `#Hardware-Modding`, `#AMD`, `#Open-Source`
 
 ---
 
 <a id="item-20"></a>
-## [EZTV Compromised: 99.6% of Listings Redirect to Windows Malware](https://www.tomshardware.com/tech-industry/cyber-security/popular-torrent-site-eztv-hijacked-with-windows-malware-498-of-500-tested-listings-affected-some-antivirus-tools-fail-to-flag-it) ⭐️ 5.5/10
+## [PlayStation Updates Privacy Policy to Allow Sony AI Training on User Data](https://www.techpowerup.com/356175/playstations-new-privacy-policy-lets-sony-train-ai-on-player-data) ⭐️ 6.5/10
 
-The popular TV torrent site EZTV was hijacked, with 498 out of 500 tested listings replaced by malicious .zip files containing a Windows executable. This compromise affects content dating back as far as 2016, including major series like 'Game of Thrones'. This incident poses a significant security risk to millions of users who rely on EZTV for content distribution, highlighting the persistent vulnerability of popular peer-to-peer platforms to malware campaigns. It demonstrates how trusted digital resources can be weaponized to bypass user skepticism and anti-virus detection. As of December 27, an earlier version of the malware went largely undetected, with only five of 63 anti-virus engines on VirusTotal flagging it. TorrentFreak researchers found that the malicious links seamlessly replaced the site's usual magnet and .torrent protocols with deceptive downloads.
+PlayStation's updated privacy policy, effective September 29, explicitly permits Sony to use personal information, including gameplay recordings and messages, for developing and training artificial intelligence and machine learning models. This shift significantly impacts millions of PlayStation users by raising consent and data ownership questions, marking a critical juncture for consumer electronics companies integrating AI into gaming ecosystems. There is no dedicated opt-out specifically for AI training; users can only limit data to what Sony deems necessary for services, which may or may not include AI model development.
 
-rss · Tom's Hardware · Dec 27, 16:21
+rss · TechPowerUp News · Dec 27, 23:58
 
-**Background**: EZTV is a prominent BitTorrent tracker known primarily for distributing television episodes via magnet links. A magnet link is a standard URI identifier in peer-to-peer networks that uses cryptographic hashes to point to specific files without requiring a central server. EZTV's history includes a controversial 2015 domain takeover by 'EZCLOUD LIMITED', which remains a point of discussion within the file-sharing community.
+**Background**: Sony has publicly highlighted its use of AI in PlayStation studios for quality assurance, 3D modeling, and animation, and has filed patents for predictive controller interfaces and adaptive game bosses. These initiatives suggest a broader corporate strategy to leverage data and AI to enhance the gaming experience.
 
-<details><summary>References</summary>
-<ul>
-<li><a href="https://www.notebookcheck.net/Torrent-site-EZTV-hacked-to-deliver-Windows-malware-instead-of-TV-show-episodes.1489315.0.html">Torrent site EZTV hacked to deliver Windows malware instead ...</a></li>
-<li><a href="https://en.wikipedia.org/wiki/EZTV">EZTV - Wikipedia</a></li>
-<li><a href="https://en.wikipedia.org/wiki/Magnet_link">Magnet link</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#Cybersecurity`, `#Malware`, `#Torrents`, `#Security Incident`
+**Tags**: `#Privacy`, `#AI/ML`, `#Policy`, `#Gaming`, `#Data Ethics`
 
 ---
