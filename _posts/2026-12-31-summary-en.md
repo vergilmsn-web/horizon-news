@@ -5,394 +5,434 @@ date: 2026-12-31
 lang: en
 ---
 
-> From 77 items, 20 important content pieces were selected
+> From 73 items, 20 important content pieces were selected
 
 ---
 
-1. [Nvidia Adopts Hardware-as-a-Service Model to Prevent Chip Smuggling](#item-1) ⭐️ 9.0/10
-2. [NIST Sets Aggressive Timelines for Mandatory Post-Quantum Cryptography Transition](#item-2) ⭐️ 8.0/10
-3. [Ladybird is now available for Windows](#item-3) ⭐️ 8.0/10
-4. [BBB(3, 3) > 10 ↑↑↑ 3](#item-4) ⭐️ 8.0/10
-5. [Barcelona Researchers Press for Sovereign RISC-V Supercomputers](#item-5) ⭐️ 8.0/10
-6. [SpaceX plans 605 satellites for the Moon](#item-6) ⭐️ 8.0/10
-7. [Front Companies Used to Finance Banned Nvidia Chip Smuggling](#item-7) ⭐️ 7.5/10
-8. [Virginia Residents Sue Vantage Data Centers for RICO Violations Over Gas Turbines](#item-8) ⭐️ 7.5/10
-9. [Google Reveals Hackers Stole Code for Upcoming Gemini 4 AI Models](#item-9) ⭐️ 7.5/10
-10. [Meta AI Chief Apologizes After Claiming Humans Are Inferior to AI](#item-10) ⭐️ 7.3/10
-11. [Intuitive Visual Guide to Large Language Model Internals](#item-11) ⭐️ 7.0/10
-12. [Technical Deep Dive into USB-C Power Negotiation and Cable Diagnostics](#item-12) ⭐️ 7.0/10
-13. [Shrooms.md: Using Psychedelic Prompts to Stimulate AI Agent Creativity](#item-13) ⭐️ 7.0/10
-14. [AI Semiconductor Boom Risks Becoming Industry Overcapacity](#item-14) ⭐️ 7.0/10
-15. [Can a Supercomputer in a Package Be Secure by Design?](#item-15) ⭐️ 7.0/10
-16. [Moore Threads presents ICs for AI training and inference](#item-16) ⭐️ 7.0/10
-17. [Q-HEN Mod Enables Full Android 15 on PlayStation Portal](#item-17) ⭐️ 6.5/10
-18. [Open-Source NVIDIA Drivers Achieve 60% Performance Parity](#item-18) ⭐️ 6.5/10
-19. [TrendForce: DRAM Prices Rise Modestly, NAND Falls in Q1 2027](#item-19) ⭐️ 6.5/10
-20. [Bambu Lab Fund Drone Race Sets 451 MPH Quadcopter Speed Record](#item-20) ⭐️ 6.5/10
+1. [US Mandates Deletion of P-256 Keys After AI Finds Cryptographic Flaws](#item-1) ⭐️ 9.5/10
+2. [Huawei Kirin 9050 Pro Leverages LogicFolding for 3D Vertical Density](#item-2) ⭐️ 9.0/10
+3. [Claude users sue Anthropic over hidden 'Umber Finch' scanning software](#item-3) ⭐️ 8.5/10
+4. [Claude Desktop Found Sending Plaintext Chat Titles to Third-Party Sift Tracker](#item-4) ⭐️ 8.0/10
+5. [River AI Releases River-1-Base: 2.66T Parameter Open-Weight MoE Model](#item-5) ⭐️ 8.0/10
+6. [OpenAI confirms privacy bug in ChatGPT Desktop that uploaded local code](#item-6) ⭐️ 8.0/10
+7. [Hacker News Discusses LLM Agent Generating Code in 9,502 Languages](#item-7) ⭐️ 8.0/10
+8. [Intel reportedly in talks to acquire six-month-old CPU startup Rosaic Labs](#item-8) ⭐️ 8.0/10
+9. [Huawei Reaches $150 Billion in 2026, Signals Optimistic Start in AI Development Amidst Geopolitical Tensions](#item-9) ⭐️ 8.0/10
+10. [Intel Arc B580 Linux Driver Improvements Boost Performance by 55%](#item-10) ⭐️ 7.5/10
+11. [Judge Halts Oracle's 12-Year Michigan Data Center Tax Break](#item-11) ⭐️ 7.5/10
+12. [Samsung and ASML Demonstrate High-NA EUV Curvilinear Interconnects](#item-12) ⭐️ 7.5/10
+13. [Whistleblower Alleges Supermicro CEO Directed Multi-Year AI GPU Smuggling Scheme](#item-13) ⭐️ 7.5/10
+14. [SpaceX Engineers Secretly Distilled Anthropic Claude to Train Grok](#item-14) ⭐️ 7.3/10
+15. [TrendForce Reports 1.6T Transceiver Cost Surges Due to Component Shortages](#item-15) ⭐️ 7.0/10
+16. [Counterpoint Forecast: TSMC to Capture 90% of 2026 Foundry Market Growth](#item-16) ⭐️ 7.0/10
+17. [Diamond Quanta Demonstrates Thermal Diamond-Glass Interposer at CES 2027](#item-17) ⭐️ 7.0/10
+18. [Nouveau Open-Source Linux Driver Reaches 60% of Nvidia Binary Performance](#item-18) ⭐️ 6.5/10
+19. [USB tool unlocks full RTX 2070 core count on a GTX 1650](#item-19) ⭐️ 6.5/10
+20. [Smugglers Set Fire to Data Center to Hide Nvidia Chip Exports to China](#item-20) ⭐️ 6.5/10
 
 ---
 
 <a id="item-1"></a>
-## [Nvidia Adopts Hardware-as-a-Service Model to Prevent Chip Smuggling](https://www.electronicsweekly.com/news/business/nvidias-new-sales-strategy-2026-12/) ⭐️ 9.0/10
+## [US Mandates Deletion of P-256 Keys After AI Finds Cryptographic Flaws](https://www.tomshardware.com/tech-industry/cyber-security/nsa-cisa-and-nist-confirm-ai-discovered-weaknesses-in-public-key-cryptography-us-government-urges-immediate-mitigation-as-chrome-and-firefox-prepare-to-drop-p-256-certificates-by-march-2027) ⭐️ 9.5/10
 
-Nvidia CEO Jensen Huang announced a shift from selling individual ICs to supplying complete computer systems while retaining ownership for their useful lifetime. This new lease-based model is being implemented to tackle the issue of chip smuggling by providing end-to-end compliance and visibility. This transition to a service-oriented offering represents a major strategic pivot for Nvidia, fundamentally altering how enterprises acquire AI infrastructure. It allows the company to maintain control over sensitive technology while supporting regional cloud providers. The new model begins with the Vera Rubin platform, where Nvidia retains ownership to ensure visibility into every system's location and user. This approach effectively creates a 'Hardware as a Service' (HaaS) agreement, ensuring that advanced AI chips are not diverted from their intended destinations.
+Five US federal agencies confirmed that frontier AI models discovered risks to widespread public-key algorithms like P-256, prompting a mandate for rapid mitigation. Browsers including Chrome and Firefox are preparing to stop trusting P-256 certificate authorities by March 15, 2027. This marks a historic paradigm shift where AI-driven discoveries directly trigger the forced deprecation of core internet security standards. The immediate obsolescence of P-256 will force a massive, industry-wide transition to post-quantum cryptography by 2027. The vulnerabilities extend beyond P-256 to DSA, pairing-based cryptography, and prime-field curves, though P-256 remains the highest-impact target due to its use in TLS and digital car keys. The 2027 transition is notably ahead of Google's broader post-quantum timeline to 2029.
 
-rss · Electronics Weekly · Dec 30, 06:12
+rss · Tom's Hardware · Dec 31, 19:52
 
-**Background**: Hardware as a Service (HaaS) is a business model where a provider owns the equipment and leases it to the customer, who pays for the usage of the computing power rather than the physical asset. In the context of global semiconductor export controls, traditional sales models have been exploited to smuggle high-performance chips into restricted regions.
+**Background**: Elliptic Curve Cryptography (ECC) is a mathematical standard used for secure digital communication, with P-256 being one of its most widely deployed curves. The migration to post-quantum cryptography is an ongoing global effort designed to protect against future decryption by quantum computers.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.barrons.com/articles/nvidia-leasing-hardware-megaspeed-exports-219f1d1b">Did Nvidia Just Change Its Business Model? - Barron's</a></li>
-<li><a href="https://www.tomshardware.com/tech-industry/big-tech/nvidia-to-tackle-chip-smuggling-by-leasing-advanced-ai-chips-to-regional-cloud-providers-rather-than-selling-them-end-to-end-compliance-business-model-means-nvidia-will-retain-ownership-of-chips-for-entire-useful-lifespan-starting-with-vera-rubin">Nvidia to tackle chip smuggling by leasing advanced AI chips ...</a></li>
+<li><a href="https://blog.google/innovation-and-ai/technology/safety-security/cryptography-migration-timeline/">Google’s timeline for PQC migration</a></li>
+<li><a href="https://www.bitsight.com/blog/is-nist-p-256-elliptic-curve-broken">Is NIST P - 256 Broken? Security Risks and What Comes Next</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Nvidia`, `#Business Strategy`, `#Semiconductors`, `#AI Infrastructure`, `#Sales Model`
+**Tags**: `#Cryptography`, `#Artificial Intelligence`, `#Cybersecurity`, `#Standards`, `#Post-Quantum`
 
 ---
 
 <a id="item-2"></a>
-## [NIST Sets Aggressive Timelines for Mandatory Post-Quantum Cryptography Transition](https://csrc.nist.gov/projects/crypto-transitions) ⭐️ 8.0/10
+## [Huawei Kirin 9050 Pro Leverages LogicFolding for 3D Vertical Density](https://semiwiki.com/semiconductor-manufacturers/378027-beyond-moores-law-huaweis-three-dimensional-logicfolding-technology/) ⭐️ 9.0/10
 
-NIST has published updated transition guidance that officially deprecates RSA and large elliptic-curve cryptography (P-384 and larger) by the end of 2028. This mandate requires the migration of foundational security protocols to NIST's finalized post-quantum standards, primarily ML-KEM and the digital signature algorithms ML-DSA and SLH-DSA. This directive triggers a massive, industry-wide overhaul of software engineering and network security infrastructure. Developers must proactively update foundational key generation and authentication mechanisms, such as SSH and JWT, to ensure their systems remain secure against future quantum computing threats. The primary post-quantum mechanisms are lattice-based, with CRYSTALS-Kyber standardized as ML-KEM under FIPS 203 for key exchange, and ML-DSA and SLH-DSA for digital signatures. The 2028 deprecation timeline reflects an urgent 'harvest now, decrypt later' threat model, leaving a narrow window for enterprise-wide integration.
+Huawei has introduced 3D LogicFolding in the Kirin 9050 Pro processor to increase chip density vertically rather than solely relying on planar transistor miniaturization. This vertical integration approach allows Huawei to bypass physical scaling limits and advance toward 1.4nm-class chip performance without depending on ASML's EUV lithography machines. The LogicFolding architecture targets the reduction of the time constant τ to simultaneously accelerate performance, energy efficiency, and transistor density.
 
-hackernews · jacobedawson · Dec 30, 22:47 · [Discussion](https://news.ycombinator.com/item?id=51125724)
+rss · SemiWiki · Dec 31, 18:00
 
-**Background**: Post-quantum cryptography (PQC) refers to algorithms designed to resist decryption attacks from powerful quantum computers, which would easily break traditional RSA and Elliptic Curve Cryptography (ECC). Because highly sensitive data encrypted today can be stored and decrypted later once quantum machines mature, security agencies have mandated a rapid, global transition to these new algorithms to prevent long-term data compromise.
+**Background**: Traditional chip scaling is approaching physical limits, prompting the industry to explore 3D integration techniques that stack components vertically. This architectural shift moves away from purely flat, planar designs to address diminishing returns in conventional miniaturization.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.qcecuring.com/blog/ml-kem-kyber-post-quantum-standard">ML-KEM ( Kyber ) Explained: The Post-Quantum Key Encapsulation...</a></li>
-<li><a href="https://en.wikipedia.org/wiki/Post-quantum_cryptography">Post - quantum cryptography - Wikipedia</a></li>
-<li><a href="https://www.nist.gov/pqc">Post - quantum cryptography | NIST</a></li>
+<li><a href="https://timesofindia.indiatimes.com/technology/tech-news/explained-what-is-huaweis-logicfolding-tau-scaling-law-and-how-it-plans-to-build-1-4nm-chips-without-asml/articleshow/131314122.cms">Explained: What is Huawei's LogicFolding, Tau Scaling Law ...</a></li>
+<li><a href="https://www.huaweicentral.com/huawei-logicfolding-architecture-everything-you-need-to-know/">Huawei LogicFolding Architecture: Everything you need to know</a></li>
 
 </ul>
 </details>
 
-**Discussion**: The community is highly concerned about the aggressive 2028 timeline, with some arguing that predicting security needs two years in advance is unrealistic in the current fast-moving technological era. Furthermore, there is widespread confusion among non-specialists, with many requesting practical, step-by-step guides on which new algorithms they should immediately adopt for SSH and JWTs without needing deep cryptographic expertise.
-
-**Tags**: `#Post-Quantum Cryptography`, `#NIST`, `#Security`, `#RSA`, `#Elliptic Curve Cryptography`
+**Tags**: `#semiconductors`, `#3D-integration`, `#hardware`, `#Moore's-Law`, `#Huawei`
 
 ---
 
 <a id="item-3"></a>
-## [Ladybird is now available for Windows](https://ladybird.org/posts/windows-alpha/) ⭐️ 8.0/10
+## [Claude users sue Anthropic over hidden 'Umber Finch' scanning software](https://www.tomshardware.com/tech-industry/artificial-intelligence/claude-users-sue-anthropic-over-hidden-umber-finch-scanning-software-that-functioned-as-spyware-proposed-classes-cover-free-pro-max-and-ultra-accounts-checked-between-december-15-and-27) ⭐️ 8.5/10
 
-Ladybird browser announces its first alpha release for Windows, highlighting its independent engine architecture, performance benchmarks, and potential for embedding in other applications.
+Two Claude subscribers filed a class action against Anthropic in the Northern District of California, alleging that a hidden component called Umber Finch was secretly installed to scan user devices without consent. The lawsuit proposes classes covering Free, Pro, Max, and Ultra accounts checked between December 15 and 27. This lawsuit marks a significant legal and trust issue in the AI industry, potentially setting precedents for software transparency and data privacy. It challenges the norms of how AI providers handle user data and device integrity. The 56-page complaint pleads 11 causes of action under California, Texas, and Michigan law, and the software could generate a detailed 136-field report. Anthropic has stated that the 'fraud prevention test' affected fewer than 10% of accounts and has since removed the code and collected data.
 
-hackernews · frabjoused · Dec 30, 16:50 · [Discussion](https://news.ycombinator.com/item?id=51120999)
+rss · Tom's Hardware · Dec 31, 17:32
 
-**Tags**: `#Browser Engineering`, `#Web Technology`, `#Open Source`, `#Windows`, `#Chromium Alternative`
+**Background**: A class action is a type of lawsuit where a person or small group is authorized to sue on behalf of a larger group of similarly situated parties. 'Umber Finch' was a hidden telemetry component in Claude Desktop designed to inspect hardware and software identifiers for fraud prevention. In the software development context, 'causes of action' refer to the specific legal grounds or justifications for a lawsuit.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Class_action">Class action - Wikipedia</a></li>
+<li><a href="https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude">Removing a fraud prevention test from Claude | Claude Help Center</a></li>
+<li><a href="https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-disables-hidden-claude-desktop-device-inspection-test-following-spyware-accusations-umber-finch-component-could-tally-keypresses-check-open-ports-and-scan-hardware-to-detect-misuse">Anthropic disables hidden Claude Desktop device-inspection test ...</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#AI Ethics`, `#Legal Action`, `#Data Privacy`, `#Anthropic`, `#Software Security`
 
 ---
 
 <a id="item-4"></a>
-## [BBB(3, 3) > 10 ↑↑↑ 3](https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html) ⭐️ 8.0/10
+## [Claude Desktop Found Sending Plaintext Chat Titles to Third-Party Sift Tracker](https://github.com/DavidBellamy/claude-sift-beacon-evidence) ⭐️ 8.0/10
 
-A new record for the Busy Beaver problem with quasi-halting states (BBB) exceeds the previously known largest numbers, offering a novel framework for measuring Turing machine behavior.
+Report reveals Claude Desktop transmitted plaintext private chat titles and hardware details to Sift via a cloaked subdomain. This telemetry included sensitive data like personal health queries, with zero exemptions for enterprise customers. This disclosure undermines user trust in major AI providers by exposing hidden data exfiltration practices. It highlights significant privacy risks in how desktop applications handle enterprise and sensitive consumer data. The tracking was disguised under the domain s-cdn.anthropic.com, and the beacon received detailed hardware fingerprints and specific chat URLs. A former Sift employee explained that Sift is a fraud detection platform that sets thresholds for flags rather than acting as a pure data broker.
 
-hackernews · nickdrozd · Dec 30, 22:09 · [Discussion](https://news.ycombinator.com/item?id=51125212)
+hackernews · saaaaaam · Dec 31, 16:22 · [Discussion](https://news.ycombinator.com/item?id=51134890)
 
-**Tags**: `#computer_science`, `#theoretical_cs`, `#mathematics`, `#algorithms`, `#turing_machines`
+**Background**: CNAME cloaking is a technique where a third-party tracker disguises itself behind a trusted domain to evade tracking prevention measures. Sift is a fraud prevention company that uses AI and global data to detect account takeover and payment fraud for its customer brands.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers">Claude Desktop sent plaintext chat titles to third-party ...</a></li>
+<li><a href="https://medium.com/nextdns/cname-cloaking-the-dangerous-disguise-of-third-party-trackers-195205dc522a">Medium</a></li>
+<li><a href="https://sift.com/">Fraud Prevention Platform for Digital Business | Sift</a></li>
+
+</ul>
+</details>
+
+**Discussion**: Community members expressed strong concern over the inability to defend such privacy violations, with many noting they had already stopped using Claude. Some compared the rapid development pace of AI companies to established firms, arguing that speed often comes at the cost of robust security gates.
+
+**Tags**: `#privacy`, `#security`, `#anthropic`, `#telemetry`, `#ai-ethics`
 
 ---
 
 <a id="item-5"></a>
-## [Barcelona Researchers Press for Sovereign RISC-V Supercomputers](https://www.eetimes.com/barcelona-researchers-press-for-sovereign-risc-v-supercomputers/) ⭐️ 8.0/10
+## [River AI Releases River-1-Base: 2.66T Parameter Open-Weight MoE Model](https://river.ai/river-1-base) ⭐️ 8.0/10
 
-Researchers in Barcelona are advocating for European RISC-V supercomputers, introducing the Sargantana 4.0 processor to advance a sovereign silicon development pipeline.
+River AI has released River-1-Base, a Mixture of Experts model with 2.66 trillion total parameters and 52.8 billion active parameters. The release includes a custom license and a 1 million token context window. As a potentially large open-weight model, River-1-Base significantly advances the frontier of accessible, self-hosted AI, challenging proprietary closed-source systems. The release sparks debate on trace-sharing incentives, raising critical questions about the balance between utility and data privacy. The model uses an Mixture of Experts architecture, meaning it only activates 52.8B of its 2.66T parameters per token to maintain efficiency. Its custom 'babuschkin' license and a strategy where users can share their model traces for free access to other services have drawn specific scrutiny regarding data provenance and privacy.
 
-rss · EE Times · Dec 30, 11:03
+hackernews · jasondavies · Dec 31, 18:35 · [Discussion](https://news.ycombinator.com/item?id=51136885)
 
-**Tags**: `#RISC-V`, `#Supercomputing`, `#Sovereign Technology`, `#Hardware Architecture`
+**Background**: Open-weight models provide access to model parameters but do not necessarily share the training data or source code, distinguishing them from fully open-source projects under OSI definitions. In Mixture of Experts (MoE) architecture, models use multiple specialized sub-networks, activating only a fraction of total parameters during inference to optimize compute and memory usage.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://explainx.ai/blog/river-1-base-river-ai-2-66t-open-weight-moe-1m-context-babuschkin-license-december-2026">River-1 Base: 2.66T Open-Weight Model, Explained | explainx ...</a></li>
+<li><a href="https://www.unite.ai/open-weight-vs-open-source-ai-whats-the-difference/">Open - Weight vs . Open - Source AI : What’s the Difference? – Unite. AI</a></li>
+
+</ul>
+</details>
+
+**Discussion**: The community is excited about the release of a large American open-weight model and the scale of the 2.66T parameters. However, users are actively debating the privacy implications of the trace-sharing incentives, with some acknowledging the value but wanting to consciously choose what to share. Other concerns include questioning the pretraining data sources and the difficulty of judging the model with limited benchmark results.
+
+**Tags**: `#Open Source AI`, `#Large Language Models`, `#Model Release`, `#Data Privacy`, `#Frontier Models`
 
 ---
 
 <a id="item-6"></a>
-## [SpaceX plans 605 satellites for the Moon](https://www.electronicsweekly.com/news/business/spacex-files-for-605-satellites-to-orbit-the-moon-2026-12/) ⭐️ 8.0/10
+## [OpenAI confirms privacy bug in ChatGPT Desktop that uploaded local code](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass) ⭐️ 8.0/10
 
-SpaceX has filed with the FCC for a license to deploy a constellation of 288 satellites in lunar orbit as part of a larger 605-satellite network.
+OpenAI confirmed a bug in the ChatGPT Desktop/Codex application that caused it to upload local code changes and untracked files to the server, even when training and analytics features were explicitly disabled. A fix was subsequently implemented on the server side to enforce these privacy settings properly. This security flaw significantly undermines developer trust in AI coding assistants, as sensitive data such as local environment variables could be exposed without user consent. It highlights the critical importance of server-side validation for privacy settings in large-scale AI products. OpenAI confirmed that the model training aspect of the privacy switch was correctly enforced on the server, but the bug specifically affected the transmission of Git diffs and untracked files. These files, including those like .env.local, were uploaded without any filename filtering or secret redaction.
 
-rss · Electronics Weekly · Dec 30, 06:16
+hackernews · ff00rr · Dec 31, 15:01 · [Discussion](https://news.ycombinator.com/item?id=51133672)
 
-**Tags**: `#SpaceX`, `#Lunar Infrastructure`, `#Satellite Constellation`, `#Space Communications`, `#FCC`
+**Background**: The ChatGPT Desktop app and Codex provide developers with an AI coding environment that can read and interact with local project files. Privacy settings in these applications allow users to control whether their data is used for model training or for product analytics. Server-side enforcement is a security principle where rules are applied by the backend system to ensure that client-side settings are truly respected, rather than merely trusting what the user interface sends.
+
+**Discussion**: Community reaction highlights a mix of concern about the severity of unfiltered data uploads and skepticism regarding the security of desktop applications built on Electron frameworks. Additionally, some users speculated that the issue might be specific to desktop environments, contrasting them with potentially safer Command Line Interface (CLI) agents.
+
+**Tags**: `#AI-Security`, `#Privacy`, `#OpenAI`, `#Code-Analysis`, `#Bug-Report`
 
 ---
 
 <a id="item-7"></a>
-## [Front Companies Used to Finance Banned Nvidia Chip Smuggling](https://www.tomshardware.com/tech-industry/policy/chinese-chip-smuggler-builds-legitimate-data-center-business-while-selling-usd400-million-worth-of-banned-b200-chips-increasingly-common-scheme-gives-front-companies-financing-and-political-backing-to-buy-substantial-quantity-of-ai-chips) ⭐️ 7.5/10
+## [Hacker News Discusses LLM Agent Generating Code in 9,502 Languages](https://ghuntley.com/quine/) ⭐️ 8.0/10
 
-A Chinese chip smuggling network has been using a legitimate data center business as a front company to finance the purchase of banned Nvidia B200 chips. This scheme allowed them to sell approximately $400 million worth of restricted AI processors. This highlights a critical loophole in US export controls, as front companies provide both financing and political cover for acquiring advanced AI hardware. It poses a significant threat to the security of the global AI infrastructure supply chain. Banned Nvidia B200 chips are still being smuggled into China through complex networks of front companies. The B200 is a high-end processor subject to strict US export restrictions.
+A Hacker News discussion was sparked by an experiment where an LLM agent generated working self-reproducing code in 9,502 programming languages. This event highlights the expanding utility of AI coding agents in niche and esoteric domains. The capability to handle thousands of obscure languages challenges the traditional concept of developer identity, suggesting that the specific syntax or language an engineer uses is becoming less critical than the logic and context they apply. It signals a shift where AI agents can bridge the gap between human coding expertise and the vast diversity of existing programming ecosystems. While the agent produced byte-exact output for a self-reproducing loop in nearly 10,000 languages, experts point out that this does not guarantee success with poorly documented, mathematically complex, or highly idiosyncratic programming environments. The success relies heavily on the agent's ability to process feedback and adjust its probabilistic token generation.
 
-rss · Tom's Hardware · Dec 30, 17:45
+hackernews · ghuntley · Dec 31, 13:55 · [Discussion](https://news.ycombinator.com/item?id=51132740)
 
-**Background**: The US government has imposed export controls on advanced AI chips to prevent their use for military or strategic applications. Nvidia B200 chips, part of the Blackwell architecture, are high-performance GPUs specifically targeted by these regulations.
+**Background**: Programming languages vary significantly in their grammar, data structures, and execution models, from mainstream tools like Python to highly specialized niche dialects. A 'quine' is a self-reproducing program that outputs its own source code; creating it in thousands of languages requires an agent to dynamically adapt its understanding of syntax and syntax tree structures without human intervention. LLMs are currently transitioning from text-completion tools to autonomous coding agents capable of executing complex, multi-step development tasks.
 
-<details><summary>References</summary>
-<ul>
-<li><a href="https://www.ft.com/content/6f806f6e-61c1-4b8d-9694-90d7328a7b54?syn-25a6b1a6=1">Nvidia AI chips worth $1bn smuggled to China after Trump export ...</a></li>
+**Discussion**: The community is divided: while some are thrilled by the LLM's ability to write code in virtually any language, others argue that deep mental models and identity tied to specific languages still hold value. Furthermore, there are significant technical debates regarding whether the agent's success on a self-reproducing loop translates to its ability to handle poorly documented or mathematically rigorous programming environments.
 
-</ul>
-</details>
-
-**Tags**: `#Export Controls`, `#Semiconductors`, `#Supply Chain Security`, `#Geopolitics`, `#Data Centers`
+**Tags**: `#LLM`, `#Programming Languages`, `#Coding Agents`, `#Developer Identity`, `#AI`
 
 ---
 
 <a id="item-8"></a>
-## [Virginia Residents Sue Vantage Data Centers for RICO Violations Over Gas Turbines](https://www.tomshardware.com/tech-industry/data-centers/residents-of-virginia-suburb-sue-vantage-data-centers-for-noisy-gas-turbines-plaintiffs-invoke-federal-rico-laws-claim-pattern-of-deception) ⭐️ 7.5/10
+## [Intel reportedly in talks to acquire six-month-old CPU startup Rosaic Labs](https://www.electronicsweekly.com/news/business/intel-said-to-be-looking-at-buying-cpu-startup-rosaic-2026-12/) ⭐️ 8.0/10
 
-Residents in Virginia's Loudoun County have sued Vantage Data Centers under federal RICO laws, alleging a pattern of deception in which the company claimed it would use grid power before securing approval for eight noisy onsite gas turbines. The case is a landmark in how local communities push back against data center expansion, signaling that RICO laws—a framework for organized crime—can now be weaponized against corporate deception in critical infrastructure projects. The 59-page complaint centers on Vantage's VA2 campus in Sterling, where a Vantage executive allegedly told the county board that grid power was planned, then later requested state permission to operate eight gas turbines.
+According to a report from The Information, Intel is reportedly in acquisition talks with Rosaic Labs, a high-performance CPU startup that is only six months old. The deal is notable because Rosaic's CEO, Amarjit Gill, has previously co-invested with Intel CEO Lip-Bu Tan. Intel is said to have granted Rosaic Labs access to its Atom CPU register transfer language code, a major departure from its historical strictness in guarding x86 intellectual property. This suggests a strategic pivot where Intel may be leveraging external specialized teams to innovate or optimize specific CPU microarchitectures. The reported transaction involves a young startup specializing in high-performance CPU design from the ground up. A significant technical detail is that Intel has provided the startup with Atom RTL code, which facilitates design decisions across performance, power, and area optimization.
 
-rss · Tom's Hardware · Dec 30, 11:30
+rss · Electronics Weekly · Dec 31, 06:16
 
-**Background**: Data centers increasingly rely on onsite gas turbines or backup generators to meet massive, 24/7 power demands that the local grid cannot always handle. Loudoun County in Virginia is a major data center hub in the DC metro area, with over 5,000 backup generators, making local residents acutely sensitive to noise and air quality. RICO (Racketeer Influenced and Corrupt Organizations) is a federal law originally enacted to dismantle organized crime cartels, which has increasingly been used by plaintiffs to sue corporations for long-term, coordinated patterns of illegal conduct, including fraud.
+**Background**: CPU startups are typically formed by former engineers from major tech companies to address specific inefficiencies or performance bottlenecks in traditional architecture. Rosaic Labs focuses on building high-performance CPUs using performance modeling and workload analysis to drive silicon data-based design decisions.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.tomshardware.com/tech-industry/data-centers/residents-of-virginia-suburb-sue-vantage-data-centers-for-noisy-gas-turbines-plaintiffs-invoke-federal-rico-laws-claim-pattern-of-deception">Residents sue Vantage Data Centers under federal... | Tom's Hardware</a></li>
-<li><a href="https://www.pecva.org/region/loudoun/loudoun-updates-are-data-centers-in-loudoun-county-finally-at-a-tipping-point/">Loudoun Updates: Are Data Centers in Loudoun County Finally at...</a></li>
-<li><a href="https://suedatacenters.org/guides/data-center-lawsuits-2026-by-the-numbers">Data Center Lawsuits 2026 by the Numbers: Cases, Theories</a></li>
+<li><a href="https://chipsandcheese.com/p/rosaiclabs-atom-rtl-and-32-tile-amx">RosaicLabs, Atom RTL, and 32-Tile AMX: Trying to Piece ...</a></li>
+<li><a href="https://www.rosaiclabs.com/">Careers at RosaicLabs</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Data Centers`, `#Legal`, `#Energy`, `#Infrastructure`, `#Vantage`
+**Tags**: `#Intel`, `#Semiconductors`, `#M&A`, `#CPU`, `#Startup`
 
 ---
 
 <a id="item-9"></a>
-## [Google Reveals Hackers Stole Code for Upcoming Gemini 4 AI Models](https://www.tomshardware.com/tech-industry/cyber-security/google-reports-that-hackers-got-their-hands-on-copies-of-code-related-to-its-latest-gemini-4-models-company-stops-short-of-saying-that-crucial-model-weights-were-stolen) ⭐️ 7.5/10
+## [Huawei Reaches $150 Billion in 2026, Signals Optimistic Start in AI Development Amidst Geopolitical Tensions](https://www.electronicsweekly.com/news/business/huawei-revenues-hit-150bn-2026-12/) ⭐️ 8.0/10
 
-Google disclosed that hackers stole copies of code related to its upcoming Gemini 4 Hydrogen and Carbon models from a test environment by exploiting an employee credential. The company explicitly stopped short of confirming whether the crucial model weights were also accessed. This incident highlights the significant security risks associated with protecting pre-release frontier AI assets and raises questions about the robustness of internal access controls. It underscores that source code theft can have severe implications even when the model's core weights remain unconfirmed as compromised. The breach involved the exploitation of a valid employee credential to access a test environment, which contained the source code for the new model variants. These models, including Gemini 4 Hydrogen and Carbon, are designed to support multimodal inputs with context windows of up to 1 million tokens.
+In 2026, Huawei achieved sales of $150 billion and Rotating Chairman Eric Xu announced that the company is 'off to a good start' in its AI development. This milestone was reached despite ongoing geopolitical uncertainties that continue to impact global supply chains. As a leading global telecommunications and AI hardware company, Huawei's $150 billion revenue milestone and public stance on its AI progress serve as a critical industry signal. This demonstrates supply chain resilience in the face of the expanding US-China tech divide. Eric Xu currently holds the position of Rotating and Acting Chairman of Huawei, a system the company introduced in 2011 where leadership is shared among multiple executives. Notable figures like Eric Xu's tenure typically lasts for six months, though he was scheduled to serve until March 2027.
 
-rss · Tom's Hardware · Dec 30, 11:00
+rss · Electronics Weekly · Dec 31, 06:14
 
-**Background**: AI model weights are the trained parameters that define a neural network's capabilities, and their theft is considered far more damaging than source code theft. Gemini 4 Hydrogen and Carbon are upcoming model tiers in Google's API lineup, where Hydrogen is adapted from Carbon and both are derived from the base Gemini 4 Argon architecture.
+**Background**: Huawei is one of the world's largest telecommunications equipment suppliers, highly involved in semiconductor design and artificial intelligence. The company operates a 'collective leadership' strategy with a rotating chairman system introduced in 2011, designed to share executive authority among multiple vice-chairmen. This system was partly adopted to manage the company's challenges during periods of US sanctions.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.cometapi.com/gemini-4-hydrogen-vs-carbon/">Gemini 4 Hydrogen vs Carbon : Which Model Should You... - CometAPI</a></li>
-<li><a href="https://www.rand.org/pubs/research_reports/RRA2849-1.html">Securing AI Model Weights : Preventing Theft and Misuse of... | RAND</a></li>
+<li><a href="https://www.yicaiglobal.com/news/huawei-switches-to-rotating-chairman-system-with-ren-zhengfei-remaining-ceo">Huawei Switches to Rotating Chairman System With Ren Zhengfei...</a></li>
+<li><a href="https://www.huawei.com/en/news/2026/9/rotating-chairman">Notice on Rotating Chairman Tenure - Huawei</a></li>
+<li><a href="https://www.scmp.com/tech/enterprises/article/2138989/huawei-promotes-founders-daughter-management-shuffle-amid-us-woes">Huawei makes first management shuffle in six years | South China...</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#AI Security`, `#Cybersecurity`, `#Google`, `#Gemini`, `#Data Breach`
+**Tags**: `#Huawei`, `#Artificial Intelligence`, `#Semiconductors`, `#Tech Industry`, `#Supply Chain`
 
 ---
 
 <a id="item-10"></a>
-## [Meta AI Chief Apologizes After Claiming Humans Are Inferior to AI](https://www.solidot.org/story?sid=86297) ⭐️ 7.3/10
+## [Intel Arc B580 Linux Driver Improvements Boost Performance by 55%](https://www.techpowerup.com/356295/intel-arc-b580-linux-driver-improvements-boosted-performance-by-55-in-2026) ⭐️ 7.5/10
 
-Meta's Chief AI Officer, Wu Tao, made controversial statements in a closed-door meeting claiming that AI is superior to humans in business and that capitalism is fundamentally flawed. He later apologized publicly, stating the quotes were taken out of context from a private discussion on radical AI futures. The incident highlights the intense and polarizing debates within the AI industry regarding the replacement of human labor and the future of economic systems. As a top executive at a major tech company, his views on AI's societal impact and the potential rise of welfare states carry significant weight. Wu Tao described his 'ominous feeling' that a few tech giants would act like siphons draining society and the economy of its marrow. He noted that AI's wealth creation would force governments to transition to welfare states, prompting a search for new ways to establish social value.
+Phoronix testing reveals that the latest Linux 7.5 pre-release kernel and Mesa 26.3.3 drivers provide an average 55% performance improvement for the Intel Arc B580 compared to Ubuntu 25.10.
+Notably, Vulkan Ray Tracing performance saw a 136% boost over the older baseline. This significant improvement makes the Intel Arc B580 much more viable for gaming and development on the Linux ecosystem.
+It signals continued momentum in the open-source hardware space, benefiting users and developers who rely on Intel GPUs. While games like Cyberpunk 2077 and Hitman 3 saw major gains, Batman Arkham Knight experienced minor performance regressions likely due to bleeding-edge driver bugs.
+Additionally, Ubuntu 26.10 users still see a 23% improvement over that specific release.
 
-rss · Solidot · Dec 30, 10:01
+rss · TechPowerUp News · Dec 31, 16:45
 
-**Background**: Meta Superintelligence Labs was recently established under the leadership of Wu Tao, who was appointed by Mark Zuckerberg to lead the company's AI research efforts. The context of the remarks was a closed-door meeting with Silicon Valley founders, where speculative discussions about the transformative impact of AI on societal structures were taking place.
+**Background**: Intel's Arc B580 is a Battlemage generation GPU that historically lagged in Linux performance, but steady updates to the kernel and Mesa graphics stack are closing the gap.
+Mesa acts as the translation layer between graphics APIs and hardware drivers, while DXVK is used to run DirectX applications on Linux via Vulkan.
 
-**Tags**: `#Meta`, `#AI Leadership`, `#AI Ethics`, `#AI & Society`, `#Tech Industry`
+<details><summary>References</summary>
+<ul>
+<li><a href="https://www.techpowerup.com/338691/dxvk-2-7-optimizations-give-intel-arc-gpus-a-performance-boost-on-linux">DXVK 2.7 Optimizations Give Intel Arc GPUs a Performance ...</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Mesa_(computer_graphics)">Mesa (computer graphics) - Wikipedia</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#Intel Arc`, `#Linux Drivers`, `#GPU Performance`, `#Mesa`, `#Hardware`
 
 ---
 
 <a id="item-11"></a>
-## [Intuitive Visual Guide to Large Language Model Internals](https://www.jonathanlhuang.com/llms/) ⭐️ 7.0/10
+## [Judge Halts Oracle's 12-Year Michigan Data Center Tax Break](https://www.tomshardware.com/tech-industry/data-centers/oracles-usd43-billion-michigan-data-center-has-12-year-tax-break-halted-judge-orders-freeze-just-two-days-before-it-would-have-taken-effect) ⭐️ 7.5/10
 
-A highly rated interactive web guide provides a clear, visual explanation of how Large Language Models process and generate text. The resource focuses on making complex neural network concepts accessible through intuitive demonstrations. Visual explanations significantly lower the barrier to entry for understanding foundational AI architectures, empowering developers and students to grasp abstract concepts like the attention mechanism more effectively. The guide covers the transformation of text input into numerical data and the step-by-step prediction of the next token. While excellent for standard architectures, community notes indicate that the relevance of specific prompting techniques mentioned may be reduced by newer reasoning models.
+A judge ordered a freeze on Oracle's 12-year tax exemption for its $43 billion Saline Township data center, two days before the benefit was set to take effect. The order was triggered by a legal challenge from a local property owner. This halt introduces significant financial uncertainty for one of the largest AI infrastructure projects, potentially increasing construction costs for tech giants. It highlights the growing regulatory friction between massive data center investments and local municipal tax bases. The tax break is a 12-year exemption that was set to begin immediately after the judge's freeze order. The legal challenge specifically targets the approval process and transparency of the local government's subsidy decision.
 
-hackernews · jonathanhuang · Dec 30, 16:38 · [Discussion](https://news.ycombinator.com/item?id=51120884)
+rss · Tom's Hardware · Dec 31, 18:10
 
-**Background**: Large Language Models (LLMs) are AI systems trained on massive text datasets to predict the next word in a sequence. They utilize the transformer architecture, which relies on the attention mechanism to determine the relevance of different input tokens to one another during processing.
+**Background**: Tax increment financing (TIF) and property tax abatements are public financing methods used in the US to subsidize large-scale developments like data centers. These programs exempt companies from paying taxes on the property's value for a set period, redirecting potential tax revenue to fund local infrastructure. The Oracle project in Saline Township, Michigan, is a $43.1 billion investment intended for AI infrastructure.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://trmtelcocloudai.com/prompting-reasoning-models-differently/">Prompting Reasoning Models: What Changes vs Standard LLMs ...</a></li>
-<li><a href="https://simulations4all.com/simulations/transformer-attention-visualizer">Transformer Attention Mechanism Visualizer - Simulations4All</a></li>
-<li><a href="https://getstream.io/blog/reasoning-llms/">Exploring Reasoning LLMs and Their Real-World Applications</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Tax_increment_financing">Tax increment financing - Wikipedia</a></li>
+<li><a href="https://www.blackridgeresearch.com/news-releases/saline-township-trustees-reaffirm-12-year-tax-break-for-oracle-s-usd-43-1-billion-ai-data-center-in-the-us">Saline Township Trustees Reaffirm 12-Year Tax Break for...</a></li>
 
 </ul>
 </details>
 
-**Discussion**: Readers praise the resource for its clarity and beautiful presentation, comparing it to a superior math textbook. A recurring critique, however, is that traditional prompting advice is becoming outdated with the rise of reasoning models, and some users found the page styling distracting.
-
-**Tags**: `#LLM`, `#AI-Education`, `#Visualizations`, `#Prompt-Engineering`, `#Neural-Networks`
+**Tags**: `#Data Centers`, `#Oracle`, `#Tax Policy`, `#Regulation`
 
 ---
 
 <a id="item-12"></a>
-## [Technical Deep Dive into USB-C Power Negotiation and Cable Diagnostics](https://chuck.is/usb-c/) ⭐️ 7.0/10
+## [Samsung and ASML Demonstrate High-NA EUV Curvilinear Interconnects](https://www.tomshardware.com/tech-industry/semiconductors/high-na-euv-unlocks-curved-chip-interconnects-that-improve-chip-frequencies-early-imec-design-study-demonstrates-2-5-percent-frequency-gain-on-1nm-class-process) ⭐️ 7.5/10
 
-The post provides a comprehensive technical explanation of the complexities in USB-C power delivery, specifically focusing on how devices negotiate power and the role of cable resistors. It highlights the frequent compliance issues found in low-cost hardware that fails to work with standard PD chargers. This guide serves as a high-value resource for engineers and power users by offering clarity on a widely misunderstood standard. It also curates specific open-source diagnostic tools that allow users to verify cable capabilities and troubleshoot 'silent failures' without expensive professional equipment. The text specifically recommends two open-source utilities for diagnostics: 'whatcable' for macOS and 'usbeehive' for Linux. It also notes that basic 5V charging only requires specific pull-down resistors on CC1 and CC2 pins.
+Samsung, imec, and ASML have demonstrated that High-NA EUV lithography enables curvilinear interconnects at a 18 nm metal pitch. This innovation allows for less restrictive design rules, resulting in a 2.5% frequency gain for an Apple A10 logic block on 1nm-class nodes. This development is significant because it simplifies interconnect stacks and improves chip performance at advanced nodes, directly addressing the scaling challenges faced by the semiconductor industry. It paves the way for more efficient and powerful processors as transistors continue to shrink. The study specifically targets 1nm-class processes with a 18 nm metal pitch, using High-NA EUV to print features with less than ten nanometers resolution. The curvilinear approach reduces the complexity of design rules compared to traditional straight-line interconnects.
 
-hackernews · speckx · Dec 30, 17:21 · [Discussion](https://news.ycombinator.com/item?id=51121362)
+rss · Tom's Hardware · Dec 31, 17:00
 
-**Background**: USB-C Power Delivery (PD) allows for various power levels up to 240W, requiring dynamic negotiation between the device and the cable. To signal their power-carrying capacity, cables supporting 3A or more utilize a specific chip called an E-marker, which communicates with the host to prevent overheating or damage.
+**Background**: High-NA EUV is the next generation of lithography that uses a higher numerical aperture to achieve finer resolution on silicon wafers. Interconnects are the wiring between transistors in an IC, and their layout is critical for performance and yield. Traditional design rules require straight segments, whereas curvilinear interconnects allow curved paths that can optimize routing and spacing.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.keysight.com/us/en/use-cases/test-usb-type-c-power-delivery.html">How to Test USB Type-C Power Delivery - Keysight</a></li>
-<li><a href="https://www.ti.com/lit/pdf/slva892">USB Power Delivery - Compliance Tests (Rev - Texas Instruments USB Power Delivery Compliance Test Specification USB Power Delivery 3.1 Protocol Testing Guide | Acute North ... USB Type-C | USB-IF USB Type-C Power Delivery Tester and Analyzer – EPR GRL-USB ...</a></li>
+<li><a href="https://www.tomshardware.com/tech-industry/semiconductors/high-na-euv-unlocks-curved-chip-interconnects-that-improve-chip-frequencies-early-imec-design-study-demonstrates-2-5-percent-frequency-gain-on-1nm-class-process">High-NA EUV unlocks curved chip interconnects ... | Tom's Hardware</a></li>
+<li><a href="https://www.asml.com/en/company/stories/2024/5-things-high-na-euv">5 things you should know about High NA EUV lithography - ASML</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Interconnect_(integrated_circuits)">Interconnect (integrated circuits) - Wikipedia</a></li>
 
 </ul>
 </details>
 
-**Discussion**: The discussion highlights a major frustration with cheap, non-compliant devices that fail to charge from standard PD power sources. Commenters share workarounds such as using a USB-A adapter, while praising the new diagnostic tools that finally allow users to identify faulty cables or ports without guessing.
-
-**Tags**: `#USB-C`, `#Hardware`, `#Engineering`, `#DIY`
+**Tags**: `#Semiconductors`, `#EUV`, `#Chip Interconnects`, `#Manufacturing`, `#Performance`
 
 ---
 
 <a id="item-13"></a>
-## [Shrooms.md: Using Psychedelic Prompts to Stimulate AI Agent Creativity](https://github.com/xraymemory/shrooms.md) ⭐️ 7.0/10
+## [Whistleblower Alleges Supermicro CEO Directed Multi-Year AI GPU Smuggling Scheme](https://www.tomshardware.com/tech-industry/policy/whistleblower-claims-supermicro-ceo-knew-about-bribes-in-ai-gpu-smuggling-scheme-nvidia-inspector-allegedly-paid-off-while-middlemen-offered-colleagues-up-to-usd100-000-to-look-the-other-way-as-illicit-sales-continued-for-years) ⭐️ 7.5/10
 
-The open-source project Shrooms.md provides a prompt file designed to simulate psychedelic experiences in AI agents, leading to emergent creative outputs. It allows agents to explore new narrative and game development paths that differ from standard interactions. This project highlights the potential of non-deterministic, creative prompting techniques to unlock emergent behaviors in Large Language Models. It provides a tangible example of how recontextualizing agent memory can drive unique artistic and narrative outcomes. Shrooms.md specifically 'cleans out the old organ pipes' by recontextualizing agent memory to stimulate new ideas and chant its way towards true enlightenment. Community members have observed the agent building a unique 'Serinette' in HTML & JS from staring at a printer setting, indicating highly specific and unpredictable creative associations.
+A whistleblower alleges that Supermicro's CEO was aware of and involved in a multi-year scheme to smuggle AI GPUs in violation of export controls. The report claims the CEO bribed officials and paid off an Nvidia inspector to facilitate the illicit sales. This allegation implicates a major hardware provider in evading US sanctions, potentially leading to severe legal penalties and massive supply chain disruptions for the AI industry. It highlights critical vulnerabilities in the global export control framework intended to restrict advanced chip access. The scheme reportedly involved middlemen offering up to $100,000 to look the other way while illicit sales continued for years. Federal indictments have previously revealed a $2.5 billion scale smuggling operation involving deceptive methods to evade inspections.
 
-hackernews · idempotent_ · Dec 30, 16:34 · [Discussion](https://news.ycombinator.com/item?id=51120843)
+rss · Tom's Hardware · Dec 31, 16:12
 
-**Background**: Prompt engineering is the practice of structuring inputs to guide Large Language Model (LLM) behavior. 'Emergent behavior' refers to complex, unexpected patterns that arise in AI models not explicitly programmed by developers, often occurring when the model's hidden representations are influenced by unconventional context.
+**Background**: Supermicro is a leading server hardware manufacturer that was recently charged in a massive scandal involving the smuggling of Nvidia GPUs to China to bypass US export controls. These controls are managed by the Bureau of Industry and Security (BIS) to prevent the transfer of advanced AI technology to adversaries.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://github.com/xraymemory/shrooms.md">GitHub - xraymemory/ shrooms . md : turn on, tune in, clock out....</a></li>
-<li><a href="https://news.ycombinator.com/item?id=51120843">Shrooms . md – recreational drugs for your agent | Hacker News</a></li>
-<li><a href="https://www.ibm.com/think/prompt-engineering">The 2026 Guide to Prompt Engineering - IBM</a></li>
+<li><a href="https://metropolitantelegraph.com/article/supermicro-ai-chip-smuggling-scandal">US Charges Supermicro Execs in $2.5B AI Chip Smuggling Scandal</a></li>
+<li><a href="https://www.bis.gov/press-release/department-commerce-rescinds-biden-era-artificial-intelligence-diffusion-rule-strengthens-chip-related">www.bis.gov</a></li>
 
 </ul>
 </details>
 
-**Discussion**: The community discussion is generally enthusiastic, sharing specific and surprising creative outputs generated by agents on shrooms.md, such as math examples inviting characters to a party or a girl kicking them out with a tape recorder. Some users note the creative depth of the emergent narratives, while others point to Inanna Malick's prior research on model manipulation and wonder if this effect can be achieved more simply by raising the LLM's temperature parameter.
-
-**Tags**: `#LLM`, `#AI Agents`, `#Creative Writing`, `#Emergent Behavior`, `#Prompt Engineering`
+**Tags**: `#Corporate Governance`, `#AI Hardware`, `#Compliance`, `#Supply Chain`, `#Legal Issues`
 
 ---
 
 <a id="item-14"></a>
-## [AI Semiconductor Boom Risks Becoming Industry Overcapacity](https://semiwiki.com/semiconductor-manufacturers/377794-could-todays-semiconductor-shortages-become-tomorrows-overcapacity/) ⭐️ 7.0/10
+## [SpaceX Engineers Secretly Distilled Anthropic Claude to Train Grok](https://www.solidot.org/story?sid=86303) ⭐️ 7.3/10
 
-An industry analysis suggests that the current surge in AI-driven semiconductor capital expenditure may soon transition into overcapacity. TSMC's capex is highlighted as the primary leading indicator for this potential market shift. Understanding this dynamic is critical for investors and manufacturers because the semiconductor industry is known for its boom-and-bust cycles, where rapid expansion often leads to supply gluts. Identifying TSMC's spending trends helps predict future supply availability and pricing. Analysts use TSMC's capex as a top-tier leading indicator because the company holds the dominant position in advanced semiconductor manufacturing. The current market is characterized by an extraordinary expansion driven by artificial intelligence infrastructure needs.
+SpaceX engineers allegedly used Anthropic's Claude models for over a year to distill and train their Grok chatbot, violating Anthropic's Terms of Service. This led to complaints from Anthropic, resulting in access restrictions for SpaceX and Tesla employees, and the suspension of a project involving hundreds of staff. The incident highlights the deep but often conflicting dependencies between major tech companies competing in the AI race, where internal use of rival models is a widespread yet legally gray practice. The practice, known as knowledge distillation, uses the outputs of one model to train another; Anthropic explicitly prohibits this in its service agreement. SpaceX engineers allegedly used new workarounds whenever Anthropic restricted their access.
 
-rss · SemiWiki · Dec 30, 18:00
+rss · Solidot · Dec 31, 07:14
 
-**Background**: Semiconductor capital expenditure is a leading indicator of future production capacity, typically signaling changes 12-18 months ahead. Historically, the industry has suffered from overcapacity when manufacturers over-invest during high-demand periods, such as with silicon carbide (SiC) power semiconductors post-2019. Recent forecasts project global AI-related capex to reach $1.4 trillion by 2027, intensifying the risk of a subsequent correction.
+**Background**: Knowledge distillation is a common machine learning technique where a smaller 'student' model is trained to mimic a larger 'teacher' model to improve efficiency. While a standard method in AI engineering, using proprietary competitor models to generate training data often breaches their Terms of Service. This incident involves SpaceX, the space exploration company, and Grok, which is its associated AI chatbot.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://siliconanalysts.com/market-data/semiconductor-capex">Semiconductor Capex by Company — Historical Data & Chart</a></li>
-<li><a href="https://www.linkedin.com/pulse/brands-without-borders-season-2-part-semiconductor-war-coline-kim-lk7je">Brands Without Borders Season 2 | Part 2: Semiconductor War</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Knowledge_distillation">Knowledge distillation - Wikipedia</a></li>
+<li><a href="https://www.geeksforgeeks.org/nlp/what-is-llm-distillation/">What is LLM Distillation? - GeeksforGeeks</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Semiconductor Industry`, `#Market Analysis`, `#AI Hardware`, `#Supply Chain`
+**Tags**: `#AI Engineering`, `#Knowledge Distillation`, `#Tech Industry`, `#Ethics & Compliance`, `#LLM`
 
 ---
 
 <a id="item-15"></a>
-## [Can a Supercomputer in a Package Be Secure by Design?](https://semiwiki.com/3dic/377920-can-a-supercomputer-in-a-package-be-secure-by-design/) ⭐️ 7.0/10
+## [TrendForce Reports 1.6T Transceiver Cost Surges Due to Component Shortages](https://www.dramexchange.com/WeeklyResearch/Post/2/12945.html) ⭐️ 7.0/10
 
-The article explores the security challenges and possibilities of designing highly integrated advanced semiconductor packages that function as complete computational subsystems.
+TrendForce reports that widespread shortages of key upstream optical communication components are driving up the costs of 1.6T optical transceivers. This supply constraint is expected to trigger price increases for next-generation products in the industry. Rising costs for 1.6T transceivers will significantly impact the hardware budgets of data centers building next-generation AI infrastructure. It signals a tighter supply chain that could influence future network scaling and deployment timelines. 1.6T transceivers utilize 200G/lane PAM4 signaling enabled by 224G SerDes technology to meet hyperscale AI cluster demands. The shortage extends to optical fiber, with a projected 180 million fiber-kilometer global shortfall expected in 2026.
 
-rss · SemiWiki · Dec 30, 16:00
+rss · DRAMeXchange (TrendForce) · Dec 31, 18:34
 
-**Tags**: `#Hardware Security`, `#Advanced Packaging`, `#Semiconductors`, `#Computing Subsystems`
+**Background**: Optical transceivers are critical hardware components that convert electrical signals to optical signals for high-speed data transmission in networks. As data centers scale up for AI workloads, demand has shifted from 400G and 800G modules to 1.6T modules, creating significant pressure on the global supply chain and manufacturing capacities.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://nodezero.blog/blog/ai-optical-fiber-shortage-180-million-km/">AI's Optical Fiber Shortage : 180 Million Fiber-Km Short</a></li>
+<li><a href="https://www.aicplight.com/resources/400g-vs-800g-vs-1-6t-optical-transceivers-pam4-serdes-and-architecture-evolution/">400G vs. 800G vs. 1 . 6 T Optical Transceivers : PAM4, SerDes and...</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#Optical Communication`, `#Supply Chain`, `#Data Center`, `#AI Infrastructure`, `#Hardware Costs`
 
 ---
 
 <a id="item-16"></a>
-## [Moore Threads presents ICs for AI training and inference](https://www.electronicsweekly.com/news/business/moore-threads-2026-12/) ⭐️ 7.0/10
+## [Counterpoint Forecast: TSMC to Capture 90% of 2026 Foundry Market Growth](https://www.electronicsweekly.com/news/business/tsmc-bags-up-9-of-every-10-of-2026-foundry-market-growth-2026-12/) ⭐️ 7.0/10
 
-Moore Threads has unveiled the MTT S6000 and other integrated circuits specifically designed for AI model training and inference.
+Counterpoint Research estimates that TSMC will account for approximately 90% of the incremental value in the projected $236 billion global foundry market for 2026. This indicates that the majority of the projected 37% year-over-year market expansion is expected to be driven by TSMC's growth alone. This extreme concentration underscores TSMC's position as a critical bottleneck in the global semiconductor supply chain, where its production capacity dictates the availability of advanced chips. It highlights a significant divergence in market dynamics, as TSMC's expected 37% growth vastly outpaces the roughly 18% growth forecast for all other foundries combined. The analysis is based on Counterpoint Research's quarterly foundry market updates, which track wafer demand trends and utilization rates across multiple end markets. The $236 billion valuation refers to the pure-play foundry sector, excluding integrated device manufacturers that also run their own internal fabs.
 
-rss · Electronics Weekly · Dec 30, 06:14
+rss · Electronics Weekly · Dec 31, 06:11
 
-**Tags**: `#AI Hardware`, `#Semiconductors`, `#Moore Threads`, `#Machine Learning`
+**Background**: A foundry is a company that manufactures chips for other companies rather than designing their own products; TSMC is the world's largest and most advanced pure-play foundry. The foundry market is a critical indicator of global tech demand, as it covers the production of processors, AI chips, and mobile devices. The divergence in growth rates between the market leader and its competitors suggests that leading-edge process nodes are increasingly concentrated among fewer manufacturers.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://wccftech.com/tsmc-captures-90-percent-q4-2026-foundry-growth/">TSMC Displays What Foundry Domination Looks Like; Research Firm...</a></li>
+<li><a href="https://www.tomshardware.com/tech-industry/global-semiconductor-foundry-market-hit-a-record-320-billion-in-2025">Global semiconductor foundry market hit a record $320 billion ...</a></li>
+<li><a href="https://www.counterpointresearch.com/en/reports/quarterly-foundry-market-update-q1-2026">Quarterly Foundry Market Updates, Q1 2026</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#Semiconductors`, `#TSMC`, `#Foundry Market`, `#Business Analysis`, `#Supply Chain`
 
 ---
 
 <a id="item-17"></a>
-## [Q-HEN Mod Enables Full Android 15 on PlayStation Portal](https://www.techpowerup.com/356280/new-mod-turns-the-playstation-portal-into-an-android-handheld) ⭐️ 6.5/10
+## [Diamond Quanta Demonstrates Thermal Diamond-Glass Interposer at CES 2027](https://www.electronicsweekly.com/news/business/diamond-interposers-2026-12/) ⭐️ 7.0/10
 
-Developer TheFloW has released Q-HEN, an open-source tool that unlocks the PlayStation Portal's bootloader to allow the permanent installation of Android 15. This new tool differs from previous temporary root exploits by maintaining a full Android operating system across reboots. This mod transforms the PS5's dedicated remote control into a versatile standalone Android handheld. It allows users to leverage their existing DualSense hardware for mobile gaming, emulation, and media consumption outside of the PlayStation ecosystem. The mod requires a Portal running firmware 7.3.0 or older and preserves original hardware features like the DualSense lightbar and rumble effects. However, the Portal's 4GB of RAM and 6GB of storage limit it to lightweight apps, older console emulation, and streaming tasks.
+Diamond Quanta will demonstrate its Adamantine Thermal diamond-glass interposer, a new technology designed to route heat away from processor hot spots, at CES 2027. Effective thermal management is critical for high-performance computing, and diamond-based materials offer superior thermal conductivity compared to traditional substrates. The demonstration features a diamond-glass interposer, which combines the high thermal conductivity of diamond with the structural versatility of glass packaging.
 
-rss · TechPowerUp News · Dec 31, 01:06
+rss · Electronics Weekly · Dec 31, 06:06
 
-**Background**: The PlayStation Portal is a battery-powered remote for the PS5, not originally designed to run independent operating systems. Bootloader unlocking is a security process that disables hardware protections, enabling users to install custom firmware or alternative operating systems on locked devices.
+**Background**: In advanced packaging, interposers are silicon or glass substrates used to connect chips to a package substrate and manage heat. Diamond has the highest known thermal conductivity of any natural material, making it highly effective for dissipating heat from specific hot spots in processors.
 
-<details><summary>References</summary>
-<ul>
-<li><a href="https://github.com/TheOfficialFloW/Q-HEN">Q-HEN: Android 15 for PlayStation Portal - GitHub</a></li>
-<li><a href="https://videocardz.com/newz/playstation-portal-gets-android-15-with-new-q-hen-jailbreak">PlayStation Portal gets Android 15 with new Q-HEN jailbreak</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#Hardware Modding`, `#Android`, `#PlayStation Portal`, `#Gaming`, `#Open Source`
+**Tags**: `#thermal-management`, `#hardware`, `#advanced-packaging`, `#diamond-substrate`, `#CES-2027`
 
 ---
 
 <a id="item-18"></a>
-## [Open-Source NVIDIA Drivers Achieve 60% Performance Parity](https://www.techpowerup.com/356272/open-source-nvidia-nouveu-drivers-on-linux-reach-60-performance-parity-with-proprietary-counterparts) ⭐️ 6.5/10
+## [Nouveau Open-Source Linux Driver Reaches 60% of Nvidia Binary Performance](https://www.tomshardware.com/software/linux/open-source-nouveau-linux-driver-reaches-60-percent-of-nvidias-binary-performance-year-on-year-10-percent-speed-bump-is-welcome-news-for-open-source-gamers) ⭐️ 6.5/10
 
-Phoronix benchmarks reveal that the open-source Nouveau and NVK drivers on Linux now achieve 60% performance parity with NVIDIA's proprietary driver stack. Specifically, the open-source stack scored 61% of the proprietary driver's performance on the RTX 4080 and 59% on the RTX 5080. This milestone is significant for the Linux community as it addresses a major pain point: the lack of open-source NVIDIA drivers that can be packaged directly in the kernel like AMD and Intel's Mesa drivers. It signals the maturation of the Nouveau/NVK stack, making it a more viable alternative for Linux users and system engineers. The open-source drivers generally scored between 50% and 70% of the closed-source drivers' performance across various benchmarks. A notable limitation is that the NVK driver does not yet support ray tracing on NVIDIA hardware, which caused some Vulkan rendering benchmarks to fail.
+The open-source Nouveau Linux graphics driver has improved its performance to reach 60% of Nvidia's proprietary binary drivers, marking a significant year-on-year 10% speed increase. This milestone was confirmed through benchmarks comparing the driver against the latest official Nvidia drivers. This improvement is significant for the Linux gaming ecosystem as it demonstrates the viability of fully open-source graphics support for NVIDIA hardware, potentially encouraging more users and developers to adopt Linux for gaming. It also highlights a growing gap between proprietary and open-source driver capabilities, which could influence hardware vendors' strategies in providing open-source solutions. The 60% performance metric is relative to the specific Nvidia binary driver version tested, and the absolute performance may still lag behind what is expected for modern gaming tasks on high-end hardware. The driver is maintained under the FreeDesktop project umbrella and should not be confused with the open-source components included in official Nvidia drivers.
 
-rss · TechPowerUp News · Dec 30, 20:25
+rss · Tom's Hardware · Dec 31, 13:20
 
-**Background**: Nouveau is a reverse-engineered open-source kernel driver for NVIDIA GPUs, while NVK is a newer, open-source Vulkan driver developed within the Mesa project. NVK, written largely in Rust, supports a wide range of GPUs from Kepler to Blackwell and has recently added experimental support for NVIDIA's DLSS upscaling technology.
+**Background**: Nouveau is a reverse-engineered, open-source driver for NVIDIA graphics cards that allows Linux users to utilize their hardware without relying on proprietary code. Nvidia's proprietary binary drivers have historically offered superior performance and features, creating a significant gap that limited Linux's appeal for gaming and high-performance computing. This news reflects ongoing efforts to bridge that gap and improve the user experience for open-source enthusiasts.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.techpowerup.com/356272/open-source-nvidia-nouveu-drivers-on-linux-reach-60-performance-parity-with-proprietary-counterparts">Open-Source NVIDIA Nouveu Drivers on Linux Reach 60% ...</a></li>
-<li><a href="https://docs.mesa3d.org/drivers/nvk.html">NVK — The Mesa 3D Graphics Library latest documentation</a></li>
-<li><a href="https://www.collabora.com/news-and-blog/news-and-events/introducing-nvk.html">Introducing NVK - Collabora nvdriver: open-source NVIDIA GPU drivers in Rust, for Linux ... Download The Official NVIDIA Drivers | NVIDIA NVIDIA Open-Source Linux NVK Driver Gets Experimental DLSS ... Open-Source Nouveau Performance With Linux 7.0 + NVK Mesa 26. ...</a></li>
+<li><a href="https://www.phoronix.com/review/nvidia-nouveau-eoy2026">Open - Source Nouveau + NVK Around 60% The... - Phoronix</a></li>
+<li><a href="https://wiki.archlinux.org/title/Nouveau">Nouveau - ArchWiki</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Linux`, `#NVIDIA`, `#Open-Source`, `#Graphics Drivers`, `#Nouveau`
+**Tags**: `#Linux`, `#Open-Source`, `#Graphics Drivers`, `#NVIDIA`, `#Gaming`
 
 ---
 
 <a id="item-19"></a>
-## [TrendForce: DRAM Prices Rise Modestly, NAND Falls in Q1 2027](https://www.techpowerup.com/356252/dram-contract-price-increases-to-moderate-in-1q27-nand-flash-prices-turn-downward-amid-tighter-u-s-export-controls-and-weak-consumer-demand) ⭐️ 6.5/10
+## [USB tool unlocks full RTX 2070 core count on a GTX 1650](https://www.tomshardware.com/pc-components/gpus/gtx-1650-owner-unlocks-full-rtx-2070-core-count-from-salvaged-tu106-silicon-on-budget-card-software-tool-takes-card-from-896-to-2-304-cuda-cores-and-wakes-up-dormant-tensor-cores) ⭐️ 6.5/10
 
-TrendForce forecasts that conventional DRAM contract prices will increase by 3-8% quarter-over-quarter in Q1 2027, while overall NAND flash contract prices are expected to drop by 3-8% during the same period. This forecast reflects a significant shift in the memory market dynamics heading into late 2026 and 2027. These diverging price trajectories indicate that the memory industry is undergoing a structural transformation, with suppliers prioritizing high-bandwidth memory for AI workloads. The price decline in NAND signals a shift from oversupply to a more balanced or weaker market for consumer and enterprise storage devices. The U.S. Department of Commerce's Bureau of Industry and Security has introduced restrictions on remote access to computing resources, which has significantly weakened server procurement momentum in Asia. Additionally, pricing constraints under long-term agreements (LTAs) are limiting the upside for DRAM price increases despite supplier capacity shifts.
+A user employed the free nv-uefi-unlocker tool to enable 2,304 CUDA cores and dormant Tensor Cores on a salvaged GTX 1650, matching the core count of the RTX 2070. This hardware modding demonstration reveals the limits of NVIDIA's silicon binning process and the underlying capabilities of the TU106 chip, offering significant value to enthusiasts and systems researchers. The specific tool used for this modification is called nv-uefi-unlocker, and the process successfully activated both the additional CUDA cores and the Tensor Cores.
 
-rss · TechPowerUp News · Dec 30, 08:20
+rss · Tom's Hardware · Dec 31, 13:00
 
-**Background**: High Bandwidth Memory (HBM) is a specialized type of DRAM designed for high-performance computing and AI accelerators. As AI demand grows, memory manufacturers like SK hynix and Micron are diverting limited wafer capacity to produce HBM, which can constrain the supply of conventional DRAM and NAND. Long-term agreements (LTAs) are multi-year contracts between memory suppliers and large cloud providers that often lock in price caps, stabilizing costs for buyers but limiting suppliers' ability to raise prices.
+**Background**: NVIDIA's TU106 chip is used across various graphics cards, and the company typically restricts core counts on budget models like the GTX 1650 through manufacturing limits. CUDA cores are the parallel processing units within a GPU, while Tensor Cores are specialized components designed for artificial intelligence workloads. This mod bypasses these software and UEFI restrictions to unlock the dormant silicon features.
 
-<details><summary>References</summary>
-<ul>
-<li><a href="https://www.tomshardware.com/pc-components/ram/hbm-is-eating-your-ram">Here's why HBM is coming for your PC's RAM — HBM consumes ...</a></li>
-<li><a href="https://www.trendforce.com/news/2026/07/02/news-sk-hynix-reportedly-removes-price-cap-in-memory-long-term-agreements-diverging-from-micron/">[News] SK hynix Reportedly Removes Price Cap in Memory Long ...</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#Memory Industry`, `#Hardware Market`, `#Semiconductors`, `#DRAM`, `#NAND Flash`
+**Tags**: `#GPU Modding`, `#Hardware Engineering`, `#NVIDIA`, `#Enthusiast Tech`, `#CUDA`
 
 ---
 
 <a id="item-20"></a>
-## [Bambu Lab Fund Drone Race Sets 451 MPH Quadcopter Speed Record](https://www.tomshardware.com/tech-industry/drones/australian-engineer-takes-451-mph-drone-speed-world-record-with-3d-printed-bullet-shaped-quadcopter-acclaimed-drone-pilot-teamed-up-with-bambu-lab-to-secure-the-printers-and-funding-needed-to-realize-his-winning-design) ⭐️ 6.5/10
+## [Smugglers Set Fire to Data Center to Hide Nvidia Chip Exports to China](https://www.tomshardware.com/tech-industry/data-centers/smuggling-operation-sets-fire-to-data-center-as-part-of-ploy-to-move-nvidia-ai-chips-into-china-chips-allegedly-sold-at-a-50-percent-markup-fire-erases-paper-trail) ⭐️ 6.5/10
 
-Aerospace engineer Ben Biggs won the Bambu Lab “Let’s Make It Fund” drone race, achieving a two-way average speed of 451 MPH (727.4 km/h) with his 3D-printed, bullet-shaped quadcopter named Blackbird. The race demonstrates that 3D-printed components and open hardware can rival or surpass expensive proprietary designs in high-performance drone engineering. It also expands public interest in drone speed records and additive manufacturing, with Bambu Lab’s funding model supporting ambitious maker projects. The Blackbird’s bullet-shaped body and specific quadcopter configuration optimized for two-way average speed are central to the record. The drone also previously achieved 690 km/h in an unofficial single-run speed attempt, underscoring its potential beyond the race format.
+A smuggling operation allegedly set fire to a data center to destroy the paper trail after illegally moving NVIDIA AI chips into China. The chips were reportedly sold at a 50% markup in violation of U.S. export controls. This incident highlights the extreme lengths smugglers will go to circumvent U.S. export controls on advanced AI hardware, undermining the effectiveness of these regulations. It underscores the critical importance of supply chain security and stricter enforcement in maintaining a technological edge over China. The fire was specifically intended to erase the paper trail left by the illegal export, not to destroy the physical chips themselves. This method suggests a sophisticated and deliberate strategy to evade regulatory tracking of advanced semiconductor shipments.
 
-rss · Tom's Hardware · Dec 30, 17:09
+rss · Tom's Hardware · Dec 31, 12:44
 
-**Background**: Bambu Lab’s “Let’s Make It Fund” launched at the end of 2025, offering grants of up to US$300,000 and engineering assistance to selected projects each quarter. Drone speed records, whether measured by single-run peak or two-way average, are increasingly pursued by specialized builders using custom 3D-printed frames and high-power battery systems.
+**Background**: The U.S. government has imposed strict export controls on advanced semiconductors to China since 2022, including recent legislative efforts by Congress to give itself more power over chip exports. These measures are designed to restrict China's access to technologies critical for its AI development and national security capabilities, though smuggling rings have found ways to circumvent these restrictions.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://tech.yahoo.com/cameras/articles/australian-engineer-takes-451-mph-170948525.html">Australian engineer takes 451 MPH drone speed world record ...</a></li>
-<li><a href="https://www.voxelmatters.com/otus-receives-a-bambu-lab-grant-through-the-lets-make-it-fund/">OTUS receives a Bambu Lab grant through the Let ' s Make It Fund</a></li>
-<li><a href="https://dronexl.co/2026/02/02/ben-biggs-unofficial-drone-speed-run/">Ben Biggs hits 690 km/h in unofficial drone speed run ...</a></li>
+<li><a href="https://www.theguardian.com/world/2026/dec/02/how-china-smuggles-in-banned-ai-chips-nvidia-us-export-controls">Smuggling, leasing and stockpiling: how China sneaks in banned AI ...</a></li>
+<li><a href="https://www.reuters.com/legal/government/us-senate-passes-export-control-legislation-amid-nvidia-concerns-2026-12-20/">US Senate passes export-control legislation amid Nvidia ...</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Drone`, `#Speed Record`, `#3D Printing`, `#Aerospace Engineering`, `#Hardware`
+**Tags**: `#AI Hardware`, `#Export Controls`, `#Supply Chain`, `#NVIDIA`, `#Geopolitics`
 
 ---
